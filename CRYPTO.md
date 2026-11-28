@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-11-28 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-11-28 19:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold Bitcoin | $8,858.86 | **-11.41%** |
-| Pump chaser, any coin | $8,520.96 | **-14.79%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,862.54 | **-21.37%** |
+| Just hold Bitcoin | $8,863.42 | **-11.37%** |
+| Pump chaser, any coin | $8,524.89 | **-14.75%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,931.46 | **-20.69%** |
 
 Closed trades: 40, winners: 12 (30%). Fees and spread paid: $737.26.
 
@@ -18,7 +18,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| LIGHTER-USD | 2026-11-28 00:07 | 2.676 | 2.554 | -5.5% | 2.4291 | 2026-11-29 00:07 |
+| LIGHTER-USD | 2026-11-28 00:07 | 2.676 | 2.56 | -5.3% | 2.4291 | 2026-11-29 00:07 |
 
 Last trades:
 
@@ -43,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,820.92 | **-1.79%** |
-| Just hold Bitcoin | $9,197.85 | **-8.02%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,711.85 | **-12.88%** |
+| Pump chaser, alive coins only | $9,825.35 | **-1.75%** |
+| Just hold Bitcoin | $9,202.58 | **-7.97%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,779.82 | **-12.20%** |
 
 Closed trades: 20, winners: 7 (35%). Fees and spread paid: $415.44.
 
@@ -53,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| LIGHTER-USD | 2026-11-28 00:07 | 2.676 | 2.554 | -5.5% | 2.4291 | 2026-11-29 00:07 |
+| LIGHTER-USD | 2026-11-28 00:07 | 2.676 | 2.56 | -5.3% | 2.4291 | 2026-11-29 00:07 |
 
 Last trades:
 
@@ -79,8 +79,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $9,340.31 | **-6.60%** |
-| Just hold half Bitcoin, half Ethereum | $9,234.89 | **-7.65%** |
+| Just hold Bitcoin | $9,345.12 | **-6.55%** |
+| Just hold half Bitcoin, half Ethereum | $9,246.87 | **-7.53%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
