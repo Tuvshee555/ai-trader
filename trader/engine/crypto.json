@@ -3,23 +3,18 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5117.911342440659,
+ "cash": 7113.51052813623,
  "positions": {
   "ICNT-USD": {
    "qty": 5001.887558630661,
    "entry": 0.3385,
    "t": 1795968434.425316,
    "cost": 1701.6046332894614
-  },
-  "FIGHT-USD": {
-   "qty": 210013.33217875464,
-   "entry": 0.008,
-   "t": 1795972036.8985896,
-   "cost": 1688.507190717187
   }
  },
  "cooldown": {
-  "LIGHTER-USD": 1795997235.9659061
+  "LIGHTER-USD": 1795997235.9659061,
+  "FIGHT-USD": 1796059200.0
  },
  "bench": {
   "btc": {
@@ -34,8 +29,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 41,
-  "wins": 12,
-  "fees": 762.4697956288987
+  "trades": 42,
+  "wins": 13,
+  "fees": 772.4979322404342
  }
 }
