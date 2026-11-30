@@ -3,7 +3,7 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 1808.8977821642936,
+ "cash": 3516.6597583579914,
  "positions": {
   "ICNT-USD": {
    "qty": 5001.887558630661,
@@ -17,12 +17,6 @@
    "t": 1796022439.7677782,
    "cost": 1760.6296290883338
   },
-  "EUL-USD": {
-   "qty": 1336.404029173116,
-   "entry": 1.32,
-   "t": 1796029635.6006627,
-   "cost": 1772.8735851010556
-  },
   "GEOD-USD": {
    "qty": 8395.89348058444,
    "entry": 0.2099,
@@ -31,7 +25,8 @@
   }
  },
  "cooldown": {
-  "FIGHT-USD": 1796059200.0
+  "FIGHT-USD": 1796059200.0,
+  "EUL-USD": 1796119200.0
  },
  "bench": {
   "btc": {
@@ -46,8 +41,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 42,
+  "trades": 43,
   "wins": 13,
-  "fees": 798.8890404293486
+  "fees": 807.4707589026838
  }
 }

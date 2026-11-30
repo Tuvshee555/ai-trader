@@ -87,3 +87,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-11-30 07:07,buy,USELESS-USD,0.07772,22540.79102,1760.63,pump +14.0%,,
 2026-11-30 09:07,buy,EUL-USD,1.32,1336.404029,1772.87,pump +99.7%,,
 2026-11-30 09:07,buy,GEOD-USD,0.2099,8395.893481,1771.11,pump +12.3%,,
+2026-11-30 10:00,sell,EUL-USD,1.2843,1336.404029,1707.76,trailing stop,-65.11,-3.67
