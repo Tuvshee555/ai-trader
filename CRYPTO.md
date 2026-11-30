@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-11-30 15:06 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-11-30 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold Bitcoin | $8,805.75 | **-11.94%** |
-| Pump chaser, any coin | $8,316.49 | **-16.84%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,936.40 | **-20.64%** |
+| Just hold Bitcoin | $8,745.90 | **-12.54%** |
+| Pump chaser, any coin | $8,285.27 | **-17.15%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,084.31 | **-19.16%** |
 
 Closed trades: 47, winners: 13 (28%). Fees and spread paid: $866.60.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.07779 | -0.9% | 0.073296 | 2026-12-01 07:07 |
-| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.3816 | -0.2% | 0.349857 | 2026-12-01 13:07 |
+| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.07858 | +0.1% | 0.073296 | 2026-12-01 07:07 |
+| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.37063 | -3.1% | 0.349857 | 2026-12-01 13:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,803.43 | **-1.97%** |
-| Just hold Bitcoin | $9,142.71 | **-8.57%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,803.39 | **-11.97%** |
+| Pump chaser, alive coins only | $9,766.34 | **-2.34%** |
+| Just hold Bitcoin | $9,080.57 | **-9.19%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,946.27 | **-10.54%** |
 
 Closed trades: 21, winners: 7 (33%). Fees and spread paid: $444.42.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.07779 | -0.9% | 0.073296 | 2026-12-01 07:07 |
-| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.3816 | -0.2% | 0.349857 | 2026-12-01 13:07 |
+| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.07858 | +0.1% | 0.073296 | 2026-12-01 07:07 |
+| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.37063 | -3.1% | 0.349857 | 2026-12-01 13:07 |
 
 Last trades:
 
@@ -81,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $9,284.32 | **-7.16%** |
-| Just hold half Bitcoin, half Ethereum | $9,188.28 | **-8.12%** |
+| Just hold Bitcoin | $9,221.22 | **-7.79%** |
+| Just hold half Bitcoin, half Ethereum | $9,161.23 | **-8.39%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
