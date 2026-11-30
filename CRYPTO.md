@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-11-30 13:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-11-30 15:06 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,24 +8,24 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold Bitcoin | $8,884.29 | **-11.16%** |
-| Pump chaser, any coin | $8,496.20 | **-15.04%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,013.95 | **-19.86%** |
+| Just hold Bitcoin | $8,805.75 | **-11.94%** |
+| Pump chaser, any coin | $8,316.49 | **-16.84%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,936.40 | **-20.64%** |
 
-Closed trades: 46, winners: 13 (28%). Fees and spread paid: $858.21.
+Closed trades: 47, winners: 13 (28%). Fees and spread paid: $866.60.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ICNT-USD | 2026-11-29 16:07 | 0.3385 | 0.3585 | +4.9% | 0.33552 | 2026-11-30 16:07 |
-| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.08086 | +3.0% | 0.073296 | 2026-12-01 07:07 |
-| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.37873 | -1.0% | 0.340857 | 2026-12-01 13:07 |
+| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.07779 | -0.9% | 0.073296 | 2026-12-01 07:07 |
+| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.3816 | -0.2% | 0.349857 | 2026-12-01 13:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 14:40 | sell | ICNT-USD | 0.33552 | 1669.84 | trailing stop | $-31.76 (-1.87%) |
 | 2026-11-30 13:07 | buy | DRV-USD | 0.37873 | 1700.93 | pump +10.2% |  |
 | 2026-11-30 12:30 | sell | XCN-USD | 0.0031419 | 1575.53 | trailing stop | $-192.65 (-10.90%) |
 | 2026-11-30 12:30 | sell | RE-USD | 0.29439 | 1581.45 | trailing stop | $-188.49 (-10.65%) |
@@ -37,7 +37,6 @@ Last trades:
 | 2026-11-30 09:07 | buy | EUL-USD | 1.32 | 1772.87 | pump +99.7% |  |
 | 2026-11-30 07:07 | buy | USELESS-USD | 0.07772 | 1760.63 | pump +14.0% |  |
 | 2026-11-29 17:20 | sell | FIGHT-USD | 0.00955 | 1995.60 | trailing stop | $307.09 (18.19%) |
-| 2026-11-29 17:07 | buy | FIGHT-USD | 0.008 | 1688.51 | pump +165.8% |  |
 
 ## Pump chaser, alive coins only
 
@@ -45,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,865.62 | **-1.34%** |
-| Just hold Bitcoin | $9,224.26 | **-7.76%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,885.62 | **-11.14%** |
+| Pump chaser, alive coins only | $9,803.43 | **-1.97%** |
+| Just hold Bitcoin | $9,142.71 | **-8.57%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,803.39 | **-11.97%** |
 
 Closed trades: 21, winners: 7 (33%). Fees and spread paid: $444.42.
 
@@ -55,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.08086 | +3.0% | 0.073296 | 2026-12-01 07:07 |
-| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.37873 | -1.0% | 0.340857 | 2026-12-01 13:07 |
+| USELESS-USD | 2026-11-30 07:07 | 0.07772 | 0.07779 | -0.9% | 0.073296 | 2026-12-01 07:07 |
+| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.3816 | -0.2% | 0.349857 | 2026-12-01 13:07 |
 
 Last trades:
 
@@ -82,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $9,367.13 | **-6.33%** |
-| Just hold half Bitcoin, half Ethereum | $9,281.68 | **-7.18%** |
+| Just hold Bitcoin | $9,284.32 | **-7.16%** |
+| Just hold half Bitcoin, half Ethereum | $9,188.28 | **-8.12%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 

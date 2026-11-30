@@ -94,3 +94,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-11-30 12:30,sell,RE-USD,0.29439,5398.956229,1581.45,trailing stop,-188.49,-10.65
 2026-11-30 12:30,sell,XCN-USD,0.0031419,503977.9846,1575.53,trailing stop,-192.65,-10.90
 2026-11-30 13:07,buy,DRV-USD,0.37873,4468.801611,1700.93,pump +10.2%,,
+2026-11-30 14:40,sell,ICNT-USD,0.33552,5001.887559,1669.84,trailing stop,-31.76,-1.87
