@@ -84,3 +84,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-11-29 16:07,buy,ICNT-USD,0.3385,5001.887559,1701.60,pump +32.1%,,
 2026-11-29 17:07,buy,FIGHT-USD,0.008,210013.3322,1688.51,pump +165.8%,,
 2026-11-29 17:20,sell,FIGHT-USD,0.00955,210013.3322,1995.60,trailing stop,307.09,18.19
+2026-11-30 07:07,buy,USELESS-USD,0.07772,22540.79102,1760.63,pump +14.0%,,

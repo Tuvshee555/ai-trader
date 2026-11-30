@@ -41,3 +41,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-11-27 14:55,sell,SKY-USD,0.045243,40703.87887,1832.36,trailing stop,-168.42,-8.42
 2026-11-28 00:07,buy,LIGHTER-USD,2.676,737.7761127,1984.16,pump +8.1%,,
 2026-11-29 00:07,sell,LIGHTER-USD,2.547,737.7761127,1869.72,24 hours up,-114.44,-5.77
+2026-11-30 07:07,buy,USELESS-USD,0.07772,25109.55636,1961.27,pump +14.0%,,
