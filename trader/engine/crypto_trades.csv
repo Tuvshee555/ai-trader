@@ -105,3 +105,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-01 17:00,sell,WLFI-USD,0.015084,121929.4346,1829.99,trailing stop,50.72,2.85
 2026-12-01 19:07,buy,ARB-USD,0.12129,15074.9006,1837.58,pump +12.1%,,
 2026-12-01 21:00,sell,SKY-USD,0.051183,32999.65912,1680.58,trailing stop,6.42,0.38
+2026-12-01 23:07,sell,ZEC-USD,830.52,2.047406432,1691.91,24 hours up,-12.62,-0.74

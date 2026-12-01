@@ -52,3 +52,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-01 16:45,sell,TRUMP-USD,0.9963,2334.754156,2314.48,trailing stop,424.67,22.47
 2026-12-01 17:00,sell,WLFI-USD,0.015084,143628.5631,2155.66,trailing stop,59.75,2.85
 2026-12-01 21:00,sell,SKY-USD,0.051183,38885.09513,1980.30,trailing stop,7.57,0.38
+2026-12-01 23:07,sell,ZEC-USD,830.52,2.411261624,1992.59,24 hours up,-14.86,-0.74
