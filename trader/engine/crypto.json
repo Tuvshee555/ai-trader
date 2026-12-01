@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 1978.6058404424352,
+ "cash": 3820.150721272462,
  "positions": {
-  "DRV-USD": {
-   "qty": 4468.801610986229,
-   "entry": 0.37873,
-   "t": 1796044041.208725,
-   "cost": 1700.9315802994586
-  },
   "SKY-USD": {
    "qty": 32999.659120303004,
    "entry": 0.05048,
@@ -32,7 +26,8 @@
  },
  "cooldown": {
   "ICNT-USD": 1796136000.0,
-  "USELESS-USD": 1796198834.9596913
+  "USELESS-USD": 1796198834.9596913,
+  "DRV-USD": 1796220435.648743
  },
  "bench": {
   "btc": {
@@ -47,8 +42,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 48,
-  "wins": 14,
-  "fees": 900.7124119778092
+  "trades": 49,
+  "wins": 15,
+  "fees": 909.9664063538395
  }
 }

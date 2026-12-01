@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-01 13:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-01 14:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,25 +8,25 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold Bitcoin | $9,124.76 | **-8.75%** |
-| Pump chaser, any coin | $8,904.00 | **-10.96%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,584.55 | **-14.15%** |
+| Just hold Bitcoin | $9,038.13 | **-9.62%** |
+| Pump chaser, any coin | $8,837.88 | **-11.62%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,535.13 | **-14.65%** |
 
-Closed trades: 48, winners: 14 (29%). Fees and spread paid: $900.71.
+Closed trades: 49, winners: 15 (31%). Fees and spread paid: $909.97.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.41781 | +9.2% | 0.396513 | 2026-12-01 13:07 |
-| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05472 | +7.3% | 0.051183 | 2026-12-01 22:07 |
-| ZEC-USD | 2026-11-30 23:07 | 828.39 | 857.13 | +2.4% | 780.399 | 2026-12-01 23:07 |
-| TRUMP-USD | 2026-12-01 03:07 | 0.8054 | 0.8196 | +0.8% | 0.74358 | 2026-12-02 03:07 |
+| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05353 | +5.0% | 0.051183 | 2026-12-01 22:07 |
+| ZEC-USD | 2026-11-30 23:07 | 828.39 | 842.67 | +0.7% | 780.399 | 2026-12-01 23:07 |
+| TRUMP-USD | 2026-12-01 03:07 | 0.8054 | 0.8351 | +2.7% | 0.75456 | 2026-12-02 03:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 14:07 | sell | DRV-USD | 0.41416 | 1841.54 | 24 hours up | $140.61 (8.27%) |
 | 2026-12-01 08:07 | sell | USELESS-USD | 0.08822 | 1978.61 | 24 hours up | $217.98 (12.38%) |
 | 2026-12-01 03:07 | buy | TRUMP-USD | 0.8054 | 1479.06 | pump +14.1% |  |
 | 2026-11-30 23:07 | buy | ZEC-USD | 828.39 | 1704.53 | pump +14.9% |  |
@@ -38,7 +38,6 @@ Last trades:
 | 2026-11-30 12:07 | buy | XCN-USD | 0.003491 | 1768.18 | pump +18.9% |  |
 | 2026-11-30 12:07 | buy | RE-USD | 0.3262 | 1769.95 | pump +68.9% |  |
 | 2026-11-30 11:55 | sell | GEOD-USD | 0.20988 | 1753.32 | trailing stop | $-17.79 (-1.00%) |
-| 2026-11-30 10:00 | sell | EUL-USD | 1.2843 | 1707.76 | trailing stop | $-65.11 (-3.67%) |
 
 ## Pump chaser, alive coins only
 
@@ -46,25 +45,25 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,480.26 | **+4.80%** |
-| Just hold Bitcoin | $9,473.92 | **-5.26%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $9,468.31 | **-5.32%** |
+| Pump chaser, alive coins only | $10,405.63 | **+4.06%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $9,406.45 | **-5.94%** |
+| Just hold Bitcoin | $9,383.98 | **-6.16%** |
 
-Closed trades: 22, winners: 8 (36%). Fees and spread paid: $484.70.
+Closed trades: 23, winners: 9 (39%). Fees and spread paid: $495.45.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| DRV-USD | 2026-11-30 13:07 | 0.37873 | 0.41781 | +9.2% | 0.396513 | 2026-12-01 13:07 |
-| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05472 | +7.3% | 0.051183 | 2026-12-01 22:07 |
-| ZEC-USD | 2026-11-30 23:07 | 828.39 | 857.13 | +2.4% | 780.399 | 2026-12-01 23:07 |
-| TRUMP-USD | 2026-12-01 03:07 | 0.8054 | 0.8196 | +0.8% | 0.74358 | 2026-12-02 03:07 |
+| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05353 | +5.0% | 0.051183 | 2026-12-01 22:07 |
+| ZEC-USD | 2026-11-30 23:07 | 828.39 | 842.67 | +0.7% | 780.399 | 2026-12-01 23:07 |
+| TRUMP-USD | 2026-12-01 03:07 | 0.8054 | 0.8351 | +2.7% | 0.75456 | 2026-12-02 03:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 14:07 | sell | DRV-USD | 0.41416 | 2138.37 | 24 hours up | $163.28 (8.27%) |
 | 2026-12-01 08:07 | sell | USELESS-USD | 0.08822 | 2204.09 | 24 hours up | $242.82 (12.38%) |
 | 2026-12-01 03:07 | buy | TRUMP-USD | 0.8054 | 1889.81 | pump +14.1% |  |
 | 2026-11-30 23:07 | buy | ZEC-USD | 828.39 | 2007.45 | pump +14.9% |  |
@@ -76,7 +75,6 @@ Last trades:
 | 2026-11-27 14:55 | sell | SKY-USD | 0.045243 | 1832.36 | trailing stop | $-168.42 (-8.42%) |
 | 2026-11-27 12:07 | sell | FET-USD | 0.12892 | 2147.92 | 24 hours up | $196.84 (10.09%) |
 | 2026-11-27 03:07 | buy | SKY-USD | 0.04891 | 2000.78 | pump +13.5% |  |
-| 2026-11-27 01:07 | sell | NEAR-USD | 3.0825 | 1923.09 | 24 hours up | $-14.22 (-0.73%) |
 
 ## Trend: Bitcoin + Ethereum
 
@@ -85,8 +83,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $9,620.66 | **-3.79%** |
-| Just hold half Bitcoin, half Ethereum | $9,576.00 | **-4.24%** |
+| Just hold Bitcoin | $9,529.32 | **-4.71%** |
+| Just hold half Bitcoin, half Ethereum | $9,483.92 | **-5.16%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
