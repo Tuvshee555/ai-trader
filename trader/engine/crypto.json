@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1978.6058404424352,
  "positions": {
-  "USELESS-USD": {
-   "qty": 22540.791015180585,
-   "entry": 0.07772,
-   "t": 1796022439.7677782,
-   "cost": 1760.6296290883338
-  },
   "DRV-USD": {
    "qty": 4468.801610986229,
    "entry": 0.37873,
@@ -41,7 +35,8 @@
   "GEOD-USD": 1796126100.0,
   "RE-USD": 1796128200.0,
   "XCN-USD": 1796128200.0,
-  "ICNT-USD": 1796136000.0
+  "ICNT-USD": 1796136000.0,
+  "USELESS-USD": 1796198834.9596913
  },
  "bench": {
   "btc": {
@@ -56,8 +51,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 47,
-  "wins": 13,
-  "fees": 890.769669061013
+  "trades": 48,
+  "wins": 14,
+  "fees": 900.7124119778092
  }
 }
