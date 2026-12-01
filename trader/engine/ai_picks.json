@@ -1,83 +1,95 @@
 {
- "session": "2026-11-23",
- "signal_date": "2026-11-20",
+ "session": "2026-12-01",
+ "signal_date": "2026-11-30",
  "model": "gpt-5.5",
  "weights": {
-  "ABBV": 0.09,
+  "PG": 0.085,
+  "ABBV": 0.085,
   "GILD": 0.08,
-  "LLY": 0.07,
-  "PG": 0.09,
-  "COST": 0.08,
-  "WMT": 0.08,
-  "KO": 0.07,
-  "CL": 0.06,
-  "DUK": 0.06,
-  "BRK.B": 0.08,
-  "V": 0.06,
-  "LIN": 0.05
+  "WMT": 0.075,
+  "BRK.B": 0.075,
+  "COST": 0.073,
+  "LLY": 0.067,
+  "KO": 0.064,
+  "V": 0.058,
+  "DUK": 0.057,
+  "CL": 0.056,
+  "LIN": 0.048,
+  "MA": 0.06,
+  "AAPL": 0.04
  },
  "picks": [
   {
+   "symbol": "PG",
+   "weight": 0.085,
+   "reason": "Defensive staple with strong 1- and 3-month relative performance and moderate volatility."
+  },
+  {
    "symbol": "ABBV",
-   "weight": 0.09,
-   "reason": "Healthcare defensiveness with positive 1- and 3-month performance and strong trend versus the 200-day average."
+   "weight": 0.085,
+   "reason": "Healthcare leader with excellent 3-month strength and durable long-term momentum."
   },
   {
    "symbol": "GILD",
    "weight": 0.08,
-   "reason": "Positive recent momentum and biotech defensiveness make it a good bear-market relative performer."
-  },
-  {
-   "symbol": "LLY",
-   "weight": 0.07,
-   "reason": "Strong long-term healthcare growth with positive 1- and 3-month returns despite the market selloff."
-  },
-  {
-   "symbol": "PG",
-   "weight": 0.09,
-   "reason": "Low-volatility consumer staples exposure with excellent 3-month relative strength."
-  },
-  {
-   "symbol": "COST",
-   "weight": 0.08,
-   "reason": "High-quality defensive retail with strong 1- and 3-month returns and below-market volatility."
+   "reason": "Biotech is showing strong recent momentum with supportive FDA-related news flow."
   },
   {
    "symbol": "WMT",
-   "weight": 0.08,
-   "reason": "Strong 3-month momentum and defensive consumer exposure should help if growth worries persist."
-  },
-  {
-   "symbol": "KO",
-   "weight": 0.07,
-   "reason": "Low volatility, positive recent returns, and staple demand provide ballast against SPY weakness."
-  },
-  {
-   "symbol": "CL",
-   "weight": 0.06,
-   "reason": "A defensive staples name with positive 1-month and 3-month performance."
-  },
-  {
-   "symbol": "DUK",
-   "weight": 0.06,
-   "reason": "Utility exposure offers low volatility and positive short-term trend in a risk-off market."
+   "weight": 0.075,
+   "reason": "Low-beta retailer with standout 3-month performance and resilient consumer exposure."
   },
   {
    "symbol": "BRK.B",
-   "weight": 0.08,
-   "reason": "Very low volatility and strong 3-month performance give diversified quality exposure without chasing tech."
+   "weight": 0.075,
+   "reason": "Very low volatility and strong recent relative strength make it a stabilizer."
+  },
+  {
+   "symbol": "COST",
+   "weight": 0.073,
+   "reason": "Quality retailer with strong 1- and 3-month momentum despite valuation concerns."
+  },
+  {
+   "symbol": "LLY",
+   "weight": 0.067,
+   "reason": "Large-cap healthcare growth name with strong 3-month performance and trend support."
+  },
+  {
+   "symbol": "KO",
+   "weight": 0.064,
+   "reason": "Defensive holding with low volatility, positive momentum, and strong trend versus its 200-day average."
   },
   {
    "symbol": "V",
-   "weight": 0.06,
-   "reason": "Quality payments exposure remains above its 200-day average with moderate volatility."
+   "weight": 0.058,
+   "reason": "Quality payments compounder with solid recent momentum and manageable volatility."
+  },
+  {
+   "symbol": "DUK",
+   "weight": 0.057,
+   "reason": "Utility exposure should help if the market remains risk-off."
+  },
+  {
+   "symbol": "CL",
+   "weight": 0.056,
+   "reason": "Consumer staples strength remains steady with good 1- and 3-month returns."
   },
   {
    "symbol": "LIN",
-   "weight": 0.05,
-   "reason": "Low volatility and steady positive trend add industrial quality without excessive cyclicality."
+   "weight": 0.048,
+   "reason": "Low-volatility industrial compounder with consistent positive momentum."
+  },
+  {
+   "symbol": "MA",
+   "weight": 0.06,
+   "reason": "Payments exposure adds quality growth with strong 3-month trend confirmation."
+  },
+  {
+   "symbol": "AAPL",
+   "weight": 0.04,
+   "reason": "Provides selective mega-cap tech exposure with positive 1-month and 3-month momentum."
   }
  ],
- "view": "SPY is in a sharp drawdown below its 200-day average, so I want to stay invested but tilt toward defensive quality, positive relative strength, and lower volatility rather than chase the most damaged high-beta names. I am keeping roughly 13% in cash as dry powder for next week and to reduce downside if the selloff continues.",
- "cash": 0.13
+ "view": "SPY is only slightly above its 200-day average after weak 1- and 3-month returns, so I want relative strength without chasing the highest-volatility AI rebound. I am keeping most of the existing defensive and quality winners to limit transaction cost, adding modest payment-platform and Apple exposure while retaining some cash.",
+ "cash": 0.077
 }
