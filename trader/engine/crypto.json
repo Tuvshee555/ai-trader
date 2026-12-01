@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 3844.7233552208754,
+ "cash": 5525.299800211572,
  "positions": {
-  "SKY-USD": {
-   "qty": 32999.659120303004,
-   "entry": 0.05048,
-   "t": 1796076435.487776,
-   "cost": 1674.1519063548596
-  },
   "ZEC-USD": {
    "qty": 2.047406432452394,
    "entry": 828.39,
@@ -28,7 +22,8 @@
   "USELESS-USD": 1796198834.9596913,
   "DRV-USD": 1796220435.648743,
   "TRUMP-USD": 1796229900.0,
-  "WLFI-USD": 1796230800.0
+  "WLFI-USD": 1796230800.0,
+  "SKY-USD": 1796245200.0
  },
  "bench": {
   "btc": {
@@ -43,8 +38,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 51,
-  "wins": 17,
-  "fees": 946.2592345076972
+  "trades": 52,
+  "wins": 18,
+  "fees": 954.7043422714696
  }
 }
