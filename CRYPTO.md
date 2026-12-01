@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-01 17:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-01 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,158.09 | **-8.42%** |
-| Just hold Bitcoin | $9,061.18 | **-9.39%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,718.40 | **-12.82%** |
+| Pump chaser, any coin | $9,171.94 | **-8.28%** |
+| Just hold Bitcoin | $9,010.06 | **-9.90%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,720.67 | **-12.79%** |
 
 Closed trades: 51, winners: 17 (33%). Fees and spread paid: $937.12.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05275 | +3.5% | 0.051183 | 2026-12-01 22:07 |
-| ZEC-USD | 2026-11-30 23:07 | 828.39 | 847.44 | +1.3% | 780.399 | 2026-12-01 23:07 |
+| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05262 | +3.2% | 0.051183 | 2026-12-01 22:07 |
+| ZEC-USD | 2026-11-30 23:07 | 828.39 | 856.3 | +2.3% | 780.399 | 2026-12-01 23:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,811.28 | **+8.11%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $9,568.62 | **-4.31%** |
-| Just hold Bitcoin | $9,407.91 | **-5.92%** |
+| Pump chaser, alive coins only | $10,827.58 | **+8.28%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $9,574.18 | **-4.26%** |
+| Just hold Bitcoin | $9,354.83 | **-6.45%** |
 
 Closed trades: 25, winners: 11 (44%). Fees and spread paid: $528.34.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05275 | +3.5% | 0.051183 | 2026-12-01 22:07 |
-| ZEC-USD | 2026-11-30 23:07 | 828.39 | 847.44 | +1.3% | 780.399 | 2026-12-01 23:07 |
+| SKY-USD | 2026-11-30 22:07 | 0.05048 | 0.05262 | +3.2% | 0.051183 | 2026-12-01 22:07 |
+| ZEC-USD | 2026-11-30 23:07 | 828.39 | 856.3 | +2.3% | 780.399 | 2026-12-01 23:07 |
 
 Last trades:
 
@@ -81,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $9,553.62 | **-4.46%** |
-| Just hold half Bitcoin, half Ethereum | $9,462.83 | **-5.37%** |
+| Just hold Bitcoin | $9,499.72 | **-5.00%** |
+| Just hold half Bitcoin, half Ethereum | $9,414.58 | **-5.85%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
