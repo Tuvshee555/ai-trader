@@ -103,3 +103,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-01 15:07,buy,WLFI-USD,0.01452,121929.4346,1779.27,pump +14.2%,,
 2026-12-01 16:45,sell,TRUMP-USD,0.9963,1827.292938,1811.43,trailing stop,332.37,22.47
 2026-12-01 17:00,sell,WLFI-USD,0.015084,121929.4346,1829.99,trailing stop,50.72,2.85
+2026-12-01 19:07,buy,ARB-USD,0.12129,15074.9006,1837.58,pump +12.1%,,
