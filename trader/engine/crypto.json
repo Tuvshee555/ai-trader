@@ -3,19 +3,20 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 7475.082169592501,
+ "cash": 7394.821036778715,
  "positions": {
-  "ARB-USD": {
-   "qty": 15074.900596117941,
-   "entry": 0.12129,
-   "t": 1796152035.799293,
-   "cost": 1837.5768667696605
+  "BILL-USD": {
+   "qty": 366435.80091468536,
+   "entry": 0.00502,
+   "t": 1796238437.5858488,
+   "cost": 1848.7052591946788
   }
  },
  "cooldown": {
   "SKY-USD": 1796245200.0,
   "ZEC-USD": 1796252836.5585034,
-  "RITUAL-USD": 1796279700.0
+  "RITUAL-USD": 1796279700.0,
+  "ARB-USD": 1796324837.5858488
  },
  "bench": {
   "btc": {
@@ -30,8 +31,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 54,
+  "trades": 55,
   "wins": 19,
-  "fees": 982.431473275145
+  "fees": 1000.5156657795147
  }
 }
