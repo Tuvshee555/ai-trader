@@ -107,3 +107,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-01 21:00,sell,SKY-USD,0.051183,32999.65912,1680.58,trailing stop,6.42,0.38
 2026-12-01 23:07,sell,ZEC-USD,830.52,2.047406432,1691.91,24 hours up,-12.62,-0.74
 2026-12-02 06:07,buy,RITUAL-USD,0.09348,19083.85056,1792.88,pump +302.6%,,
+2026-12-02 06:35,sell,RITUAL-USD,0.108,19083.85056,2050.75,trailing stop,257.87,14.38
