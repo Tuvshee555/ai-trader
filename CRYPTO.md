@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-02 19:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-02 21:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,234.33 | **-7.66%** |
-| Just hold Bitcoin | $8,885.93 | **-11.14%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,319.35 | **-16.81%** |
+| Pump chaser, any coin | $9,300.29 | **-7.00%** |
+| Just hold Bitcoin | $8,860.22 | **-11.40%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,278.15 | **-17.22%** |
 
 Closed trades: 55, winners: 19 (35%). Fees and spread paid: $1,000.52.
 
@@ -18,7 +18,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| BILL-USD | 2026-12-02 19:07 | 0.00502 | 0.00502 | -1.0% | 0.004518 | 2026-12-03 19:07 |
+| BILL-USD | 2026-12-02 19:07 | 0.00502 | 0.0052 | +2.6% | 0.004815 | 2026-12-03 19:07 |
 
 Last trades:
 
@@ -44,8 +44,8 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, alive coins only | $10,689.58 | **+6.90%** |
-| Just hold Bitcoin | $9,225.95 | **-7.74%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $9,201.40 | **-7.99%** |
+| Just hold Bitcoin | $9,199.26 | **-8.01%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $9,168.89 | **-8.31%** |
 
 Closed trades: 27, winners: 12 (44%). Fees and spread paid: $548.30.
 
@@ -77,8 +77,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $9,368.85 | **-6.31%** |
-| Just hold half Bitcoin, half Ethereum | $9,319.48 | **-6.81%** |
+| Just hold Bitcoin | $9,341.75 | **-6.58%** |
+| Just hold half Bitcoin, half Ethereum | $9,297.34 | **-7.03%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
