@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-03 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-03 07:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -9,8 +9,8 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, any coin | $9,426.03 | **-5.74%** |
-| Just hold Bitcoin | $8,444.86 | **-15.55%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,993.42 | **-20.07%** |
+| Just hold Bitcoin | $8,420.88 | **-15.79%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,021.15 | **-19.79%** |
 
 Closed trades: 56, winners: 20 (36%). Fees and spread paid: $1,010.72.
 
@@ -42,8 +42,8 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, alive coins only | $10,689.58 | **+6.90%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,822.22 | **-11.78%** |
-| Just hold Bitcoin | $8,768.00 | **-12.32%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,841.60 | **-11.58%** |
+| Just hold Bitcoin | $8,743.11 | **-12.57%** |
 
 Closed trades: 27, winners: 12 (44%). Fees and spread paid: $548.30.
 
@@ -75,8 +75,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold Bitcoin | $8,903.81 | **-10.96%** |
-| Just hold half Bitcoin, half Ethereum | $8,846.80 | **-11.53%** |
+| Just hold Bitcoin | $8,878.53 | **-11.21%** |
+| Just hold half Bitcoin, half Ethereum | $8,841.18 | **-11.59%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
