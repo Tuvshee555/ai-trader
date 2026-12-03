@@ -111,3 +111,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-02 19:07,sell,ARB-USD,0.1179,15074.9006,1768.44,24 hours up,-69.13,-3.76
 2026-12-02 19:07,buy,BILL-USD,0.00502,366435.8009,1848.71,pump +11.1%,,
 2026-12-02 23:00,sell,BILL-USD,0.005571,366435.8009,2031.21,trailing stop,182.50,9.87
+2026-12-03 08:07,buy,ALGO-USD,0.08766,21398.88696,1885.21,pump +8.2%,,
