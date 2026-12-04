@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-04 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-04 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,817.41 | **-1.83%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $8,155.23 | **-18.45%** |
-| Just hold Bitcoin | $7,879.21 | **-21.21%** |
+| Pump chaser, any coin | $9,661.80 | **-3.38%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,977.74 | **-20.22%** |
+| Just hold Bitcoin | $7,716.75 | **-22.83%** |
 
 Closed trades: 58, winners: 22 (38%). Fees and spread paid: $1,080.11.
 
@@ -18,9 +18,9 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| CT-USD | 2026-12-03 14:07 | 0.14504 | 0.14111 | -3.7% | 0.131796 | 2026-12-04 14:07 |
-| NEAR-USD | 2026-12-03 15:07 | 3.4082 | 3.4844 | +1.2% | 3.2013 | 2026-12-04 15:07 |
-| ZEC-USD | 2026-12-03 19:07 | 936.39 | 940.14 | -0.6% | 881.235 | 2026-12-04 19:07 |
+| CT-USD | 2026-12-03 14:07 | 0.14504 | 0.14464 | -1.3% | 0.13302 | 2026-12-04 14:07 |
+| NEAR-USD | 2026-12-03 15:07 | 3.4082 | 3.2701 | -5.0% | 3.2013 | 2026-12-04 15:07 |
+| ZEC-USD | 2026-12-03 19:07 | 936.39 | 901.49 | -4.7% | 881.235 | 2026-12-04 19:07 |
 
 Last trades:
 
@@ -45,9 +45,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,724.39 | **+7.24%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,897.95 | **-11.02%** |
-| Just hold Bitcoin | $8,180.71 | **-18.19%** |
+| Pump chaser, alive coins only | $10,502.88 | **+5.03%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,667.24 | **-13.33%** |
+| Just hold Bitcoin | $8,012.03 | **-19.88%** |
 
 Closed trades: 27, winners: 12 (44%). Fees and spread paid: $569.57.
 
@@ -55,8 +55,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| NEAR-USD | 2026-12-03 15:07 | 3.4082 | 3.4844 | +1.2% | 3.2013 | 2026-12-04 15:07 |
-| ZEC-USD | 2026-12-03 19:07 | 936.39 | 940.14 | -0.6% | 881.235 | 2026-12-04 19:07 |
+| NEAR-USD | 2026-12-03 15:07 | 3.4082 | 3.2701 | -5.0% | 3.2013 | 2026-12-04 15:07 |
+| ZEC-USD | 2026-12-03 19:07 | 936.39 | 901.49 | -4.7% | 881.235 | 2026-12-04 19:07 |
 
 Last trades:
 
@@ -82,8 +82,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $8,628.79 | **-13.71%** |
-| Just hold Bitcoin | $8,307.42 | **-16.93%** |
+| Just hold half Bitcoin, half Ethereum | $8,382.44 | **-16.18%** |
+| Just hold Bitcoin | $8,136.13 | **-18.64%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
