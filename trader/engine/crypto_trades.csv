@@ -120,3 +120,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-03 19:07,buy,ZEC-USD,936.39,2.076498265,1954.13,pump +19.0%,,
 2026-12-04 08:15,sell,ZEC-USD,881.235,2.076498265,1820.73,trailing stop,-133.40,-6.83
 2026-12-04 11:00,sell,CT-USD,0.134325,13512.51934,1805.99,trailing stop,-163.66,-8.31
+2026-12-04 15:07,sell,NEAR-USD,3.2645,574.1929843,1865.08,24 hours up,-101.67,-5.17
