@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5778.470245913412,
+ "cash": 7584.464060174656,
  "positions": {
-  "CT-USD": {
-   "qty": 13512.51933788611,
-   "entry": 0.14504,
-   "t": 1796306836.3342295,
-   "cost": 1969.6550837908362
-  },
   "NEAR-USD": {
    "qty": 574.19298426955,
    "entry": 3.4082,
@@ -20,7 +14,8 @@
  },
  "cooldown": {
   "STRK-USD": 1796390400.0,
-  "ZEC-USD": 1796458500.0
+  "ZEC-USD": 1796458500.0,
+  "CT-USD": 1796468400.0
  },
  "bench": {
   "btc": {
@@ -35,8 +30,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 59,
+  "trades": 60,
   "wins": 22,
-  "fees": 1089.2586555365676
+  "fees": 1098.3340013368754
  }
 }
