@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-05 13:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-05 14:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,24 +8,24 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,296.46 | **-7.04%** |
-| Just hold Bitcoin | $6,199.75 | **-38.00%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,153.98 | **-38.46%** |
+| Pump chaser, any coin | $9,395.61 | **-6.04%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,376.98 | **-36.23%** |
+| Just hold Bitcoin | $6,341.69 | **-36.58%** |
 
-Closed trades: 61, winners: 22 (36%). Fees and spread paid: $1,135.79.
+Closed trades: 62, winners: 22 (35%). Fees and spread paid: $1,144.54.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.1003 | -3.7% | 0.09774 | 2026-12-06 00:07 |
-| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.03845 | -4.9% | 0.036504 | 2026-12-06 05:07 |
-| O-USD | 2026-12-05 13:07 | 0.97304 | 0.97304 | -1.0% | 0.875736 | 2026-12-06 13:07 |
+| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.10436 | +0.2% | 0.09774 | 2026-12-06 00:07 |
+| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.04133 | +2.2% | 0.037638 | 2026-12-06 05:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 13:25 | sell | O-USD | 0.919566 | 1741.36 | trailing stop | $-119.78 (-6.44%) |
 | 2026-12-05 13:07 | buy | O-USD | 0.97304 | 1861.14 | pump +54.4% |  |
 | 2026-12-05 05:07 | buy | STRK-USD | 0.04002 | 1893.94 | pump +23.6% |  |
 | 2026-12-05 00:07 | buy | ALGO-USD | 0.1031 | 1889.91 | pump +9.7% |  |
@@ -37,7 +37,6 @@ Last trades:
 | 2026-12-03 14:07 | buy | CT-USD | 0.14504 | 1969.66 | pump +9.3% |  |
 | 2026-12-03 13:20 | sell | STRK-USD | 0.036918 | 2332.39 | trailing stop | $421.84 (22.08%) |
 | 2026-12-03 09:35 | sell | ALGO-USD | 0.08856 | 1885.61 | trailing stop | $0.40 (0.02%) |
-| 2026-12-03 09:07 | buy | STRK-USD | 0.02994 | 1910.55 | pump +11.3% |  |
 
 ## Pump chaser, alive coins only
 
@@ -45,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,274.41 | **+2.74%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $6,744.20 | **-32.56%** |
-| Just hold Bitcoin | $6,436.99 | **-35.63%** |
+| Pump chaser, alive coins only | $10,505.90 | **+5.06%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $6,979.38 | **-30.21%** |
+| Just hold Bitcoin | $6,584.36 | **-34.16%** |
 
 Closed trades: 29, winners: 12 (41%). Fees and spread paid: $610.54.
 
@@ -55,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.1003 | -3.7% | 0.09774 | 2026-12-06 00:07 |
-| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.03845 | -4.9% | 0.036504 | 2026-12-06 05:07 |
+| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.10436 | +0.2% | 0.09774 | 2026-12-06 00:07 |
+| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.04133 | +2.2% | 0.037638 | 2026-12-06 05:07 |
 
 Last trades:
 
@@ -82,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $6,804.50 | **-31.95%** |
-| Just hold Bitcoin | $6,536.69 | **-34.63%** |
+| Just hold half Bitcoin, half Ethereum | $6,948.79 | **-30.51%** |
+| Just hold Bitcoin | $6,686.34 | **-33.14%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
