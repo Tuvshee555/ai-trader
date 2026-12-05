@@ -59,3 +59,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-04 15:07,sell,NEAR-USD,3.2645,624.1651588,2027.40,24 hours up,-110.52,-5.17
 2026-12-05 00:07,buy,ALGO-USD,0.1031,20138.31262,2086.64,pump +9.7%,,
 2026-12-05 05:07,buy,STRK-USD,0.04002,51991.16572,2091.09,pump +23.6%,,
+2026-12-05 16:20,sell,STRK-USD,0.044991,51991.16572,2327.44,trailing stop,236.35,11.30
