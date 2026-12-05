@@ -126,3 +126,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-05 13:07,buy,O-USD,0.97304,1903.194386,1861.14,pump +54.4%,,
 2026-12-05 13:25,sell,O-USD,0.919566,1903.194386,1741.36,trailing stop,-119.78,-6.44
 2026-12-05 16:20,sell,STRK-USD,0.044991,47089.34324,2108.00,trailing stop,214.07,11.30
+2026-12-05 23:07,buy,HBAR-USD,0.0513,38747.43612,1997.68,pump +26.6%,,
