@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-05 09:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-05 11:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,429.63 | **-5.70%** |
-| Just hold Bitcoin | $6,715.45 | **-32.85%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,611.70 | **-33.88%** |
+| Pump chaser, any coin | $9,329.25 | **-6.71%** |
+| Just hold Bitcoin | $6,519.02 | **-34.81%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,464.62 | **-35.35%** |
 
 Closed trades: 61, winners: 22 (36%). Fees and spread paid: $1,126.53.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.10335 | -0.8% | 0.09774 | 2026-12-06 00:07 |
-| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.0399 | -1.3% | 0.036333 | 2026-12-06 05:07 |
+| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.10048 | -3.5% | 0.09774 | 2026-12-06 00:07 |
+| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.03888 | -3.8% | 0.036504 | 2026-12-06 05:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,411.22 | **+4.11%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,255.58 | **-27.44%** |
-| Just hold Bitcoin | $6,972.43 | **-30.28%** |
+| Pump chaser, alive coins only | $10,300.39 | **+3.00%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,103.33 | **-28.97%** |
+| Just hold Bitcoin | $6,768.48 | **-32.32%** |
 
 Closed trades: 29, winners: 12 (41%). Fees and spread paid: $610.54.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.10335 | -0.8% | 0.09774 | 2026-12-06 00:07 |
-| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.0399 | -1.3% | 0.036333 | 2026-12-06 05:07 |
+| ALGO-USD | 2026-12-05 00:07 | 0.1031 | 0.10048 | -3.5% | 0.09774 | 2026-12-06 00:07 |
+| STRK-USD | 2026-12-05 05:07 | 0.04002 | 0.03888 | -3.8% | 0.036504 | 2026-12-06 05:07 |
 
 Last trades:
 
@@ -81,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,444.23 | **-25.56%** |
-| Just hold Bitcoin | $7,080.42 | **-29.20%** |
+| Just hold half Bitcoin, half Ethereum | $7,306.63 | **-26.93%** |
+| Just hold Bitcoin | $6,873.31 | **-31.27%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
