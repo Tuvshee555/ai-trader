@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-06 12:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-06 13:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,24 +8,28 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,698.65 | **-3.01%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,956.88 | **-30.43%** |
-| Just hold Bitcoin | $6,713.21 | **-32.87%** |
+| Pump chaser, any coin | $9,678.86 | **-3.21%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,271.41 | **-27.29%** |
+| Just hold Bitcoin | $6,954.62 | **-30.45%** |
 
-Closed trades: 66, winners: 24 (36%). Fees and spread paid: $1,234.58.
+Closed trades: 66, winners: 24 (36%). Fees and spread paid: $1,253.87.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| CT-USD | 2026-12-06 04:07 | 0.14275 | 0.13889 | -3.7% | 0.128772 | 2026-12-07 04:07 |
-| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.36039 | +2.6% | 0.328329 | 2026-12-07 04:07 |
-| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.08228 | -1.6% | 0.075258 | 2026-12-07 11:07 |
+| CT-USD | 2026-12-06 04:07 | 0.14275 | 0.13797 | -4.3% | 0.128772 | 2026-12-07 04:07 |
+| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.3602 | +2.6% | 0.328329 | 2026-12-07 04:07 |
+| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.08284 | -0.9% | 0.076203 | 2026-12-07 11:07 |
+| ARB-USD | 2026-12-06 13:07 | 0.11713 | 0.11713 | -1.0% | 0.105417 | 2026-12-07 13:07 |
+| INJ-USD | 2026-12-06 13:07 | 5.439 | 5.439 | -1.0% | 4.8951 | 2026-12-07 13:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 13:07 | buy | INJ-USD | 5.439 | 1937.70 | pump +20.8% |  |
+| 2026-12-06 13:07 | buy | ARB-USD | 0.11713 | 1939.63 | pump +29.0% |  |
 | 2026-12-06 11:07 | buy | USELESS-USD | 0.08279 | 1935.21 | pump +19.8% |  |
 | 2026-12-06 04:07 | buy | DRV-USD | 0.34765 | 1942.26 | pump +10.6% |  |
 | 2026-12-06 04:07 | buy | CT-USD | 0.14275 | 1944.19 | pump +12.0% |  |
@@ -36,8 +40,6 @@ Last trades:
 | 2026-12-05 23:07 | buy | HBAR-USD | 0.0513 | 1997.68 | pump +26.6% |  |
 | 2026-12-05 16:20 | sell | STRK-USD | 0.044991 | 2108.00 | trailing stop | $214.07 (11.30%) |
 | 2026-12-05 13:25 | sell | O-USD | 0.919566 | 1741.36 | trailing stop | $-119.78 (-6.44%) |
-| 2026-12-05 13:07 | buy | O-USD | 0.97304 | 1861.14 | pump +54.4% |  |
-| 2026-12-05 05:07 | buy | STRK-USD | 0.04002 | 1893.94 | pump +23.6% |  |
 
 ## Pump chaser, alive coins only
 
@@ -45,23 +47,29 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $11,138.49 | **+11.38%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,578.85 | **-24.21%** |
-| Just hold Bitcoin | $6,970.10 | **-30.30%** |
+| Pump chaser, alive coins only | $11,119.18 | **+11.19%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,902.72 | **-20.97%** |
+| Just hold Bitcoin | $7,220.74 | **-27.79%** |
 
-Closed trades: 32, winners: 14 (44%). Fees and spread paid: $679.29.
+Closed trades: 32, winners: 14 (44%). Fees and spread paid: $712.37.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.36039 | +2.6% | 0.328329 | 2026-12-07 04:07 |
-| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.08228 | -1.6% | 0.075258 | 2026-12-07 11:07 |
+| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.3602 | +2.6% | 0.328329 | 2026-12-07 04:07 |
+| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.08284 | -0.9% | 0.076203 | 2026-12-07 11:07 |
+| INJ-USD | 2026-12-06 13:07 | 5.439 | 5.439 | -1.0% | 4.8951 | 2026-12-07 13:07 |
+| XLM-USD | 2026-12-06 13:07 | 0.119196 | 0.119196 | -1.0% | 0.107276 | 2026-12-07 13:07 |
+| NEAR-USD | 2026-12-06 13:07 | 2.9673 | 2.9673 | -1.0% | 2.67057 | 2026-12-07 13:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 13:07 | buy | NEAR-USD | 2.9673 | 2190.29 | pump +16.5% |  |
+| 2026-12-06 13:07 | buy | XLM-USD | 0.119196 | 2228.23 | pump +17.2% |  |
+| 2026-12-06 13:07 | buy | INJ-USD | 5.439 | 2230.45 | pump +20.8% |  |
 | 2026-12-06 11:07 | buy | USELESS-USD | 0.08279 | 2225.69 | pump +19.8% |  |
 | 2026-12-06 04:07 | buy | DRV-USD | 0.34765 | 2218.67 | pump +10.6% |  |
 | 2026-12-06 03:00 | sell | HBAR-USD | 0.049725 | 2142.03 | trailing stop | $-90.06 (-4.03%) |
@@ -71,9 +79,6 @@ Last trades:
 | 2026-12-05 05:07 | buy | STRK-USD | 0.04002 | 2091.09 | pump +23.6% |  |
 | 2026-12-05 00:07 | buy | ALGO-USD | 0.1031 | 2086.64 | pump +9.7% |  |
 | 2026-12-04 15:07 | sell | NEAR-USD | 3.2645 | 2027.40 | 24 hours up | $-110.52 (-5.17%) |
-| 2026-12-04 08:15 | sell | ZEC-USD | 881.235 | 1990.74 | trailing stop | $-145.86 (-6.83%) |
-| 2026-12-03 19:07 | buy | ZEC-USD | 936.39 | 2136.60 | pump +19.0% |  |
-| 2026-12-03 15:07 | buy | NEAR-USD | 3.4082 | 2137.92 | pump +9.8% |  |
 
 ## Trend: Bitcoin + Ethereum
 
@@ -82,8 +87,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,436.46 | **-25.64%** |
-| Just hold Bitcoin | $7,078.05 | **-29.22%** |
+| Just hold half Bitcoin, half Ethereum | $7,650.16 | **-23.50%** |
+| Just hold Bitcoin | $7,332.58 | **-26.67%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
