@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5656.237805820545,
+ "cash": 8011.542009407327,
  "positions": {
-  "ALGO-USD": {
-   "qty": 18239.63556096697,
-   "entry": 0.1031,
-   "t": 1796429235.6115854,
-   "cost": 1889.9089584673727
-  },
   "HBAR-USD": {
    "qty": 38747.43611993012,
    "entry": 0.0513,
@@ -20,7 +14,8 @@
  },
  "cooldown": {
   "O-USD": 1796563500.0,
-  "STRK-USD": 1796574000.0
+  "STRK-USD": 1796574000.0,
+  "ALGO-USD": 1796602038.368397
  },
  "bench": {
   "btc": {
@@ -35,8 +30,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 63,
-  "wins": 23,
-  "fees": 1165.0730621810776
+  "trades": 64,
+  "wins": 24,
+  "fees": 1176.9087616965892
  }
 }

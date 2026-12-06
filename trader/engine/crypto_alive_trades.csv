@@ -61,3 +61,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-05 05:07,buy,STRK-USD,0.04002,51991.16572,2091.09,pump +23.6%,,
 2026-12-05 16:20,sell,STRK-USD,0.044991,51991.16572,2327.44,trailing stop,236.35,11.30
 2026-12-05 23:07,buy,HBAR-USD,0.0513,43293.92777,2232.08,pump +26.6%,,
+2026-12-06 00:07,sell,ALGO-USD,0.12978,20138.31262,2600.48,24 hours up,513.84,24.63
