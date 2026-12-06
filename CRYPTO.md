@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-06 04:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-06 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,701.63 | **-2.98%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,717.28 | **-32.83%** |
-| Just hold Bitcoin | $6,590.15 | **-34.10%** |
+| Pump chaser, any coin | $9,632.89 | **-3.67%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,756.98 | **-32.43%** |
+| Just hold Bitcoin | $6,563.61 | **-34.36%** |
 
 Closed trades: 66, winners: 24 (36%). Fees and spread paid: $1,224.95.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| CT-USD | 2026-12-06 04:07 | 0.14275 | 0.14275 | -1.0% | 0.128475 | 2026-12-07 04:07 |
-| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.34765 | -1.0% | 0.312885 | 2026-12-07 04:07 |
+| CT-USD | 2026-12-06 04:07 | 0.14275 | 0.13792 | -4.3% | 0.128772 | 2026-12-07 04:07 |
+| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.34706 | -1.2% | 0.314622 | 2026-12-07 04:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $11,082.30 | **+10.82%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,330.52 | **-26.69%** |
-| Just hold Bitcoin | $6,842.33 | **-31.58%** |
+| Pump chaser, alive coins only | $11,078.56 | **+10.79%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,349.49 | **-26.51%** |
+| Just hold Bitcoin | $6,814.77 | **-31.85%** |
 
 Closed trades: 32, winners: 14 (44%). Fees and spread paid: $668.21.
 
@@ -54,7 +54,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.34765 | -1.0% | 0.312885 | 2026-12-07 04:07 |
+| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.34706 | -1.2% | 0.314622 | 2026-12-07 04:07 |
 
 Last trades:
 
@@ -80,8 +80,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,342.57 | **-26.57%** |
-| Just hold Bitcoin | $6,948.31 | **-30.52%** |
+| Just hold half Bitcoin, half Ethereum | $7,323.55 | **-26.76%** |
+| Just hold Bitcoin | $6,920.32 | **-30.80%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
