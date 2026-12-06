@@ -63,3 +63,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-05 23:07,buy,HBAR-USD,0.0513,43293.92777,2232.08,pump +26.6%,,
 2026-12-06 00:07,sell,ALGO-USD,0.12978,20138.31262,2600.48,24 hours up,513.84,24.63
 2026-12-06 03:00,sell,HBAR-USD,0.049725,43293.92777,2142.03,trailing stop,-90.06,-4.03
+2026-12-06 04:07,buy,DRV-USD,0.34765,6350.150575,2218.67,pump +10.6%,,
