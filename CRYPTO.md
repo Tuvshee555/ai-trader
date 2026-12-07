@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-07 01:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-07 02:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,338.75 | **-6.61%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,219.01 | **-27.81%** |
-| Just hold Bitcoin | $6,867.15 | **-31.33%** |
+| Pump chaser, any coin | $9,444.57 | **-5.55%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,310.16 | **-26.90%** |
+| Just hold Bitcoin | $6,967.12 | **-30.33%** |
 
 Closed trades: 66, winners: 24 (36%). Fees and spread paid: $1,253.87.
 
@@ -18,11 +18,11 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| CT-USD | 2026-12-06 04:07 | 0.14275 | 0.13532 | -6.1% | 0.128772 | 2026-12-07 04:07 |
-| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.35503 | +1.1% | 0.329814 | 2026-12-07 04:07 |
-| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.0796 | -4.8% | 0.076203 | 2026-12-07 11:07 |
-| ARB-USD | 2026-12-06 13:07 | 0.11713 | 0.1086 | -8.2% | 0.105876 | 2026-12-07 13:07 |
-| INJ-USD | 2026-12-06 13:07 | 5.439 | 5.271 | -4.1% | 5.0436 | 2026-12-07 13:07 |
+| CT-USD | 2026-12-06 04:07 | 0.14275 | 0.13612 | -5.6% | 0.128772 | 2026-12-07 04:07 |
+| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.35899 | +2.2% | 0.329814 | 2026-12-07 04:07 |
+| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.08108 | -3.0% | 0.076203 | 2026-12-07 11:07 |
+| ARB-USD | 2026-12-06 13:07 | 0.11713 | 0.10995 | -7.1% | 0.105876 | 2026-12-07 13:07 |
+| INJ-USD | 2026-12-06 13:07 | 5.439 | 5.317 | -3.2% | 5.0436 | 2026-12-07 13:07 |
 
 Last trades:
 
@@ -47,9 +47,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,811.55 | **+8.12%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,812.75 | **-21.87%** |
-| Just hold Bitcoin | $7,129.93 | **-28.70%** |
+| Pump chaser, alive coins only | $10,936.74 | **+9.37%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,911.16 | **-20.89%** |
+| Just hold Bitcoin | $7,233.73 | **-27.66%** |
 
 Closed trades: 32, winners: 14 (44%). Fees and spread paid: $712.37.
 
@@ -57,11 +57,11 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.35503 | +1.1% | 0.329814 | 2026-12-07 04:07 |
-| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.0796 | -4.8% | 0.076203 | 2026-12-07 11:07 |
-| INJ-USD | 2026-12-06 13:07 | 5.439 | 5.271 | -4.1% | 5.0436 | 2026-12-07 13:07 |
-| XLM-USD | 2026-12-06 13:07 | 0.119196 | 0.11826 | -1.8% | 0.109661 | 2026-12-07 13:07 |
-| NEAR-USD | 2026-12-06 13:07 | 2.9673 | 2.8282 | -5.6% | 2.72979 | 2026-12-07 13:07 |
+| DRV-USD | 2026-12-06 04:07 | 0.34765 | 0.35899 | +2.2% | 0.329814 | 2026-12-07 04:07 |
+| USELESS-USD | 2026-12-06 11:07 | 0.08279 | 0.08108 | -3.0% | 0.076203 | 2026-12-07 11:07 |
+| INJ-USD | 2026-12-06 13:07 | 5.439 | 5.317 | -3.2% | 5.0436 | 2026-12-07 13:07 |
+| XLM-USD | 2026-12-06 13:07 | 0.119196 | 0.119794 | -0.5% | 0.109661 | 2026-12-07 13:07 |
+| NEAR-USD | 2026-12-06 13:07 | 2.9673 | 2.8461 | -5.0% | 2.72979 | 2026-12-07 13:07 |
 
 Last trades:
 
@@ -87,8 +87,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,564.69 | **-24.35%** |
-| Just hold Bitcoin | $7,240.36 | **-27.60%** |
+| Just hold half Bitcoin, half Ethereum | $7,694.50 | **-23.06%** |
+| Just hold Bitcoin | $7,345.76 | **-26.54%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
