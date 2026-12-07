@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-07 13:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-07 15:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,23 +8,23 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,040.10 | **-9.60%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,352.05 | **-26.48%** |
-| Just hold Bitcoin | $7,001.27 | **-29.99%** |
+| Pump chaser, any coin | $9,167.83 | **-8.32%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,459.65 | **-25.40%** |
+| Just hold Bitcoin | $7,000.30 | **-30.00%** |
 
-Closed trades: 72, winners: 25 (35%). Fees and spread paid: $1,336.05.
+Closed trades: 73, winners: 26 (36%). Fees and spread paid: $1,346.09.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.072 | -1.8% | 0.99405 | 2026-12-08 06:07 |
-| ZETA-USD | 2026-12-07 12:58 | 0.044681 | 0.046902 | +3.9% | 0.0424422 | 2026-12-08 12:58 |
+| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.0743 | -1.5% | 0.99405 | 2026-12-08 06:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 14:20 | sell | ZETA-USD | 0.0502515 | 1997.62 | trailing stop | $203.59 (11.35%) |
 | 2026-12-07 13:07 | sell | INJ-USD | 5.171 | 1823.89 | 24 hours up | $-113.81 (-5.87%) |
 | 2026-12-07 12:58 | buy | ZETA-USD | 0.044681 | 1794.03 | pump +49.8% |  |
 | 2026-12-07 12:00 | sell | ARB-USD | 0.105876 | 1735.82 | trailing stop | $-203.81 (-10.51%) |
@@ -36,7 +36,6 @@ Last trades:
 | 2026-12-07 04:07 | sell | CT-USD | 0.13602 | 1834.10 | 24 hours up | $-110.09 (-5.66%) |
 | 2026-12-06 13:07 | buy | INJ-USD | 5.439 | 1937.70 | pump +20.8% |  |
 | 2026-12-06 13:07 | buy | ARB-USD | 0.11713 | 1939.63 | pump +29.0% |  |
-| 2026-12-06 11:07 | buy | USELESS-USD | 0.08279 | 1935.21 | pump +19.8% |  |
 
 ## Pump chaser, alive coins only
 
@@ -44,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,669.58 | **+6.70%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,921.87 | **-20.78%** |
-| Just hold Bitcoin | $7,269.18 | **-27.31%** |
+| Pump chaser, alive coins only | $10,674.16 | **+6.74%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,029.29 | **-19.71%** |
+| Just hold Bitcoin | $7,268.17 | **-27.32%** |
 
 Closed trades: 37, winners: 16 (43%). Fees and spread paid: $776.88.
 
@@ -54,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.072 | -1.8% | 0.99405 | 2026-12-08 06:07 |
+| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.0743 | -1.5% | 0.99405 | 2026-12-08 06:07 |
 
 Last trades:
 
@@ -80,8 +79,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,763.19 | **-22.37%** |
-| Just hold Bitcoin | $7,381.77 | **-26.18%** |
+| Just hold half Bitcoin, half Ethereum | $7,742.12 | **-22.58%** |
+| Just hold Bitcoin | $7,380.75 | **-26.19%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 

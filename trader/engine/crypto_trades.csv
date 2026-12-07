@@ -145,3 +145,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-07 12:00,sell,ARB-USD,0.105876,16477.2496,1735.82,trailing stop,-203.81,-10.51
 2026-12-07 12:58,buy,ZETA-USD,0.044681,39952.21708,1794.03,pump +49.8%,,
 2026-12-07 13:07,sell,INJ-USD,5.171,354.4879329,1823.89,24 hours up,-113.81,-5.87
+2026-12-07 14:20,sell,ZETA-USD,0.0502515,39952.21708,1997.62,trailing stop,203.59,11.35
