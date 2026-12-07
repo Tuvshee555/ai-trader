@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 3558.417245758781,
+ "cash": 5294.239797941975,
  "positions": {
-  "ARB-USD": {
-   "qty": 16477.249599305545,
-   "entry": 0.11713,
-   "t": 1796562434.633965,
-   "cost": 1939.6301467944916
-  },
   "INJ-USD": {
    "qty": 354.4879329312118,
    "entry": 5.439,
@@ -28,7 +22,8 @@
   "CT-USD": 1796702835.9706085,
   "DRV-USD": 1796702835.9706085,
   "USELESS-USD": 1796727600.0,
-  "AZTEC-USD": 1796725500.0
+  "AZTEC-USD": 1796725500.0,
+  "ARB-USD": 1796731200.0
  },
  "bench": {
   "btc": {
@@ -43,8 +38,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 70,
+  "trades": 71,
   "wins": 25,
-  "fees": 1309.2339795376795
+  "fees": 1317.9567059305598
  }
 }

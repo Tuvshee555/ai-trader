@@ -142,3 +142,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-07 09:07,buy,AZTEC-USD,0.01187,158711.4764,1893.32,pump +70.8%,,
 2026-12-07 11:00,sell,USELESS-USD,0.076968,23258.61787,1781.22,trailing stop,-153.99,-7.96
 2026-12-07 10:25,sell,AZTEC-USD,0.010746,158711.4764,1696.99,trailing stop,-196.34,-10.37
+2026-12-07 12:00,sell,ARB-USD,0.105876,16477.2496,1735.82,trailing stop,-203.81,-10.51
