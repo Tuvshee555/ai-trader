@@ -70,3 +70,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-06 13:07,buy,NEAR-USD,2.9673,734.4712793,2190.29,pump +16.5%,,
 2026-12-07 04:07,sell,DRV-USD,0.35854,6350.150575,2265.40,24 hours up,46.73,2.11
 2026-12-07 06:07,buy,RENDER-USD,1.0803,1991.467862,2162.14,pump +8.1%,,
+2026-12-07 11:00,sell,USELESS-USD,0.076968,26749.85365,2048.59,trailing stop,-177.11,-7.96
