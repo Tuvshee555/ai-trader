@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 3602.7932485223814,
+ "cash": 5384.996449566156,
  "positions": {
-  "PONS-USD": {
-   "qty": 16402.554908643717,
-   "entry": 0.1111,
-   "t": 1796670436.4029937,
-   "cost": 1831.4354696020685
-  },
   "FIGHT-USD": {
    "qty": 72413.51595282415,
    "entry": 0.02466,
@@ -26,7 +20,8 @@
  },
  "cooldown": {
   "RENDER-USD": 1796796436.3795283,
-  "APE-USD": 1796811300.0
+  "APE-USD": 1796811300.0,
+  "PONS-USD": 1796846838.0710623
  },
  "bench": {
   "btc": {
@@ -41,8 +36,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 75,
+  "trades": 76,
   "wins": 26,
-  "fees": 1399.8883668147794
+  "fees": 1408.8441617948988
  }
 }
