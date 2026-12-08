@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-07 19:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-08 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,148.07 | **-8.52%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,440.35 | **-25.60%** |
-| Just hold Bitcoin | $7,098.01 | **-29.02%** |
+| Pump chaser, any coin | $9,156.27 | **-8.44%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,329.90 | **-26.70%** |
+| Just hold Bitcoin | $7,087.10 | **-29.13%** |
 
 Closed trades: 73, winners: 26 (36%). Fees and spread paid: $1,355.20.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.0681 | -2.1% | 0.99405 | 2026-12-08 06:07 |
-| PONS-USD | 2026-12-07 19:07 | 0.1111 | 0.1111 | -1.0% | 0.09999 | 2026-12-08 19:07 |
+| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.0786 | -1.2% | 0.99405 | 2026-12-08 06:07 |
+| PONS-USD | 2026-12-07 19:07 | 0.1111 | 0.1105 | -1.5% | 0.10404 | 2026-12-08 19:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,651.21 | **+6.51%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,997.31 | **-20.03%** |
-| Just hold Bitcoin | $7,369.61 | **-26.30%** |
+| Pump chaser, alive coins only | $10,660.66 | **+6.61%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,884.39 | **-21.16%** |
+| Just hold Bitcoin | $7,358.29 | **-26.42%** |
 
 Closed trades: 37, winners: 16 (43%). Fees and spread paid: $787.49.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.0681 | -2.1% | 0.99405 | 2026-12-08 06:07 |
-| PONS-USD | 2026-12-07 19:07 | 0.1111 | 0.1111 | -1.0% | 0.09999 | 2026-12-08 19:07 |
+| RENDER-USD | 2026-12-07 06:07 | 1.0803 | 1.0786 | -1.2% | 0.99405 | 2026-12-08 06:07 |
+| PONS-USD | 2026-12-07 19:07 | 0.1111 | 0.1105 | -1.5% | 0.10404 | 2026-12-08 19:07 |
 
 Last trades:
 
@@ -81,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,791.27 | **-22.09%** |
-| Just hold Bitcoin | $7,483.76 | **-25.16%** |
+| Just hold half Bitcoin, half Ethereum | $7,745.35 | **-22.55%** |
+| Just hold Bitcoin | $7,472.26 | **-25.28%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
