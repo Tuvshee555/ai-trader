@@ -150,3 +150,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-08 06:07,sell,RENDER-USD,1.0841,1718.430604,1853.64,24 hours up,-12.07,-0.65
 2026-12-08 06:07,buy,APE-USD,0.04841,37748.24872,1836.53,pump +31.4%,,
 2026-12-08 10:15,sell,APE-USD,0.044631,37748.24872,1676.32,trailing stop,-160.21,-8.72
+2026-12-08 12:07,buy,FIGHT-USD,0.02466,72413.51595,1794.65,pump +18.0%,,
