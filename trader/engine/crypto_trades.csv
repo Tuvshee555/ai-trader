@@ -158,3 +158,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-09 04:15,sell,NMR-USD,7.569,222.5606744,1676.14,trailing stop,-146.80,-8.05
 2026-12-09 08:07,buy,USELESS-USD,0.08925,19878.06279,1782.99,pump +8.8%,,
 2026-12-09 12:05,sell,ENA-USD,0.101547,17872.14326,1805.79,trailing stop,19.52,1.09
+2026-12-09 14:07,buy,AERO-USD,0.33313,5228.795211,1750.58,pump +11.2%,,
