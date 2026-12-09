@@ -81,3 +81,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-08 20:07,sell,PONS-USD,0.1092,19097.6987,2075.04,24 hours up,-57.32,-2.69
 2026-12-09 03:35,sell,FIGHT-USD,0.025488,85816.4978,2176.35,trailing stop,49.54,2.33
 2026-12-09 08:07,buy,USELESS-USD,0.08925,23945.52619,2147.82,pump +8.8%,,
+2026-12-09 12:05,sell,ENA-USD,0.101547,21178.9301,2139.90,trailing stop,23.13,1.09
