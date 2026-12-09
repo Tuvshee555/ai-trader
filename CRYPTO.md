@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-09 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-09 01:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,23 +8,25 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,080.54 | **-9.19%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,314.70 | **-26.85%** |
-| Just hold Bitcoin | $7,064.40 | **-29.36%** |
+| Pump chaser, any coin | $9,105.62 | **-8.94%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,318.11 | **-26.82%** |
+| Just hold Bitcoin | $7,065.72 | **-29.34%** |
 
-Closed trades: 76, winners: 26 (34%). Fees and spread paid: $1,408.84.
+Closed trades: 76, winners: 26 (34%). Fees and spread paid: $1,417.91.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| FIGHT-USD | 2026-12-08 12:07 | 0.02466 | 0.0239 | -4.0% | 0.022194 | 2026-12-09 12:07 |
-| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.10994 | +9.4% | 0.101547 | 2026-12-09 18:07 |
+| FIGHT-USD | 2026-12-08 12:07 | 0.02466 | 0.02411 | -3.2% | 0.022194 | 2026-12-09 12:07 |
+| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.111 | +10.5% | 0.101547 | 2026-12-09 18:07 |
+| NMR-USD | 2026-12-09 01:07 | 8.15 | 8.15 | -1.0% | 7.335 | 2026-12-10 01:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 01:07 | buy | NMR-USD | 8.15 | 1822.94 | pump +29.8% |  |
 | 2026-12-08 20:07 | sell | PONS-USD | 0.1092 | 1782.20 | 24 hours up | $-49.23 (-2.69%) |
 | 2026-12-08 18:07 | buy | ENA-USD | 0.09945 | 1786.27 | pump +10.5% |  |
 | 2026-12-08 12:07 | buy | FIGHT-USD | 0.02466 | 1794.65 | pump +18.0% |  |
@@ -36,7 +38,6 @@ Last trades:
 | 2026-12-07 13:07 | sell | INJ-USD | 5.171 | 1823.89 | 24 hours up | $-113.81 (-5.87%) |
 | 2026-12-07 12:58 | buy | ZETA-USD | 0.044681 | 1794.03 | pump +49.8% |  |
 | 2026-12-07 12:00 | sell | ARB-USD | 0.105876 | 1735.82 | trailing stop | $-203.81 (-10.51%) |
-| 2026-12-07 10:25 | sell | AZTEC-USD | 0.010746 | 1696.99 | trailing stop | $-196.34 (-10.37%) |
 
 ## Pump chaser, alive coins only
 
@@ -44,9 +45,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,761.40 | **+7.61%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,856.68 | **-21.43%** |
-| Just hold Bitcoin | $7,334.72 | **-26.65%** |
+| Pump chaser, alive coins only | $10,801.87 | **+8.02%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,861.83 | **-21.38%** |
+| Just hold Bitcoin | $7,336.10 | **-26.64%** |
 
 Closed trades: 39, winners: 16 (41%). Fees and spread paid: $829.82.
 
@@ -54,8 +55,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| FIGHT-USD | 2026-12-08 12:07 | 0.02466 | 0.0239 | -4.0% | 0.022194 | 2026-12-09 12:07 |
-| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.10994 | +9.4% | 0.101547 | 2026-12-09 18:07 |
+| FIGHT-USD | 2026-12-08 12:07 | 0.02466 | 0.02411 | -3.2% | 0.022194 | 2026-12-09 12:07 |
+| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.111 | +10.5% | 0.101547 | 2026-12-09 18:07 |
 
 Last trades:
 
@@ -81,8 +82,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,695.26 | **-23.05%** |
-| Just hold Bitcoin | $7,448.33 | **-25.52%** |
+| Just hold half Bitcoin, half Ethereum | $7,686.23 | **-23.14%** |
+| Just hold Bitcoin | $7,449.72 | **-25.50%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
