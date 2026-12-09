@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-09 19:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-09 21:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $8,928.94 | **-10.71%** |
-| Just hold Bitcoin | $7,428.98 | **-25.71%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,126.86 | **-28.73%** |
+| Pump chaser, any coin | $8,956.18 | **-10.44%** |
+| Just hold Bitcoin | $7,488.05 | **-25.12%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,299.23 | **-27.01%** |
 
 Closed trades: 81, winners: 29 (36%). Fees and spread paid: $1,489.15.
 
@@ -18,7 +18,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.32683 | -2.9% | 0.31275 | 2026-12-10 14:07 |
+| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.33204 | -1.3% | 0.31275 | 2026-12-10 14:07 |
 
 Last trades:
 
@@ -43,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,423.04 | **+4.23%** |
-| Just hold Bitcoin | $7,713.25 | **-22.87%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,624.39 | **-23.76%** |
+| Pump chaser, alive coins only | $10,455.86 | **+4.56%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,812.81 | **-21.87%** |
+| Just hold Bitcoin | $7,774.59 | **-22.25%** |
 
 Closed trades: 42, winners: 18 (43%). Fees and spread paid: $882.35.
 
@@ -53,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.32683 | -2.9% | 0.31275 | 2026-12-10 14:07 |
+| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.33204 | -1.3% | 0.31275 | 2026-12-10 14:07 |
 
 Last trades:
 
@@ -79,8 +79,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $8,027.65 | **-19.72%** |
-| Just hold Bitcoin | $7,832.72 | **-21.67%** |
+| Just hold half Bitcoin, half Ethereum | $8,139.43 | **-18.61%** |
+| Just hold Bitcoin | $7,895.01 | **-21.05%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
