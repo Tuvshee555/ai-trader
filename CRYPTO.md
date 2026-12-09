@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-09 17:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-09 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,24 +8,24 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $8,750.53 | **-12.49%** |
-| Just hold Bitcoin | $7,584.27 | **-24.16%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,305.45 | **-26.95%** |
+| Pump chaser, any coin | $8,917.90 | **-10.82%** |
+| Just hold Bitcoin | $7,597.39 | **-24.03%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,270.99 | **-27.29%** |
 
-Closed trades: 79, winners: 28 (35%). Fees and spread paid: $1,470.93.
+Closed trades: 80, winners: 28 (35%). Fees and spread paid: $1,478.96.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-12-09 08:07 | 0.08925 | 0.08287 | -8.1% | 0.080703 | 2026-12-10 08:07 |
-| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.33757 | +0.3% | 0.31275 | 2026-12-10 14:07 |
-| ALLO-USD | 2026-12-09 17:07 | 0.1645 | 0.1645 | -1.0% | 0.14805 | 2026-12-10 17:07 |
+| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.33659 | +0.0% | 0.31275 | 2026-12-10 14:07 |
+| ALLO-USD | 2026-12-09 17:07 | 0.1645 | 0.1856 | +11.7% | 0.17217 | 2026-12-10 17:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 17:25 | sell | USELESS-USD | 0.080703 | 1596.20 | trailing stop | $-186.79 (-10.48%) |
 | 2026-12-09 17:07 | buy | ALLO-USD | 0.1645 | 1751.85 | pump +58.2% |  |
 | 2026-12-09 14:07 | buy | AERO-USD | 0.33313 | 1750.58 | pump +11.2% |  |
 | 2026-12-09 12:05 | sell | ENA-USD | 0.101547 | 1805.79 | trailing stop | $19.52 (1.09%) |
@@ -37,7 +37,6 @@ Last trades:
 | 2026-12-08 18:07 | buy | ENA-USD | 0.09945 | 1786.27 | pump +10.5% |  |
 | 2026-12-08 12:07 | buy | FIGHT-USD | 0.02466 | 1794.65 | pump +18.0% |  |
 | 2026-12-08 10:15 | sell | APE-USD | 0.044631 | 1676.32 | trailing stop | $-160.21 (-8.72%) |
-| 2026-12-08 06:07 | buy | APE-USD | 0.04841 | 1836.53 | pump +31.4% |  |
 
 ## Pump chaser, alive coins only
 
@@ -45,23 +44,23 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,552.25 | **+5.52%** |
-| Just hold Bitcoin | $7,874.49 | **-21.26%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,826.56 | **-21.73%** |
+| Pump chaser, alive coins only | $10,484.52 | **+4.85%** |
+| Just hold Bitcoin | $7,888.11 | **-21.12%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,788.74 | **-22.11%** |
 
-Closed trades: 41, winners: 18 (44%). Fees and spread paid: $872.69.
+Closed trades: 42, winners: 18 (43%). Fees and spread paid: $882.35.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-12-09 08:07 | 0.08925 | 0.08287 | -8.1% | 0.080703 | 2026-12-10 08:07 |
-| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.33757 | +0.3% | 0.31275 | 2026-12-10 14:07 |
+| AERO-USD | 2026-12-09 14:07 | 0.33313 | 0.33659 | +0.0% | 0.31275 | 2026-12-10 14:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 17:25 | sell | USELESS-USD | 0.080703 | 1922.81 | trailing stop | $-225.01 (-10.48%) |
 | 2026-12-09 14:07 | buy | AERO-USD | 0.33313 | 2108.92 | pump +11.2% |  |
 | 2026-12-09 12:05 | sell | ENA-USD | 0.101547 | 2139.90 | trailing stop | $23.13 (1.09%) |
 | 2026-12-09 08:07 | buy | USELESS-USD | 0.08925 | 2147.82 | pump +8.8% |  |
@@ -73,7 +72,6 @@ Last trades:
 | 2026-12-07 19:07 | buy | PONS-USD | 0.1111 | 2132.36 | pump +19.5% |  |
 | 2026-12-07 13:07 | sell | NEAR-USD | 2.7705 | 2024.68 | 24 hours up | $-165.62 (-7.56%) |
 | 2026-12-07 13:07 | sell | XLM-USD | 0.122043 | 2258.75 | 24 hours up | $30.52 (1.37%) |
-| 2026-12-07 13:07 | sell | INJ-USD | 5.171 | 2099.45 | 24 hours up | $-131.00 (-5.87%) |
 
 ## Trend: Bitcoin + Ethereum
 
@@ -82,8 +80,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $8,189.81 | **-18.10%** |
-| Just hold Bitcoin | $7,996.45 | **-20.04%** |
+| Just hold half Bitcoin, half Ethereum | $8,205.03 | **-17.95%** |
+| Just hold Bitcoin | $8,010.28 | **-19.90%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 

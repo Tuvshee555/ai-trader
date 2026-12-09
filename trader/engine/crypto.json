@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 3595.0173039097554,
+ "cash": 5191.215509038184,
  "positions": {
-  "USELESS-USD": {
-   "qty": 19878.062793658377,
-   "entry": 0.08925,
-   "t": 1796803636.490779,
-   "cost": 1782.98768985568
-  },
   "AERO-USD": {
    "qty": 5228.7952106656585,
    "entry": 0.33313,
@@ -28,7 +22,8 @@
   "PONS-USD": 1796846838.0710623,
   "FIGHT-USD": 1796873700.0,
   "NMR-USD": 1796876100.0,
-  "ENA-USD": 1796904300.0
+  "ENA-USD": 1796904300.0,
+  "USELESS-USD": 1796923500.0
  },
  "bench": {
   "btc": {
@@ -43,8 +38,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 79,
+  "trades": 80,
   "wins": 28,
-  "fees": 1470.9346050199847
+  "fees": 1478.9557015281678
  }
 }

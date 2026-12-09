@@ -83,3 +83,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-09 08:07,buy,USELESS-USD,0.08925,23945.52619,2147.82,pump +8.8%,,
 2026-12-09 12:05,sell,ENA-USD,0.101547,21178.9301,2139.90,trailing stop,23.13,1.09
 2026-12-09 14:07,buy,AERO-USD,0.33313,6299.118961,2108.92,pump +11.2%,,
+2026-12-09 17:25,sell,USELESS-USD,0.080703,23945.52619,1922.81,trailing stop,-225.01,-10.48
