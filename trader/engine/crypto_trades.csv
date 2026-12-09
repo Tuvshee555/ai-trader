@@ -155,3 +155,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-08 20:07,sell,PONS-USD,0.1092,16402.55491,1782.20,24 hours up,-49.23,-2.69
 2026-12-09 01:07,buy,NMR-USD,8.15,222.5606744,1822.94,pump +29.8%,,
 2026-12-09 03:35,sell,FIGHT-USD,0.025488,72413.51595,1836.45,trailing stop,41.80,2.33
+2026-12-09 04:15,sell,NMR-USD,7.569,222.5606744,1676.14,trailing stop,-146.80,-8.05

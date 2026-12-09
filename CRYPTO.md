@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-09 04:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-09 05:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,23 +8,23 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $9,009.67 | **-9.90%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,250.48 | **-27.50%** |
-| Just hold Bitcoin | $7,076.57 | **-29.23%** |
+| Pump chaser, any coin | $8,973.02 | **-10.27%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,239.10 | **-27.61%** |
+| Just hold Bitcoin | $7,086.00 | **-29.14%** |
 
-Closed trades: 77, winners: 27 (35%). Fees and spread paid: $1,427.14.
+Closed trades: 78, winners: 27 (35%). Fees and spread paid: $1,435.56.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.10567 | +5.2% | 0.101547 | 2026-12-09 18:07 |
-| NMR-USD | 2026-12-09 01:07 | 8.15 | 7.74 | -6.0% | 7.569 | 2026-12-10 01:07 |
+| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.10622 | +5.7% | 0.101547 | 2026-12-09 18:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 04:15 | sell | NMR-USD | 7.569 | 1676.14 | trailing stop | $-146.80 (-8.05%) |
 | 2026-12-09 03:35 | sell | FIGHT-USD | 0.025488 | 1836.45 | trailing stop | $41.80 (2.33%) |
 | 2026-12-09 01:07 | buy | NMR-USD | 8.15 | 1822.94 | pump +29.8% |  |
 | 2026-12-08 20:07 | sell | PONS-USD | 0.1092 | 1782.20 | 24 hours up | $-49.23 (-2.69%) |
@@ -36,7 +36,6 @@ Last trades:
 | 2026-12-07 19:07 | buy | PONS-USD | 0.1111 | 1831.44 | pump +19.5% |  |
 | 2026-12-07 14:20 | sell | ZETA-USD | 0.0502515 | 1997.62 | trailing stop | $203.59 (11.35%) |
 | 2026-12-07 13:07 | sell | INJ-USD | 5.171 | 1823.89 | 24 hours up | $-113.81 (-5.87%) |
-| 2026-12-07 12:58 | buy | ZETA-USD | 0.044681 | 1794.03 | pump +49.8% |  |
 
 ## Pump chaser, alive coins only
 
@@ -44,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $10,796.30 | **+7.96%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,783.87 | **-22.16%** |
-| Just hold Bitcoin | $7,347.36 | **-26.53%** |
+| Pump chaser, alive coins only | $10,807.95 | **+8.08%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,775.59 | **-22.24%** |
+| Just hold Bitcoin | $7,357.15 | **-26.43%** |
 
 Closed trades: 40, winners: 17 (42%). Fees and spread paid: $840.76.
 
@@ -54,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.10567 | +5.2% | 0.101547 | 2026-12-09 18:07 |
+| ENA-USD | 2026-12-08 18:07 | 0.09945 | 0.10622 | +5.7% | 0.101547 | 2026-12-09 18:07 |
 
 Last trades:
 
@@ -80,8 +79,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,677.79 | **-23.22%** |
-| Just hold Bitcoin | $7,461.16 | **-25.39%** |
+| Just hold half Bitcoin, half Ethereum | $7,682.54 | **-23.17%** |
+| Just hold Bitcoin | $7,471.10 | **-25.29%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
