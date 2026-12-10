@@ -162,3 +162,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-09 17:07,buy,ALLO-USD,0.1645,10596.55638,1751.85,pump +58.2%,,
 2026-12-09 17:25,sell,USELESS-USD,0.080703,19878.06279,1596.20,trailing stop,-186.79,-10.48
 2026-12-09 18:50,sell,ALLO-USD,0.19242,10596.55638,2028.79,trailing stop,276.95,15.81
+2026-12-10 00:07,buy,PONS-USD,0.1452,12295.81417,1794.28,pump +34.8%,,
