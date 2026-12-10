@@ -85,3 +85,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-09 14:07,buy,AERO-USD,0.33313,6299.118961,2108.92,pump +11.2%,,
 2026-12-09 17:25,sell,USELESS-USD,0.080703,23945.52619,1922.81,trailing stop,-225.01,-10.48
 2026-12-10 00:07,buy,PONS-USD,0.1452,14355.4821,2094.84,pump +34.8%,,
+2026-12-10 01:07,buy,LIGHTER-USD,2.01,1030.692838,2082.05,pump +9.5%,,
