@@ -164,3 +164,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-09 18:50,sell,ALLO-USD,0.19242,10596.55638,2028.79,trailing stop,276.95,15.81
 2026-12-10 00:07,buy,PONS-USD,0.1452,12295.81417,1794.28,pump +34.8%,,
 2026-12-10 01:07,buy,LIGHTER-USD,2.01,882.8554753,1783.41,pump +9.5%,,
+2026-12-10 04:07,buy,VVV-USD,25.577,68.92180378,1771.63,pump +13.7%,,
