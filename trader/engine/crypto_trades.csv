@@ -168,3 +168,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-10 07:07,buy,ZRO-USD,0.7187,2447.979154,1768.16,pump +10.7%,,
 2026-12-10 09:35,sell,PONS-USD,0.13275,12295.81417,1624.11,trailing stop,-170.17,-9.48
 2026-12-10 15:07,sell,AERO-USD,0.31744,5228.795211,1651.53,24 hours up,-99.05,-5.66
+2026-12-10 17:45,sell,VVV-USD,24.44967,68.92180378,1676.69,trailing stop,-94.94,-5.36
