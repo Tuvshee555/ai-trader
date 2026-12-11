@@ -174,3 +174,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-11 10:07,buy,NMR-USD,8.33,200.0998978,1675.17,pump +8.2%,,
 2026-12-11 11:07,buy,PROS-USD,0.909,1840.635626,1681.50,pump +46.4%,,
 2026-12-11 11:45,sell,PROS-USD,0.96543,1840.635626,1768.12,trailing stop,86.62,5.15
+2026-12-11 13:07,buy,GRASS-USD,0.3271,5108.109571,1679.22,pump +15.1%,,
