@@ -93,3 +93,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-10 17:45,sell,VVV-USD,24.44967,80.46341669,1957.47,trailing stop,-110.84,-5.36
 2026-12-11 00:30,sell,ZRO-USD,0.64683,2857.84449,1839.30,trailing stop,-224.91,-10.90
 2026-12-11 02:07,sell,LIGHTER-USD,1.987,1030.692838,2037.75,24 hours up,-44.30,-2.13
+2026-12-11 16:07,buy,ALGO-USD,0.101,19260.47623,1955.03,pump +9.0%,,
