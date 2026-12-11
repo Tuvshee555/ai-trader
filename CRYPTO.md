@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-11 17:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-11 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $8,443.44 | **-15.57%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,116.36 | **-28.84%** |
-| Just hold Bitcoin | $6,992.17 | **-30.08%** |
+| Pump chaser, any coin | $8,559.56 | **-14.40%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,220.35 | **-27.80%** |
+| Just hold Bitcoin | $7,003.26 | **-29.97%** |
 
 Closed trades: 87, winners: 30 (34%). Fees and spread paid: $1,625.22.
 
@@ -18,11 +18,11 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| NMR-USD | 2026-12-11 10:07 | 8.33 | 8.07 | -4.1% | 7.74 | 2026-12-12 10:07 |
-| GRASS-USD | 2026-12-11 13:07 | 0.3271 | 0.3252 | -1.6% | 0.30636 | 2026-12-12 13:07 |
-| CAP-USD | 2026-12-11 16:07 | 0.13421 | 0.14088 | +3.9% | 0.128376 | 2026-12-12 16:07 |
-| ALGO-USD | 2026-12-11 16:07 | 0.101 | 0.10108 | -0.9% | 0.094896 | 2026-12-12 16:07 |
-| LTC-USD | 2026-12-11 17:07 | 38.932 | 38.932 | -1.0% | 35.0388 | 2026-12-12 17:07 |
+| NMR-USD | 2026-12-11 10:07 | 8.33 | 8.01 | -4.8% | 7.74 | 2026-12-12 10:07 |
+| GRASS-USD | 2026-12-11 13:07 | 0.3271 | 0.3274 | -0.9% | 0.30636 | 2026-12-12 13:07 |
+| CAP-USD | 2026-12-11 16:07 | 0.13421 | 0.14296 | +5.5% | 0.130194 | 2026-12-12 16:07 |
+| ALGO-USD | 2026-12-11 16:07 | 0.101 | 0.10344 | +1.4% | 0.094896 | 2026-12-12 16:07 |
+| LTC-USD | 2026-12-11 17:07 | 38.932 | 40.132 | +2.1% | 36.3078 | 2026-12-12 17:07 |
 
 Last trades:
 
@@ -47,9 +47,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,757.27 | **-2.43%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,634.08 | **-23.66%** |
-| Just hold Bitcoin | $7,259.73 | **-27.40%** |
+| Pump chaser, alive coins only | $9,862.63 | **-1.37%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,745.06 | **-22.55%** |
+| Just hold Bitcoin | $7,271.24 | **-27.29%** |
 
 Closed trades: 47, winners: 18 (38%). Fees and spread paid: $991.98.
 
@@ -57,8 +57,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ALGO-USD | 2026-12-11 16:07 | 0.101 | 0.10108 | -0.9% | 0.094896 | 2026-12-12 16:07 |
-| LTC-USD | 2026-12-11 17:07 | 38.932 | 38.932 | -1.0% | 35.0388 | 2026-12-12 17:07 |
+| ALGO-USD | 2026-12-11 16:07 | 0.101 | 0.10344 | +1.4% | 0.094896 | 2026-12-12 16:07 |
+| LTC-USD | 2026-12-11 17:07 | 38.932 | 40.132 | +2.1% | 36.3078 | 2026-12-12 17:07 |
 
 Last trades:
 
@@ -84,8 +84,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,695.90 | **-23.04%** |
-| Just hold Bitcoin | $7,372.18 | **-26.28%** |
+| Just hold half Bitcoin, half Ethereum | $7,702.30 | **-22.98%** |
+| Just hold Bitcoin | $7,383.86 | **-26.16%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
