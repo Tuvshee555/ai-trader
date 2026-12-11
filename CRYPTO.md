@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-11 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-11 10:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,20 +8,23 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $8,375.83 | **-16.24%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,130.59 | **-28.69%** |
-| Just hold Bitcoin | $6,946.37 | **-30.54%** |
+| Pump chaser, any coin | $8,367.50 | **-16.33%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,129.30 | **-28.71%** |
+| Just hold Bitcoin | $6,992.59 | **-30.07%** |
 
-Closed trades: 86, winners: 29 (34%). Fees and spread paid: $1,566.14.
+Closed trades: 86, winners: 29 (34%). Fees and spread paid: $1,574.47.
 
 Holding now:
 
-Nothing. Cash, waiting for a coin that pumps.
+| Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
+| --- | --- | --- | --- | --- | --- | --- |
+| NMR-USD | 2026-12-11 10:07 | 8.33 | 8.33 | -1.0% | 7.497 | 2026-12-12 10:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 10:07 | buy | NMR-USD | 8.33 | 1675.17 | pump +8.2% |  |
 | 2026-12-11 02:07 | sell | LIGHTER-USD | 1.987 | 1745.46 | 24 hours up | $-37.95 (-2.13%) |
 | 2026-12-11 00:30 | sell | ZRO-USD | 0.64683 | 1575.51 | trailing stop | $-192.65 (-10.90%) |
 | 2026-12-10 17:45 | sell | VVV-USD | 24.44967 | 1676.69 | trailing stop | $-94.94 (-5.36%) |
@@ -33,7 +36,6 @@ Last trades:
 | 2026-12-10 00:07 | buy | PONS-USD | 0.1452 | 1794.28 | pump +34.8% |  |
 | 2026-12-09 18:50 | sell | ALLO-USD | 0.19242 | 2028.79 | trailing stop | $276.95 (15.81%) |
 | 2026-12-09 17:25 | sell | USELESS-USD | 0.080703 | 1596.20 | trailing stop | $-186.79 (-10.48%) |
-| 2026-12-09 17:07 | buy | ALLO-USD | 0.1645 | 1751.85 | pump +58.2% |  |
 
 ## Pump chaser, alive coins only
 
@@ -42,8 +44,8 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, alive coins only | $9,775.17 | **-2.25%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,628.49 | **-23.72%** |
-| Just hold Bitcoin | $7,212.17 | **-27.88%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,630.47 | **-23.70%** |
+| Just hold Bitcoin | $7,260.17 | **-27.40%** |
 
 Closed trades: 47, winners: 18 (38%). Fees and spread paid: $972.54.
 
@@ -75,8 +77,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,665.83 | **-23.34%** |
-| Just hold Bitcoin | $7,323.88 | **-26.76%** |
+| Just hold half Bitcoin, half Ethereum | $7,731.00 | **-22.69%** |
+| Just hold Bitcoin | $7,372.62 | **-26.27%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
