@@ -3,26 +3,21 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5019.16176383635,
+ "cash": 6787.281591991843,
  "positions": {
   "NMR-USD": {
    "qty": 200.09989777398934,
    "entry": 8.33,
    "t": 1796983634.7285848,
    "cost": 1675.1663091996177
-  },
-  "PROS-USD": {
-   "qty": 1840.6356260087025,
-   "entry": 0.909,
-   "t": 1796987240.1627204,
-   "cost": 1681.50347296212
   }
  },
  "cooldown": {
   "AERO-USD": 1797001635.9383214,
   "VVV-USD": 1797011100.0,
   "ZRO-USD": 1797035400.0,
-  "LIGHTER-USD": 1797041235.818448
+  "LIGHTER-USD": 1797041235.818448,
+  "PROS-USD": 1797075900.0
  },
  "bench": {
   "btc": {
@@ -37,8 +32,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 86,
-  "wins": 29,
-  "fees": 1582.835202802169
+  "trades": 87,
+  "wins": 30,
+  "fees": 1591.720227064257
  }
 }
