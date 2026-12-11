@@ -94,3 +94,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-11 00:30,sell,ZRO-USD,0.64683,2857.84449,1839.30,trailing stop,-224.91,-10.90
 2026-12-11 02:07,sell,LIGHTER-USD,1.987,1030.692838,2037.75,24 hours up,-44.30,-2.13
 2026-12-11 16:07,buy,ALGO-USD,0.101,19260.47623,1955.03,pump +9.0%,,
+2026-12-11 17:07,buy,LTC-USD,38.932,49.92497442,1953.40,pump +8.5%,,
