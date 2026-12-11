@@ -179,3 +179,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-11 16:07,buy,ALGO-USD,0.101,16565.41615,1681.47,pump +9.0%,,
 2026-12-11 17:07,buy,LTC-USD,38.932,43.20249753,1690.37,pump +8.5%,,
 2026-12-11 19:20,sell,CAP-USD,0.131895,12478.75324,1637.66,trailing stop,-45.49,-2.70
+2026-12-11 22:07,buy,PEARL-USD,1.6179,1025.882565,1668.07,pump +11.0%,,
