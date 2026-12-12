@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 22.656753947495645,
+ "cash": 1563.6860966743197,
  "positions": {
-  "NMR-USD": {
-   "qty": 200.09989777398934,
-   "entry": 8.33,
-   "t": 1796983634.7285848,
-   "cost": 1675.1663091996177
-  },
   "GRASS-USD": {
    "qty": 5108.1095714303565,
    "entry": 0.3271,
@@ -37,9 +31,9 @@
   }
  },
  "cooldown": {
-  "LIGHTER-USD": 1797041235.818448,
   "PROS-USD": 1797075900.0,
-  "CAP-USD": 1797103200.0
+  "CAP-USD": 1797103200.0,
+  "NMR-USD": 1797129900.0
  },
  "bench": {
   "btc": {
@@ -54,8 +48,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 88,
+  "trades": 89,
   "wins": 30,
-  "fees": 1641.7520437541384
+  "fees": 1649.4959097979918
  }
 }
