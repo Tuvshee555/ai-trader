@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1696.5615400687357,
  "positions": {
-  "GRASS-USD": {
-   "qty": 5108.1095714303565,
-   "entry": 0.3271,
-   "t": 1796994434.8334975,
-   "cost": 1679.2169540189436
-  },
   "ALGO-USD": {
    "qty": 16565.41614644482,
    "entry": 0.101,
@@ -38,7 +32,8 @@
  },
  "cooldown": {
   "CAP-USD": 1797103200.0,
-  "NMR-USD": 1797129900.0
+  "NMR-USD": 1797129900.0,
+  "GRASS-USD": 1797167235.6359525
  },
  "bench": {
   "btc": {
@@ -53,8 +48,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 89,
-  "wins": 30,
-  "fees": 1657.275442617267
+  "trades": 90,
+  "wins": 31,
+  "fees": 1665.8008774919842
  }
 }
