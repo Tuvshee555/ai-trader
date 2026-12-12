@@ -103,3 +103,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-12 17:07,buy,USELESS-USD,0.07877,24937.72196,1974.17,pump +8.5%,,
 2026-12-12 20:07,buy,MON-USD,0.007597,248235.5151,1895.27,pump +17.8%,,
 2026-12-12 20:35,sell,MON-USD,0.0070929,248235.5151,1751.91,trailing stop,-143.37,-7.56
+2026-12-12 22:07,sell,PEARL-USD,1.6426,1197.678002,1957.47,24 hours up,10.06,0.52
