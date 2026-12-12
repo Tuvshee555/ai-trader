@@ -181,3 +181,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-11 19:20,sell,CAP-USD,0.131895,12478.75324,1637.66,trailing stop,-45.49,-2.70
 2026-12-11 22:07,buy,PEARL-USD,1.6179,1025.882565,1668.07,pump +11.0%,,
 2026-12-12 02:45,sell,NMR-USD,7.74,200.0998978,1541.03,trailing stop,-134.14,-8.01
+2026-12-12 04:07,buy,ENA-USD,0.10438,14906.17517,1563.69,pump +11.4%,,
