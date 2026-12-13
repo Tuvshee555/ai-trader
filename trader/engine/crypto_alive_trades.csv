@@ -105,3 +105,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-12 20:35,sell,MON-USD,0.0070929,248235.5151,1751.91,trailing stop,-143.37,-7.56
 2026-12-12 22:07,sell,PEARL-USD,1.6426,1197.678002,1957.47,24 hours up,10.06,0.52
 2026-12-13 03:07,sell,PONS-USD,0.1508,14348.38204,2152.92,24 hours up,209.08,10.76
+2026-12-13 04:07,sell,ENA-USD,0.09778,18391.7574,1789.35,24 hours up,-139.98,-7.26
