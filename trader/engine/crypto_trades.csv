@@ -192,3 +192,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-12 22:07,sell,PEARL-USD,1.6426,1025.882565,1676.69,24 hours up,8.61,0.52
 2026-12-13 04:07,sell,ENA-USD,0.09778,14906.17517,1450.24,24 hours up,-113.45,-7.26
 2026-12-13 08:05,sell,PONS-USD,0.14337,11795.39384,1682.65,trailing stop,49.12,3.01
+2026-12-13 15:07,buy,LIGHTER-USD,2.144,744.4871906,1604.16,pump +9.4%,,
