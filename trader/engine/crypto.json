@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 4696.095700855214,
+ "cash": 6378.745788029653,
  "positions": {
-  "PONS-USD": {
-   "qty": 11795.393842858986,
-   "entry": 0.1378,
-   "t": 1797091637.285204,
-   "cost": 1633.5322979036982
-  },
   "USELESS-USD": {
    "qty": 21076.388254242243,
    "entry": 0.07877,
@@ -24,7 +18,8 @@
   "LTC-USD": 1797181639.226631,
   "MON-USD": 1797194100.0,
   "PEARL-USD": 1797199638.2903311,
-  "ENA-USD": 1797221235.9658992
+  "ENA-USD": 1797221235.9658992,
+  "PONS-USD": 1797235500.0
  },
  "bench": {
   "btc": {
@@ -39,8 +34,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 95,
-  "wins": 33,
-  "fees": 1730.285850236365
+  "trades": 96,
+  "wins": 34,
+  "fees": 1738.7413783126183
  }
 }
