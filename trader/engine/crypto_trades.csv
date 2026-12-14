@@ -202,3 +202,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-14 16:50,sell,ETC-USD,4.716,310.0483624,1454.88,trailing stop,-135.52,-8.52
 2026-12-14 16:50,sell,TRUMP-USD,0.7659,1830.058153,1394.63,trailing stop,-170.53,-10.90
 2026-12-14 20:07,buy,ICNT-USD,0.4564,3318.884278,1522.31,pump +29.4%,,
+2026-12-14 21:07,buy,O-USD,1.00074,1500.140389,1508.76,pump +73.0%,,
