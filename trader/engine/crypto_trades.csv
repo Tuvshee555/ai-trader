@@ -201,3 +201,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-14 16:07,sell,LIGHTER-USD,2.1,744.4871906,1555.61,24 hours up,-48.56,-3.03
 2026-12-14 16:50,sell,ETC-USD,4.716,310.0483624,1454.88,trailing stop,-135.52,-8.52
 2026-12-14 16:50,sell,TRUMP-USD,0.7659,1830.058153,1394.63,trailing stop,-170.53,-10.90
+2026-12-14 20:07,buy,ICNT-USD,0.4564,3318.884278,1522.31,pump +29.4%,,
