@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 110.24795843722609,
+ "cash": 1665.8539432481962,
  "positions": {
-  "LIGHTER-USD": {
-   "qty": 744.4871906250156,
-   "entry": 2.144,
-   "t": 1797174441.4138093,
-   "cost": 1604.1614393835334
-  },
   "ETC-USD": {
    "qty": 310.04836241434543,
    "entry": 5.104,
@@ -37,7 +31,8 @@
   }
  },
  "cooldown": {
-  "USELESS-USD": 1797271634.9465804
+  "USELESS-USD": 1797271634.9465804,
+  "LIGHTER-USD": 1797350837.0979724
  },
  "bench": {
   "btc": {
@@ -52,8 +47,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 97,
+  "trades": 98,
   "wins": 34,
-  "fees": 1786.2710484762922
+  "fees": 1794.088163977855
  }
 }
