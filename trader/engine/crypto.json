@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1501.5882081803993,
  "positions": {
-  "STRK-USD": {
-   "qty": 38556.34443596843,
-   "entry": 0.04085,
-   "t": 1797217642.2299716,
-   "cost": 1582.9018035603567
-  },
   "MON-USD": {
    "qty": 205640.15883800192,
    "entry": 0.007549,
@@ -39,7 +33,8 @@
  "cooldown": {
   "LIGHTER-USD": 1797350837.0979724,
   "ETC-USD": 1797353400.0,
-  "TRUMP-USD": 1797353400.0
+  "TRUMP-USD": 1797353400.0,
+  "STRK-USD": 1797389100.0
  },
  "bench": {
   "btc": {
@@ -54,8 +49,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 100,
+  "trades": 101,
   "wins": 34,
-  "fees": 1830.8718116224074
+  "fees": 1838.4174810102486
  }
 }
