@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-15 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-15 07:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,24 +8,24 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $7,495.46 | **-25.05%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,827.96 | **-31.72%** |
-| Just hold Bitcoin | $6,608.62 | **-33.91%** |
+| Pump chaser, any coin | $7,364.03 | **-26.36%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,797.01 | **-32.03%** |
+| Just hold Bitcoin | $6,556.38 | **-34.44%** |
 
-Closed trades: 102, winners: 35 (34%). Fees and spread paid: $1,846.26.
+Closed trades: 104, winners: 35 (34%). Fees and spread paid: $1,859.83.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| MON-USD | 2026-12-14 07:07 | 0.007549 | 0.007677 | +0.7% | 0.00711 | 2026-12-15 07:07 |
-| ICNT-USD | 2026-12-14 20:07 | 0.4564 | 0.4427 | -4.0% | 0.41499 | 2026-12-15 20:07 |
-| FIGHT-USD | 2026-12-15 02:07 | 0.04286 | 0.04018 | -7.2% | 0.038772 | 2026-12-16 02:07 |
+| MON-USD | 2026-12-14 07:07 | 0.007549 | 0.007787 | +2.1% | 0.00711 | 2026-12-15 07:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 07:00 | sell | FIGHT-USD | 0.038772 | 1329.36 | trailing stop | $-154.93 (-10.44%) |
+| 2026-12-15 06:50 | sell | ICNT-USD | 0.41499 | 1370.42 | trailing stop | $-151.90 (-9.98%) |
 | 2026-12-15 03:55 | sell | O-USD | 1.046025 | 1561.34 | trailing stop | $52.58 (3.49%) |
 | 2026-12-15 02:45 | sell | STRK-USD | 0.039141 | 1501.59 | trailing stop | $-81.31 (-5.14%) |
 | 2026-12-15 02:07 | buy | FIGHT-USD | 0.04286 | 1484.30 | pump +13.5% |  |
@@ -36,8 +36,6 @@ Last trades:
 | 2026-12-14 16:07 | sell | LIGHTER-USD | 2.1 | 1555.61 | 24 hours up | $-48.56 (-3.03%) |
 | 2026-12-14 11:07 | buy | TRUMP-USD | 0.851 | 1565.17 | pump +14.2% |  |
 | 2026-12-14 07:07 | buy | MON-USD | 0.007549 | 1560.14 | pump +9.3% |  |
-| 2026-12-14 03:07 | buy | STRK-USD | 0.04085 | 1582.90 | pump +11.1% |  |
-| 2026-12-13 18:07 | sell | USELESS-USD | 0.07793 | 1634.27 | 24 hours up | $-34.22 (-2.05%) |
 
 ## Pump chaser, alive coins only
 
@@ -45,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,303.92 | **-6.96%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,256.63 | **-27.43%** |
-| Just hold Bitcoin | $6,861.50 | **-31.38%** |
+| Pump chaser, alive coins only | $9,331.26 | **-6.69%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,219.16 | **-27.81%** |
+| Just hold Bitcoin | $6,807.27 | **-31.93%** |
 
 Closed trades: 57, winners: 21 (37%). Fees and spread paid: $1,172.52.
 
@@ -55,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| MON-USD | 2026-12-14 07:07 | 0.007549 | 0.007677 | +0.7% | 0.00711 | 2026-12-15 07:07 |
+| MON-USD | 2026-12-14 07:07 | 0.007549 | 0.007787 | +2.1% | 0.00711 | 2026-12-15 07:07 |
 
 Last trades:
 
@@ -81,8 +79,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,290.64 | **-27.09%** |
-| Just hold Bitcoin | $6,967.78 | **-30.32%** |
+| Just hold half Bitcoin, half Ethereum | $7,233.55 | **-27.66%** |
+| Just hold Bitcoin | $6,912.70 | **-30.87%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 

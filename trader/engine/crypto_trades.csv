@@ -206,3 +206,5 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-15 02:07,buy,FIGHT-USD,0.04286,34458.95088,1484.30,pump +13.5%,,
 2026-12-15 02:45,sell,STRK-USD,0.039141,38556.34444,1501.59,trailing stop,-81.31,-5.14
 2026-12-15 03:55,sell,O-USD,1.046025,1500.140389,1561.34,trailing stop,52.58,3.49
+2026-12-15 06:50,sell,ICNT-USD,0.41499,3318.884278,1370.42,trailing stop,-151.90,-9.98
+2026-12-15 07:00,sell,FIGHT-USD,0.038772,34458.95088,1329.36,trailing stop,-154.93,-10.44
