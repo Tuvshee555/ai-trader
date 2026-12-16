@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-16 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-16 21:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,23 +8,25 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,150.90 | **-28.49%** |
-| Pump chaser, any coin | $7,019.63 | **-29.80%** |
-| Just hold Bitcoin | $6,362.80 | **-36.37%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,294.18 | **-27.06%** |
+| Pump chaser, any coin | $7,067.46 | **-29.33%** |
+| Just hold Bitcoin | $6,522.05 | **-34.78%** |
 
-Closed trades: 107, winners: 36 (34%). Fees and spread paid: $1,910.50.
+Closed trades: 107, winners: 36 (34%). Fees and spread paid: $1,917.54.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.7802 | -2.0% | 0.75375 | 2026-12-17 03:07 |
-| VVV-USD | 2026-12-16 12:07 | 24.8252 | 23.7208 | -5.4% | 22.3427 | 2026-12-17 12:07 |
+| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.7889 | -0.9% | 0.75375 | 2026-12-17 03:07 |
+| VVV-USD | 2026-12-16 12:07 | 24.8252 | 24.3905 | -2.7% | 22.788 | 2026-12-17 12:07 |
+| FARTCOIN-USD | 2026-12-16 21:07 | 0.0629 | 0.0629 | -1.0% | 0.05661 | 2026-12-17 21:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 21:07 | buy | FARTCOIN-USD | 0.0629 | 1414.90 | pump +9.2% |  |
 | 2026-12-16 14:45 | sell | PONS-USD | 0.13734 | 1383.57 | trailing stop | $-80.65 (-5.51%) |
 | 2026-12-16 12:07 | buy | VVV-USD | 24.8252 | 1444.28 | pump +13.7% |  |
 | 2026-12-16 06:15 | sell | VTHO-USD | 0.000403695 | 1341.48 | trailing stop | $-135.27 (-9.16%) |
@@ -36,7 +38,6 @@ Last trades:
 | 2026-12-15 06:50 | sell | ICNT-USD | 0.41499 | 1370.42 | trailing stop | $-151.90 (-9.98%) |
 | 2026-12-15 03:55 | sell | O-USD | 1.046025 | 1561.34 | trailing stop | $52.58 (3.49%) |
 | 2026-12-15 02:45 | sell | STRK-USD | 0.039141 | 1501.59 | trailing stop | $-81.31 (-5.14%) |
-| 2026-12-15 02:07 | buy | FIGHT-USD | 0.04286 | 1484.30 | pump +13.5% |  |
 
 ## Pump chaser, alive coins only
 
@@ -44,9 +45,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,066.62 | **-9.33%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,605.88 | **-23.94%** |
-| Just hold Bitcoin | $6,606.28 | **-33.94%** |
+| Pump chaser, alive coins only | $9,137.08 | **-8.63%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,753.51 | **-22.46%** |
+| Just hold Bitcoin | $6,771.62 | **-32.28%** |
 
 Closed trades: 59, winners: 22 (37%). Fees and spread paid: $1,218.59.
 
@@ -54,8 +55,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.7802 | -2.0% | 0.75375 | 2026-12-17 03:07 |
-| VVV-USD | 2026-12-16 12:07 | 24.8252 | 23.7208 | -5.4% | 22.3427 | 2026-12-17 12:07 |
+| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.7889 | -0.9% | 0.75375 | 2026-12-17 03:07 |
+| VVV-USD | 2026-12-16 12:07 | 24.8252 | 24.3905 | -2.7% | 22.788 | 2026-12-17 12:07 |
 
 Last trades:
 
@@ -81,8 +82,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,004.02 | **-29.96%** |
-| Just hold Bitcoin | $6,708.60 | **-32.91%** |
+| Just hold half Bitcoin, half Ethereum | $7,190.43 | **-28.10%** |
+| Just hold Bitcoin | $6,876.50 | **-31.23%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
