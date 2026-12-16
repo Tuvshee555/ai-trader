@@ -3,19 +3,13 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 2818.949060218444,
+ "cash": 4202.515100019399,
  "positions": {
   "TRUMP-USD": {
    "qty": 1850.7454703295712,
    "entry": 0.788,
    "t": 1797390435.5013795,
    "cost": 1465.6793677728006
-  },
-  "PONS-USD": {
-   "qty": 10124.644189353312,
-   "entry": 0.1439,
-   "t": 1797390435.5013795,
-   "cost": 1464.220980342181
   },
   "VVV-USD": {
    "qty": 57.888458607403585,
@@ -25,7 +19,8 @@
   }
  },
  "cooldown": {
-  "VTHO-USD": 1797488100.0
+  "VTHO-USD": 1797488100.0,
+  "PONS-USD": 1797518700.0
  },
  "bench": {
   "btc": {
@@ -40,8 +35,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 106,
+  "trades": 107,
   "wins": 36,
-  "fees": 1903.5481443760727
+  "fees": 1910.5007375409016
  }
 }

@@ -118,3 +118,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-16 03:07,buy,TRUMP-USD,0.788,2345.68364,1857.64,pump +8.2%,,
 2026-12-16 03:07,buy,PONS-USD,0.1439,12832.24118,1855.79,pump +8.0%,,
 2026-12-16 12:07,buy,VVV-USD,24.8252,74.74369763,1864.80,pump +13.7%,,
+2026-12-16 14:45,sell,PONS-USD,0.13734,12832.24118,1753.57,trailing stop,-102.22,-5.51
