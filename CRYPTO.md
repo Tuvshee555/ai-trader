@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-16 07:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-16 09:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, any coin | $7,232.85 | **-27.67%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,182.66 | **-28.17%** |
-| Just hold Bitcoin | $6,565.37 | **-34.35%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,257.84 | **-27.42%** |
+| Pump chaser, any coin | $7,218.18 | **-27.82%** |
+| Just hold Bitcoin | $6,568.79 | **-34.31%** |
 
 Closed trades: 106, winners: 36 (34%). Fees and spread paid: $1,896.36.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.8064 | +1.3% | 0.75096 | 2026-12-17 03:07 |
-| PONS-USD | 2026-12-16 03:07 | 0.1439 | 0.1459 | +0.4% | 0.13734 | 2026-12-17 03:07 |
+| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.8209 | +3.1% | 0.75096 | 2026-12-17 03:07 |
+| PONS-USD | 2026-12-16 03:07 | 0.1439 | 0.1418 | -2.4% | 0.13734 | 2026-12-17 03:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,338.55 | **-6.61%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,625.70 | **-23.74%** |
-| Just hold Bitcoin | $6,816.59 | **-31.83%** |
+| Pump chaser, alive coins only | $9,319.95 | **-6.80%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,709.56 | **-22.90%** |
+| Just hold Bitcoin | $6,820.15 | **-31.80%** |
 
 Closed trades: 58, winners: 22 (38%). Fees and spread paid: $1,200.50.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.8064 | +1.3% | 0.75096 | 2026-12-17 03:07 |
-| PONS-USD | 2026-12-16 03:07 | 0.1439 | 0.1459 | +0.4% | 0.13734 | 2026-12-17 03:07 |
+| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.8209 | +3.1% | 0.75096 | 2026-12-17 03:07 |
+| PONS-USD | 2026-12-16 03:07 | 0.1439 | 0.1418 | -2.4% | 0.13734 | 2026-12-17 03:07 |
 
 Last trades:
 
@@ -81,8 +81,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,302.36 | **-26.98%** |
-| Just hold Bitcoin | $6,922.17 | **-30.78%** |
+| Just hold half Bitcoin, half Ethereum | $7,279.73 | **-27.20%** |
+| Just hold Bitcoin | $6,925.78 | **-30.74%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
