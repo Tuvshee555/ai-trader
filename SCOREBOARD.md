@@ -1,18 +1,18 @@
 # Tournament scoreboard
 
-Paper money, $40,000 per player. Updated after the 2026-12-16 session (2026-12-16 14:46 UTC).
+Paper money, $40,000 per player. Updated after the 2026-12-17 session (2026-12-17 14:46 UTC).
 
 **Verdict (2026-12-14): 3x Nasdaq in uptrends (bold) wins.** Losers get dropped; the winner gets the money.
 
 | # | Player | Since | Value | Return | SPY same dates | vs SPY |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 3x Nasdaq in uptrends (bold) | 2026-11-19 | $39,950 | -0.12% | -6.25% | **+6.12** |
-| 2 | Engine (4 signals vote) | 2026-11-13 | $37,859 | -5.35% | -9.05% | **+3.70** |
-| 3 | All 100 equally (fair bar) | 2026-11-13 | $37,040 | -7.40% | -9.05% | **+1.65** |
-| 4 | Momentum only | 2026-11-13 | $37,031 | -7.42% | -9.05% | **+1.63** |
-| 5 | AI judgement (Claude) | 2026-11-16 | $36,991 | -7.52% | -7.71% | **+0.19** |
-| 6 | Copy Berkshire 13F | 2026-11-13 | $36,088 | -9.78% | -9.05% | **-0.73** |
-| 7 | Momentum top 3 (bold) | 2026-11-13 | $35,136 | -12.16% | -9.05% | **-3.11** |
+| 1 | 3x Nasdaq in uptrends (bold) | 2026-11-19 | $39,952 | -0.12% | -3.91% | **+3.79** |
+| 2 | Engine (4 signals vote) | 2026-11-13 | $38,100 | -4.75% | -6.79% | **+2.04** |
+| 3 | All 100 equally (fair bar) | 2026-11-13 | $37,487 | -6.28% | -6.79% | **+0.50** |
+| 4 | Momentum only | 2026-11-13 | $37,460 | -6.35% | -6.79% | **+0.44** |
+| 5 | Momentum top 3 (bold) | 2026-11-13 | $36,613 | -8.47% | -6.79% | **-1.68** |
+| 6 | Copy Berkshire 13F | 2026-11-13 | $36,604 | -8.49% | -6.79% | **-1.70** |
+| 7 | AI judgement (Claude) | 2026-11-16 | $37,063 | -7.34% | -5.41% | **-1.93** |
 
 ## Latest AI picks (2026-12-01 session, gpt-5.5)
 
