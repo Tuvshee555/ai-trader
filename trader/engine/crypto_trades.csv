@@ -219,3 +219,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-17 01:07,buy,LIGHTER-USD,2.356,599.9713349,1420.60,pump +9.7%,,
 2026-12-17 04:07,sell,TRUMP-USD,0.8045,1850.74547,1481.48,24 hours up,15.80,1.08
 2026-12-17 04:07,buy,PUMP-USD,0.002546,571760.2965,1462.98,pump +8.7%,,
+2026-12-17 05:07,buy,ENA-USD,0.10795,12770.93482,1385.52,pump +11.6%,,
