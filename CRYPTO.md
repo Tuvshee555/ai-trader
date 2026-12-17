@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-17 01:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-17 04:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,25 +8,27 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,378.00 | **-26.22%** |
-| Pump chaser, any coin | $7,095.93 | **-29.04%** |
-| Just hold Bitcoin | $6,668.81 | **-33.31%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,566.33 | **-24.34%** |
+| Pump chaser, any coin | $7,307.62 | **-26.92%** |
+| Just hold Bitcoin | $6,732.50 | **-32.67%** |
 
-Closed trades: 107, winners: 36 (34%). Fees and spread paid: $1,924.61.
+Closed trades: 108, winners: 37 (34%). Fees and spread paid: $1,939.33.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.7856 | -1.3% | 0.75375 | 2026-12-17 03:07 |
-| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.11 | +0.1% | 22.788 | 2026-12-17 12:07 |
-| FARTCOIN-USD | 2026-12-16 21:07 | 0.0629 | 0.0629 | -1.0% | 0.058824 | 2026-12-17 21:07 |
-| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.356 | -1.0% | 2.1204 | 2026-12-18 01:07 |
+| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.1952 | +0.5% | 22.815 | 2026-12-17 12:07 |
+| FARTCOIN-USD | 2026-12-16 21:07 | 0.0629 | 0.06689 | +5.3% | 0.060606 | 2026-12-17 21:07 |
+| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.518 | +5.8% | 2.2662 | 2026-12-18 01:07 |
+| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002546 | -1.0% | 0.0022914 | 2026-12-18 04:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 04:07 | buy | PUMP-USD | 0.002546 | 1462.98 | pump +8.7% |  |
+| 2026-12-17 04:07 | sell | TRUMP-USD | 0.8045 | 1481.48 | 24 hours up | $15.80 (1.08%) |
 | 2026-12-17 01:07 | buy | LIGHTER-USD | 2.356 | 1420.60 | pump +9.7% |  |
 | 2026-12-16 21:07 | buy | FARTCOIN-USD | 0.0629 | 1414.90 | pump +9.2% |  |
 | 2026-12-16 14:45 | sell | PONS-USD | 0.13734 | 1383.57 | trailing stop | $-80.65 (-5.51%) |
@@ -37,8 +39,6 @@ Last trades:
 | 2026-12-16 03:07 | buy | TRUMP-USD | 0.788 | 1465.68 | pump +8.2% |  |
 | 2026-12-15 08:07 | sell | MON-USD | 0.007652 | 1565.69 | 24 hours up | $5.55 (0.36%) |
 | 2026-12-15 07:00 | sell | FIGHT-USD | 0.038772 | 1329.36 | trailing stop | $-154.93 (-10.44%) |
-| 2026-12-15 06:50 | sell | ICNT-USD | 0.41499 | 1370.42 | trailing stop | $-151.90 (-9.98%) |
-| 2026-12-15 03:55 | sell | O-USD | 1.046025 | 1561.34 | trailing stop | $52.58 (3.49%) |
 
 ## Pump chaser, alive coins only
 
@@ -46,24 +46,26 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,173.98 | **-8.26%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,841.82 | **-21.58%** |
-| Just hold Bitcoin | $6,924.00 | **-30.76%** |
+| Pump chaser, alive coins only | $9,331.61 | **-6.68%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,031.26 | **-19.69%** |
+| Just hold Bitcoin | $6,990.12 | **-30.10%** |
 
-Closed trades: 59, winners: 22 (37%). Fees and spread paid: $1,227.73.
+Closed trades: 60, winners: 23 (38%). Fees and spread paid: $1,246.46.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TRUMP-USD | 2026-12-16 03:07 | 0.788 | 0.7856 | -1.3% | 0.75375 | 2026-12-17 03:07 |
-| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.11 | +0.1% | 22.788 | 2026-12-17 12:07 |
-| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.356 | -1.0% | 2.1204 | 2026-12-18 01:07 |
+| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.1952 | +0.5% | 22.815 | 2026-12-17 12:07 |
+| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.518 | +5.8% | 2.2662 | 2026-12-18 01:07 |
+| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002546 | -1.0% | 0.0022914 | 2026-12-18 04:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 04:07 | buy | PUMP-USD | 0.002546 | 1868.18 | pump +8.7% |  |
+| 2026-12-17 04:07 | sell | TRUMP-USD | 0.8045 | 1877.67 | 24 hours up | $20.03 (1.08%) |
 | 2026-12-17 01:07 | buy | LIGHTER-USD | 2.356 | 1836.62 | pump +9.7% |  |
 | 2026-12-16 14:45 | sell | PONS-USD | 0.13734 | 1753.57 | trailing stop | $-102.22 (-5.51%) |
 | 2026-12-16 12:07 | buy | VVV-USD | 24.8252 | 1864.80 | pump +13.7% |  |
@@ -74,8 +76,6 @@ Last trades:
 | 2026-12-14 20:05 | sell | FIGHT-USD | 0.038079 | 1735.77 | trailing stop | $-147.79 (-7.85%) |
 | 2026-12-14 16:07 | sell | LIGHTER-USD | 2.1 | 1860.83 | 24 hours up | $-58.08 (-3.03%) |
 | 2026-12-14 15:07 | buy | FIGHT-USD | 0.04091 | 1883.55 | pump +9.8% |  |
-| 2026-12-14 07:07 | buy | MON-USD | 0.007549 | 1885.15 | pump +9.3% |  |
-| 2026-12-14 03:07 | buy | STRK-USD | 0.04085 | 1906.96 | pump +11.1% |  |
 
 ## Trend: Bitcoin + Ethereum
 
@@ -84,8 +84,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,347.51 | **-26.52%** |
-| Just hold Bitcoin | $7,031.24 | **-29.69%** |
+| Just hold half Bitcoin, half Ethereum | $7,430.75 | **-25.69%** |
+| Just hold Bitcoin | $7,098.39 | **-29.02%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
