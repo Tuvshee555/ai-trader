@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-17 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-17 07:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,661.59 | **-23.38%** |
-| Pump chaser, any coin | $7,287.78 | **-27.12%** |
-| Just hold Bitcoin | $6,714.52 | **-32.85%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,689.66 | **-23.10%** |
+| Pump chaser, any coin | $7,298.66 | **-27.01%** |
+| Just hold Bitcoin | $6,728.51 | **-32.71%** |
 
 Closed trades: 108, winners: 37 (34%). Fees and spread paid: $1,946.22.
 
@@ -18,11 +18,11 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.5634 | +1.9% | 23.0641 | 2026-12-17 12:07 |
-| FARTCOIN-USD | 2026-12-16 21:07 | 0.0629 | 0.06725 | +5.9% | 0.061452 | 2026-12-17 21:07 |
-| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.451 | +3.0% | 2.2671 | 2026-12-18 01:07 |
-| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.00253 | -1.6% | 0.0023238 | 2026-12-18 04:07 |
-| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.1085 | -0.5% | 0.098064 | 2026-12-18 05:07 |
+| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.6803 | +2.4% | 23.1465 | 2026-12-17 12:07 |
+| FARTCOIN-USD | 2026-12-16 21:07 | 0.0629 | 0.06813 | +7.2% | 0.061578 | 2026-12-17 21:07 |
+| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.45 | +3.0% | 2.2671 | 2026-12-18 01:07 |
+| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002521 | -2.0% | 0.0023238 | 2026-12-18 04:07 |
+| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.10773 | -1.2% | 0.098352 | 2026-12-18 05:07 |
 
 Last trades:
 
@@ -47,9 +47,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,295.65 | **-7.04%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,119.26 | **-18.81%** |
-| Just hold Bitcoin | $6,971.45 | **-30.29%** |
+| Pump chaser, alive coins only | $9,283.89 | **-7.16%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,145.51 | **-18.54%** |
+| Just hold Bitcoin | $6,985.98 | **-30.14%** |
 
 Closed trades: 60, winners: 23 (38%). Fees and spread paid: $1,255.68.
 
@@ -57,10 +57,10 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.5634 | +1.9% | 23.0641 | 2026-12-17 12:07 |
-| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.451 | +3.0% | 2.2671 | 2026-12-18 01:07 |
-| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.00253 | -1.6% | 0.0023238 | 2026-12-18 04:07 |
-| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.1085 | -0.5% | 0.098064 | 2026-12-18 05:07 |
+| VVV-USD | 2026-12-16 12:07 | 24.8252 | 25.6803 | +2.4% | 23.1465 | 2026-12-17 12:07 |
+| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.45 | +3.0% | 2.2671 | 2026-12-18 01:07 |
+| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002521 | -2.0% | 0.0023238 | 2026-12-18 04:07 |
+| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.10773 | -1.2% | 0.098352 | 2026-12-18 05:07 |
 
 Last trades:
 
@@ -86,8 +86,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,433.01 | **-25.67%** |
-| Just hold Bitcoin | $7,079.43 | **-29.21%** |
+| Just hold half Bitcoin, half Ethereum | $7,448.33 | **-25.52%** |
+| Just hold Bitcoin | $7,094.18 | **-29.06%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
