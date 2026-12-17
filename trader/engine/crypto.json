@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1504.4114274100461,
  "positions": {
-  "VVV-USD": {
-   "qty": 57.888458607403585,
-   "entry": 24.8252,
-   "t": 1797422843.157448,
-   "cost": 1444.2780254336178
-  },
   "LIGHTER-USD": {
    "qty": 599.9713349206212,
    "entry": 2.356,
@@ -39,7 +33,8 @@
  "cooldown": {
   "PONS-USD": 1797518700.0,
   "TRUMP-USD": 1797566840.1372938,
-  "FARTCOIN-USD": 1797592800.0
+  "FARTCOIN-USD": 1797592800.0,
+  "VVV-USD": 1797597858.7554023
  },
  "bench": {
   "btc": {
@@ -54,8 +49,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 109,
-  "wins": 38,
-  "fees": 1960.5233631347498
+  "trades": 110,
+  "wins": 39,
+  "fees": 1968.0832195538958
  }
 }

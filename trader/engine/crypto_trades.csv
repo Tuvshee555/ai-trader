@@ -222,3 +222,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-17 05:07,buy,ENA-USD,0.10795,12770.93482,1385.52,pump +11.6%,,
 2026-12-17 11:20,sell,FARTCOIN-USD,0.064206,22382.5124,1429.91,trailing stop,15.01,1.06
 2026-12-17 12:07,buy,PEPE-USD,3.92e-06,362957186.9,1429.91,pump +10.4%,,
+2026-12-17 12:44,sell,VVV-USD,26.1187,57.88845861,1504.41,24 hours up,60.13,4.16
