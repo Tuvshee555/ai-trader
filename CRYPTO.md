@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-17 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-17 18:15 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,746.65 | **-22.53%** |
-| Pump chaser, any coin | $7,393.06 | **-26.07%** |
-| Just hold Bitcoin | $6,904.09 | **-30.96%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,779.95 | **-22.20%** |
+| Pump chaser, any coin | $7,413.54 | **-25.86%** |
+| Just hold Bitcoin | $6,925.32 | **-30.75%** |
 
 Closed trades: 110, winners: 39 (35%). Fees and spread paid: $1,975.31.
 
@@ -18,11 +18,11 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.499 | +5.0% | 2.2878 | 2026-12-18 01:07 |
-| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002598 | +1.0% | 0.0023688 | 2026-12-18 04:07 |
-| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.1179 | +8.1% | 0.107442 | 2026-12-18 05:07 |
+| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.496 | +4.9% | 2.2878 | 2026-12-18 01:07 |
+| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002617 | +1.8% | 0.0023688 | 2026-12-18 04:07 |
+| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.11847 | +8.7% | 0.107442 | 2026-12-18 05:07 |
 | PEPE-USD | 2026-12-17 12:07 | 3.92e-06 | 3.87e-06 | -2.3% | 3.528e-06 | 2026-12-18 12:07 |
-| ADA-USD | 2026-12-17 13:07 | 0.12951 | 0.12958 | -0.9% | 0.118251 | 2026-12-18 13:07 |
+| ADA-USD | 2026-12-17 13:07 | 0.12951 | 0.12995 | -0.7% | 0.118251 | 2026-12-18 13:07 |
 
 Last trades:
 
@@ -47,9 +47,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,535.11 | **-4.65%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,244.66 | **-17.55%** |
-| Just hold Bitcoin | $7,168.28 | **-28.32%** |
+| Pump chaser, alive coins only | $9,561.73 | **-4.38%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,282.00 | **-17.18%** |
+| Just hold Bitcoin | $7,190.32 | **-28.10%** |
 
 Closed trades: 61, winners: 24 (39%). Fees and spread paid: $1,283.63.
 
@@ -57,11 +57,11 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.499 | +5.0% | 2.2878 | 2026-12-18 01:07 |
-| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002598 | +1.0% | 0.0023688 | 2026-12-18 04:07 |
-| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.1179 | +8.1% | 0.107442 | 2026-12-18 05:07 |
+| LIGHTER-USD | 2026-12-17 01:07 | 2.356 | 2.496 | +4.9% | 2.2878 | 2026-12-18 01:07 |
+| PUMP-USD | 2026-12-17 04:07 | 0.002546 | 0.002617 | +1.8% | 0.0023688 | 2026-12-18 04:07 |
+| ENA-USD | 2026-12-17 05:07 | 0.10795 | 0.11847 | +8.7% | 0.107442 | 2026-12-18 05:07 |
 | PEPE-USD | 2026-12-17 12:07 | 3.92e-06 | 3.87e-06 | -2.3% | 3.528e-06 | 2026-12-18 12:07 |
-| ADA-USD | 2026-12-17 13:07 | 0.12951 | 0.12958 | -0.9% | 0.118251 | 2026-12-18 13:07 |
+| ADA-USD | 2026-12-17 13:07 | 0.12951 | 0.12995 | -0.7% | 0.118251 | 2026-12-18 13:07 |
 
 Last trades:
 
@@ -87,8 +87,8 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 | Player | Value | Return |
 | --- | --- | --- |
 | Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,773.86 | **-22.26%** |
-| Just hold Bitcoin | $7,279.30 | **-27.21%** |
+| Just hold half Bitcoin, half Ethereum | $7,788.33 | **-22.12%** |
+| Just hold Bitcoin | $7,301.69 | **-26.98%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
 
