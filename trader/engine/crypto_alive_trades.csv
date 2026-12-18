@@ -126,3 +126,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-17 12:07,buy,PEPE-USD,3.92e-06,452431022.9,1782.40,pump +10.4%,,
 2026-12-17 12:44,sell,VVV-USD,26.1187,74.74369763,1942.45,24 hours up,77.64,4.16
 2026-12-17 13:07,buy,ADA-USD,0.12951,14398.91676,1874.13,pump +8.1%,,
+2026-12-18 02:00,sell,LIGHTER-USD,2.413,775.673166,1862.34,24 hours up,25.72,1.40
