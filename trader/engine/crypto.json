@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 2981.738684807421,
+ "cash": 4336.022688261619,
  "positions": {
-  "PEPE-USD": {
-   "qty": 362957186.8553965,
-   "entry": 3.92e-06,
-   "t": 1797509240.5731316,
-   "cost": 1429.9061333355198
-  },
   "ADA-USD": {
    "qty": 11166.510426057372,
    "entry": 0.12951,
@@ -25,10 +19,10 @@
   }
  },
  "cooldown": {
-  "VVV-USD": 1797597858.7554023,
   "LIGHTER-USD": 1797645636.232915,
   "PUMP-USD": 1797653253.8914907,
-  "ENA-USD": 1797660438.4162278
+  "ENA-USD": 1797660438.4162278,
+  "PEPE-USD": 1797685634.0223007
  },
  "bench": {
   "btc": {
@@ -43,8 +37,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 113,
+  "trades": 114,
   "wins": 41,
-  "fees": 2004.4635952736378
+  "fees": 2011.2690425271765
  }
 }
