@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-18 23:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-19 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,700.52 | **-22.99%** |
-| Pump chaser, any coin | $7,220.60 | **-27.79%** |
-| Just hold Bitcoin | $6,813.06 | **-31.87%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,752.81 | **-22.47%** |
+| Pump chaser, any coin | $7,216.24 | **-27.84%** |
+| Just hold Bitcoin | $6,834.89 | **-31.65%** |
 
 Closed trades: 115, winners: 41 (36%). Fees and spread paid: $2,032.60.
 
@@ -18,9 +18,9 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| MON-USD | 2026-12-18 07:07 | 0.008618 | 0.009053 | +4.0% | 0.0082296 | 2026-12-19 07:07 |
-| VVV-USD | 2026-12-18 17:07 | 28.2979 | 28.304 | -1.0% | 26.883 | 2026-12-19 17:07 |
-| UNI-USD | 2026-12-18 23:07 | 4.3777 | 4.3777 | -1.0% | 3.93993 | 2026-12-19 23:07 |
+| MON-USD | 2026-12-18 07:07 | 0.008618 | 0.009039 | +3.8% | 0.0082296 | 2026-12-19 07:07 |
+| VVV-USD | 2026-12-18 17:07 | 28.2979 | 28.3834 | -0.7% | 26.883 | 2026-12-19 17:07 |
+| UNI-USD | 2026-12-18 23:07 | 4.3777 | 4.3593 | -1.4% | 3.98124 | 2026-12-19 23:07 |
 
 Last trades:
 
@@ -45,9 +45,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,313.42 | **-6.87%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,186.58 | **-18.13%** |
-| Just hold Bitcoin | $7,073.77 | **-29.26%** |
+| Pump chaser, alive coins only | $9,307.79 | **-6.92%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,239.04 | **-17.61%** |
+| Just hold Bitcoin | $7,096.43 | **-29.04%** |
 
 Closed trades: 66, winners: 26 (39%). Fees and spread paid: $1,357.51.
 
@@ -55,9 +55,9 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| MON-USD | 2026-12-18 07:07 | 0.008618 | 0.009053 | +4.0% | 0.0082296 | 2026-12-19 07:07 |
-| VVV-USD | 2026-12-18 17:07 | 28.2979 | 28.304 | -1.0% | 26.883 | 2026-12-19 17:07 |
-| UNI-USD | 2026-12-18 23:07 | 4.3777 | 4.3777 | -1.0% | 3.93993 | 2026-12-19 23:07 |
+| MON-USD | 2026-12-18 07:07 | 0.008618 | 0.009039 | +3.8% | 0.0082296 | 2026-12-19 07:07 |
+| VVV-USD | 2026-12-18 17:07 | 28.2979 | 28.3834 | -0.7% | 26.883 | 2026-12-19 17:07 |
+| UNI-USD | 2026-12-18 23:07 | 4.3777 | 4.3593 | -1.4% | 3.98124 | 2026-12-19 23:07 |
 
 Last trades:
 
@@ -82,18 +82,24 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,000.00 | **+0.00%** |
-| Just hold half Bitcoin, half Ethereum | $7,801.11 | **-21.99%** |
-| Just hold Bitcoin | $7,183.33 | **-28.17%** |
+| Trend: Bitcoin + Ethereum | $9,993.78 | **-0.06%** |
+| Just hold half Bitcoin, half Ethereum | $7,829.76 | **-21.70%** |
+| Just hold Bitcoin | $7,206.35 | **-27.94%** |
 
-Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $0.00.
+Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $6.22.
 
 Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
 | BTC-USD | 0% | 0.0% | $0.00 |  |
-| ETH-USD | 0% | 0.0% | $0.00 |  |
-| cash | 100% | | $10,000.00 | |
+| ETH-USD | 12% | 12.5% | $1,243.78 | -1.0% |
+| cash | 88% | | $8,750.00 | |
+
+Last trades:
+
+| Time (UTC) | Side | Coin | Price | $ | Why | P&L |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 00:07 | buy | ETH-USD | 1521.79 | 1250.00 | trend: 1 of 4 averages |  |
 
 Rules are in `engine/crypto.py`. Most people who day-trade meme coins lose money; this page shows whether these rulebooks do too.
