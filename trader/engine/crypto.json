@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1486.484817383546,
  "positions": {
-  "MON-USD": {
-   "qty": 166512.99491030115,
-   "entry": 0.008618,
-   "t": 1797577638.1182134,
-   "cost": 1442.18403508766
-  },
   "VVV-USD": {
    "qty": 50.52625274748529,
    "entry": 28.2979,
@@ -37,9 +31,9 @@
   }
  },
  "cooldown": {
-  "ENA-USD": 1797660438.4162278,
   "PEPE-USD": 1797685634.0223007,
-  "ADA-USD": 1797689256.4958088
+  "ADA-USD": 1797689256.4958088,
+  "MON-USD": 1797750438.8746552
  },
  "bench": {
   "btc": {
@@ -54,8 +48,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 115,
-  "wins": 41,
-  "fees": 2046.7533222742156
+  "trades": 116,
+  "wins": 42,
+  "fees": 2054.223095225892
  }
 }
