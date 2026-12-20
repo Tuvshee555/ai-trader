@@ -242,3 +242,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-20 00:07,buy,PNUT-USD,0.00587,242305.7558,1429.45,pump +76.8%,,
 2026-12-20 01:07,sell,MANTLE-USD,0.2032,7045.164672,1424.42,24 hours up,-19.98,-1.38
 2026-12-20 00:55,sell,PNUT-USD,0.005292,242305.7558,1275.87,trailing stop,-153.58,-10.74
+2026-12-20 03:07,sell,PONS-USD,0.1534,9000.840791,1373.83,24 hours up,-26.47,-1.89
