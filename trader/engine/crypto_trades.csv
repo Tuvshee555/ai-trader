@@ -246,3 +246,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-20 08:07,buy,STRK-USD,0.05038,27114.33494,1372.85,pump +10.5%,,
 2026-12-20 11:25,sell,ENA-USD,0.124974,10566.72035,1313.96,trailing stop,-132.42,-9.16
 2026-12-20 12:07,buy,USELESS-USD,0.12262,11215.31216,1382.10,pump +24.3%,,
+2026-12-20 18:07,buy,ALGO-USD,0.11236,12435.56961,1404.25,pump +8.2%,,
