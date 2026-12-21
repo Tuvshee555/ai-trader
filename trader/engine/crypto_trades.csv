@@ -254,3 +254,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-21 08:07,buy,AST-USD,0.00186,724046.3189,1353.46,pump +330.6%,,
 2026-12-21 08:15,sell,AST-USD,0.0017892,724046.3189,1288.99,trailing stop,-64.47,-4.76
 2026-12-21 12:07,buy,HOME-USD,0.0059563,223947.0175,1340.57,pump +93.8%,,
+2026-12-21 13:55,sell,HOME-USD,0.00735057,223947.0175,1637.91,trailing stop,297.34,22.18
