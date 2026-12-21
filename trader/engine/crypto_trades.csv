@@ -250,3 +250,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-20 23:16,sell,TRUST-USD,0.07996,17966.40402,1429.41,24 hours up,-16.71,-1.16
 2026-12-21 05:45,sell,USELESS-USD,0.123426,11215.31216,1377.34,trailing stop,-4.76,-0.34
 2026-12-21 05:40,sell,ALGO-USD,0.104526,12435.56961,1293.34,trailing stop,-110.91,-7.90
+2026-12-21 06:40,sell,STRK-USD,0.050724,27114.33494,1368.47,trailing stop,-4.38,-0.32

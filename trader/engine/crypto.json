@@ -3,20 +3,14 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5398.828131609558,
- "positions": {
-  "STRK-USD": {
-   "qty": 27114.33493929117,
-   "entry": 0.05038,
-   "t": 1797754039.7481709,
-   "cost": 1372.8502952126964
-  }
- },
+ "cash": 6767.29891944286,
+ "positions": {},
  "cooldown": {
   "ENA-USD": 1797852300.0,
   "TRUST-USD": 1797894994.6885798,
   "USELESS-USD": 1797918300.0,
-  "ALGO-USD": 1797918000.0
+  "ALGO-USD": 1797918000.0,
+  "STRK-USD": 1797921600.0
  },
  "bench": {
   "btc": {
@@ -31,8 +25,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 125,
+  "trades": 126,
   "wins": 43,
-  "fees": 2158.6967175933573
+  "fees": 2165.5734552206604
  }
 }

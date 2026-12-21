@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-21 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-21 07:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,22 +8,21 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,693.78 | **-23.06%** |
-| Pump chaser, any coin | $6,821.79 | **-31.78%** |
-| Just hold Bitcoin | $6,817.83 | **-31.82%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,698.88 | **-23.01%** |
+| Just hold Bitcoin | $6,836.22 | **-31.64%** |
+| Pump chaser, any coin | $6,767.30 | **-32.33%** |
 
-Closed trades: 125, winners: 43 (34%). Fees and spread paid: $2,158.70.
+Closed trades: 126, winners: 43 (34%). Fees and spread paid: $2,165.57.
 
 Holding now:
 
-| Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
-| --- | --- | --- | --- | --- | --- | --- |
-| STRK-USD | 2026-12-20 08:07 | 0.05038 | 0.05248 | +3.1% | 0.050724 | 2026-12-21 08:07 |
+Nothing. Cash, waiting for a coin that pumps.
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 06:40 | sell | STRK-USD | 0.050724 | 1368.47 | trailing stop | $-4.38 (-0.32%) |
 | 2026-12-21 05:40 | sell | ALGO-USD | 0.104526 | 1293.34 | trailing stop | $-110.91 (-7.90%) |
 | 2026-12-21 05:45 | sell | USELESS-USD | 0.123426 | 1377.34 | trailing stop | $-4.76 (-0.34%) |
 | 2026-12-20 23:16 | sell | TRUST-USD | 0.07996 | 1429.41 | 24 hours up | $-16.71 (-1.16%) |
@@ -35,7 +34,6 @@ Last trades:
 | 2026-12-20 00:55 | sell | PNUT-USD | 0.005292 | 1275.87 | trailing stop | $-153.58 (-10.74%) |
 | 2026-12-20 01:07 | sell | MANTLE-USD | 0.2032 | 1424.42 | 24 hours up | $-19.98 (-1.38%) |
 | 2026-12-20 00:07 | buy | PNUT-USD | 0.00587 | 1429.45 | pump +76.8% |  |
-| 2026-12-20 00:07 | sell | UNI-USD | 4.562 | 1491.43 | 24 hours up | $45.87 (3.17%) |
 
 ## Pump chaser, alive coins only
 
@@ -43,22 +41,21 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,162.83 | **-8.37%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,174.53 | **-18.25%** |
-| Just hold Bitcoin | $7,078.72 | **-29.21%** |
+| Pump chaser, alive coins only | $9,089.14 | **-9.11%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,174.82 | **-18.25%** |
+| Just hold Bitcoin | $7,097.81 | **-29.02%** |
 
-Closed trades: 74, winners: 29 (39%). Fees and spread paid: $1,486.92.
+Closed trades: 75, winners: 29 (39%). Fees and spread paid: $1,496.22.
 
 Holding now:
 
-| Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
-| --- | --- | --- | --- | --- | --- | --- |
-| STRK-USD | 2026-12-20 08:07 | 0.05038 | 0.05248 | +3.1% | 0.050724 | 2026-12-21 08:07 |
+Nothing. Cash, waiting for a coin that pumps.
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 06:40 | sell | STRK-USD | 0.050724 | 1850.57 | trailing stop | $-5.92 (-0.32%) |
 | 2026-12-21 05:40 | sell | ALGO-USD | 0.104526 | 1737.13 | trailing stop | $-148.96 (-7.90%) |
 | 2026-12-21 05:45 | sell | USELESS-USD | 0.123426 | 1836.82 | trailing stop | $-6.35 (-0.34%) |
 | 2026-12-20 18:07 | buy | ALGO-USD | 0.11236 | 1886.09 | pump +8.2% |  |
@@ -70,7 +67,6 @@ Last trades:
 | 2026-12-20 00:07 | sell | UNI-USD | 4.562 | 1923.70 | 24 hours up | $59.16 (3.17%) |
 | 2026-12-19 22:07 | buy | ENA-USD | 0.1362 | 1891.65 | pump +11.7% |  |
 | 2026-12-19 18:07 | sell | VVV-USD | 28.124 | 1823.70 | 24 hours up | $-29.72 (-1.60%) |
-| 2026-12-19 07:07 | sell | MON-USD | 0.008972 | 1917.23 | 24 hours up | $57.14 (3.07%) |
 
 ## Trend: Bitcoin + Ethereum
 
@@ -78,9 +74,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $9,984.61 | **-0.15%** |
-| Just hold half Bitcoin, half Ethereum | $7,789.60 | **-22.10%** |
-| Just hold Bitcoin | $7,188.36 | **-28.12%** |
+| Trend: Bitcoin + Ethereum | $9,989.42 | **-0.11%** |
+| Just hold half Bitcoin, half Ethereum | $7,815.65 | **-21.84%** |
+| Just hold Bitcoin | $7,207.74 | **-27.92%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $6.22.
 
@@ -89,7 +85,7 @@ Holding now:
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
 | BTC-USD | 0% | 0.0% | $0.00 |  |
-| ETH-USD | 12% | 12.5% | $1,234.61 | -1.7% |
+| ETH-USD | 12% | 12.5% | $1,239.42 | -1.3% |
 | cash | 88% | | $8,750.00 | |
 
 Last trades:
