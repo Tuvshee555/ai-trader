@@ -3,17 +3,11 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5478.1015655399915,
- "positions": {
-  "WLD-USD": {
-   "qty": 5155.928233915545,
-   "entry": 0.2643,
-   "t": 1797937640.6431231,
-   "cost": 1369.5253913849979
-  }
- },
+ "cash": 6715.4934061103195,
+ "positions": {},
  "cooldown": {
-  "NOICE-USD": 1797963000.0
+  "NOICE-USD": 1797963000.0,
+  "WLD-USD": 1798038600.0
  },
  "bench": {
   "btc": {
@@ -28,8 +22,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 129,
+  "trades": 130,
   "wins": 44,
-  "fees": 2213.7322810819874
+  "fees": 2219.9503305320895
  }
 }
