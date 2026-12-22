@@ -257,3 +257,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-21 13:55,sell,HOME-USD,0.00735057,223947.0175,1637.91,trailing stop,297.34,22.18
 2026-12-21 18:07,buy,NOICE-USD,1.298e-05,107324209.9,1400.03,pump +269.8%,,
 2026-12-21 18:10,sell,NOICE-USD,1.1682e-05,107324209.9,1247.49,trailing stop,-152.54,-10.90
+2026-12-22 11:07,buy,WLD-USD,0.2643,5155.928234,1369.53,pump +11.4%,,
