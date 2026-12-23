@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-23 16:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-23 17:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,25 +8,27 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,606.34 | **-23.94%** |
-| Just hold Bitcoin | $6,964.91 | **-30.35%** |
-| Pump chaser, any coin | $6,700.48 | **-33.00%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,557.68 | **-24.42%** |
+| Just hold Bitcoin | $6,982.43 | **-30.18%** |
+| Pump chaser, any coin | $6,661.96 | **-33.38%** |
 
-Closed trades: 132, winners: 45 (34%). Fees and spread paid: $2,273.85.
+Closed trades: 132, winners: 45 (34%). Fees and spread paid: $2,280.48.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| STRK-USD | 2026-12-22 21:07 | 0.05396 | 0.05584 | +2.5% | 0.051993 | 2026-12-23 21:07 |
-| DOGE-USD | 2026-12-22 22:07 | 0.05171 | 0.04861 | -6.9% | 0.047277 | 2026-12-23 22:07 |
-| ALGO-USD | 2026-12-22 23:07 | 0.11011 | 0.10638 | -4.3% | 0.100215 | 2026-12-23 23:07 |
-| MON-USD | 2026-12-22 23:07 | 0.008141 | 0.008384 | +2.0% | 0.007866 | 2026-12-23 23:07 |
+| STRK-USD | 2026-12-22 21:07 | 0.05396 | 0.05392 | -1.1% | 0.051993 | 2026-12-23 21:07 |
+| DOGE-USD | 2026-12-22 22:07 | 0.05171 | 0.04859 | -7.0% | 0.047277 | 2026-12-23 22:07 |
+| ALGO-USD | 2026-12-22 23:07 | 0.11011 | 0.10727 | -3.5% | 0.100215 | 2026-12-23 23:07 |
+| MON-USD | 2026-12-22 23:07 | 0.008141 | 0.008421 | +2.4% | 0.007866 | 2026-12-23 23:07 |
+| WLD-USD | 2026-12-23 17:07 | 0.2589 | 0.2589 | -1.0% | 0.23301 | 2026-12-24 17:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 17:07 | buy | WLD-USD | 0.2589 | 1333.72 | pump +9.1% |  |
 | 2026-12-23 13:55 | sell | WLFI-USD | 0.006678 | 1267.71 | trailing stop | $-76.40 (-5.68%) |
 | 2026-12-23 11:07 | buy | WLFI-USD | 0.00701 | 1344.11 | pump +16.4% |  |
 | 2026-12-23 00:15 | sell | ZEC-USD | 759.996 | 1478.25 | trailing stop | $135.15 (10.06%) |
@@ -38,7 +40,6 @@ Last trades:
 | 2026-12-22 15:10 | sell | WLD-USD | 0.2412 | 1237.39 | trailing stop | $-132.13 (-9.65%) |
 | 2026-12-22 11:07 | buy | WLD-USD | 0.2643 | 1369.53 | pump +11.4% |  |
 | 2026-12-21 18:10 | sell | NOICE-USD | 1.1682e-05 | 1247.49 | trailing stop | $-152.54 (-10.90%) |
-| 2026-12-21 18:07 | buy | NOICE-USD | 1.298e-05 | 1400.03 | pump +269.8% |  |
 
 ## Pump chaser, alive coins only
 
@@ -46,25 +47,27 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $8,995.24 | **-10.05%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,036.68 | **-19.63%** |
-| Just hold Bitcoin | $7,231.42 | **-27.69%** |
+| Pump chaser, alive coins only | $8,944.00 | **-10.56%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,996.09 | **-20.04%** |
+| Just hold Bitcoin | $7,249.61 | **-27.50%** |
 
-Closed trades: 77, winners: 30 (39%). Fees and spread paid: $1,567.72.
+Closed trades: 77, winners: 30 (39%). Fees and spread paid: $1,576.63.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| STRK-USD | 2026-12-22 21:07 | 0.05396 | 0.05584 | +2.5% | 0.051993 | 2026-12-23 21:07 |
-| DOGE-USD | 2026-12-22 22:07 | 0.05171 | 0.04861 | -6.9% | 0.047277 | 2026-12-23 22:07 |
-| ALGO-USD | 2026-12-22 23:07 | 0.11011 | 0.10638 | -4.3% | 0.100215 | 2026-12-23 23:07 |
-| MON-USD | 2026-12-22 23:07 | 0.008141 | 0.008384 | +2.0% | 0.007866 | 2026-12-23 23:07 |
+| STRK-USD | 2026-12-22 21:07 | 0.05396 | 0.05392 | -1.1% | 0.051993 | 2026-12-23 21:07 |
+| DOGE-USD | 2026-12-22 22:07 | 0.05171 | 0.04859 | -7.0% | 0.047277 | 2026-12-23 22:07 |
+| ALGO-USD | 2026-12-22 23:07 | 0.11011 | 0.10727 | -3.5% | 0.100215 | 2026-12-23 23:07 |
+| MON-USD | 2026-12-22 23:07 | 0.008141 | 0.008421 | +2.4% | 0.007866 | 2026-12-23 23:07 |
+| WLD-USD | 2026-12-23 17:07 | 0.2589 | 0.2589 | -1.0% | 0.23301 | 2026-12-24 17:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 17:07 | buy | WLD-USD | 0.2589 | 1790.58 | pump +9.1% |  |
 | 2026-12-23 00:15 | sell | ZEC-USD | 759.996 | 1962.15 | trailing stop | $179.40 (10.06%) |
 | 2026-12-22 23:07 | buy | MON-USD | 0.008141 | 1614.99 | pump +9.7% |  |
 | 2026-12-22 23:07 | buy | ALGO-USD | 0.11011 | 1864.33 | pump +11.9% |  |
@@ -76,7 +79,6 @@ Last trades:
 | 2026-12-21 06:40 | sell | STRK-USD | 0.050724 | 1850.57 | trailing stop | $-5.92 (-0.32%) |
 | 2026-12-21 05:40 | sell | ALGO-USD | 0.104526 | 1737.13 | trailing stop | $-148.96 (-7.90%) |
 | 2026-12-21 05:45 | sell | USELESS-USD | 0.123426 | 1836.82 | trailing stop | $-6.35 (-0.34%) |
-| 2026-12-20 18:07 | buy | ALGO-USD | 0.11236 | 1886.09 | pump +8.2% |  |
 
 ## Trend: Bitcoin + Ethereum
 
@@ -84,9 +86,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $9,941.36 | **-0.59%** |
-| Just hold half Bitcoin, half Ethereum | $7,841.25 | **-21.59%** |
-| Just hold Bitcoin | $7,343.43 | **-26.57%** |
+| Trend: Bitcoin + Ethereum | $9,946.35 | **-0.54%** |
+| Just hold half Bitcoin, half Ethereum | $7,857.07 | **-21.43%** |
+| Just hold Bitcoin | $7,361.90 | **-26.38%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -94,8 +96,8 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 12% | 12.5% | $1,215.34 | -3.3% |
-| ETH-USD | 12% | 12.5% | $1,226.99 | -2.3% |
+| BTC-USD | 12% | 12.5% | $1,218.40 | -3.1% |
+| ETH-USD | 12% | 12.5% | $1,228.93 | -2.2% |
 | cash | 75% | | $7,499.02 | |
 
 Last trades:
