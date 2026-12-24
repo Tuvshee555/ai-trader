@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1351.0486616856754,
  "positions": {
-  "WLD-USD": {
-   "qty": 5125.850701926678,
-   "entry": 0.2589,
-   "t": 1798045641.2669973,
-   "cost": 1333.7181604624611
-  },
   "PUMP-USD": {
    "qty": 450448.336704799,
    "entry": 0.002898,
@@ -41,7 +35,8 @@
   "DOGE-USD": 1798153641.6726584,
   "ALGO-USD": 1798153641.6726584,
   "MON-USD": 1798153641.6726584,
-  "TOSHI-USD": 1798169100.0
+  "TOSHI-USD": 1798169100.0,
+  "WLD-USD": 1798222038.0463462
  },
  "bench": {
   "btc": {
@@ -56,8 +51,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 137,
-  "wins": 47,
-  "fees": 2345.6597358867175
+  "trades": 138,
+  "wins": 48,
+  "fees": 2352.4489251414193
  }
 }
