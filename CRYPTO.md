@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-25 16:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-25 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,754.68 | **-22.45%** |
-| Just hold Bitcoin | $7,366.82 | **-26.33%** |
-| Pump chaser, any coin | $6,271.83 | **-37.28%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,754.78 | **-22.45%** |
+| Just hold Bitcoin | $7,360.74 | **-26.39%** |
+| Pump chaser, any coin | $6,266.44 | **-37.34%** |
 
 Closed trades: 144, winners: 51 (35%). Fees and spread paid: $2,417.54.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| LIGHTER-USD | 2026-12-24 23:07 | 2.494 | 2.432 | -3.5% | 2.4093 | 2026-12-25 23:07 |
-| AERO-USD | 2026-12-25 11:07 | 0.42521 | 0.40492 | -5.7% | 0.383886 | 2026-12-26 11:07 |
+| LIGHTER-USD | 2026-12-24 23:07 | 2.494 | 2.427 | -3.7% | 2.4093 | 2026-12-25 23:07 |
+| AERO-USD | 2026-12-25 11:07 | 0.42521 | 0.40403 | -5.9% | 0.383886 | 2026-12-26 11:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $8,761.61 | **-12.38%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,229.00 | **-17.71%** |
-| Just hold Bitcoin | $7,648.72 | **-23.51%** |
+| Pump chaser, alive coins only | $8,754.21 | **-12.46%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,231.33 | **-17.69%** |
+| Just hold Bitcoin | $7,642.41 | **-23.58%** |
 
 Closed trades: 87, winners: 36 (41%). Fees and spread paid: $1,728.92.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| LIGHTER-USD | 2026-12-24 23:07 | 2.494 | 2.432 | -3.5% | 2.4093 | 2026-12-25 23:07 |
-| AERO-USD | 2026-12-25 11:07 | 0.42521 | 0.40492 | -5.7% | 0.383886 | 2026-12-26 11:07 |
+| LIGHTER-USD | 2026-12-24 23:07 | 2.494 | 2.427 | -3.7% | 2.4093 | 2026-12-25 23:07 |
+| AERO-USD | 2026-12-25 11:07 | 0.42521 | 0.40403 | -5.9% | 0.383886 | 2026-12-26 11:07 |
 
 Last trades:
 
@@ -80,9 +80,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,068.64 | **+0.69%** |
-| Just hold half Bitcoin, half Ethereum | $8,247.32 | **-17.53%** |
-| Just hold Bitcoin | $7,767.18 | **-22.33%** |
+| Trend: Bitcoin + Ethereum | $10,065.56 | **+0.66%** |
+| Just hold half Bitcoin, half Ethereum | $8,237.26 | **-17.63%** |
+| Just hold Bitcoin | $7,760.78 | **-22.39%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -90,9 +90,9 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,285.48 | +2.2% |
-| ETH-USD | 13% | 12.5% | $1,284.14 | +2.2% |
-| cash | 74% | | $7,499.02 | |
+| BTC-USD | 13% | 12.5% | $1,284.41 | +2.2% |
+| ETH-USD | 13% | 12.5% | $1,282.12 | +2.1% |
+| cash | 75% | | $7,499.02 | |
 
 Last trades:
 
