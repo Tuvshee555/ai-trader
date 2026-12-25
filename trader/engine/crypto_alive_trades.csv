@@ -175,3 +175,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-25 11:07,buy,AERO-USD,0.42521,4257.040619,1819.19,pump +8.4%,,
 2026-12-25 14:55,sell,MON-USD,0.0085716,191342.8309,1631.91,trailing stop,-199.55,-10.90
 2026-12-25 16:07,sell,ZEC-USD,793.89,2.289546058,1808.56,24 hours up,19.10,1.07
+2026-12-25 19:07,buy,USELESS-USD,0.12612,13841.22015,1754.38,pump +10.7%,,
