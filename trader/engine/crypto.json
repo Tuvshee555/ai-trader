@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 2481.8154910369385,
+ "cash": 3882.7591480027804,
  "positions": {
-  "LIGHTER-USD": {
-   "qty": 533.327111681834,
-   "entry": 2.494,
-   "t": 1798153653.4874718,
-   "cost": 1336.7684056171665
-  },
   "AERO-USD": {
    "qty": 3055.124133828812,
    "entry": 0.42521,
@@ -30,7 +24,8 @@
   "ENA-USD": 1798279640.8036425,
   "UP-USD": 1798290300.0,
   "MON-USD": 1798296900.0,
-  "ZEC-USD": 1798301239.6847062
+  "ZEC-USD": 1798301239.6847062,
+  "LIGHTER-USD": 1798328952.2622075
  },
  "bench": {
   "btc": {
@@ -45,8 +40,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 144,
-  "wins": 51,
-  "fees": 2423.790073259871
+  "trades": 145,
+  "wins": 52,
+  "fees": 2430.829991134071
  }
 }
