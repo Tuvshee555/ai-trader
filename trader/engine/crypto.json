@@ -3,19 +3,20 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5027.770653986806,
+ "cash": 5000.043126625443,
  "positions": {
-  "USELESS-USD": {
-   "qty": 9908.254405557369,
-   "entry": 0.12612,
-   "t": 1798225638.2813284,
-   "cost": 1255.8771908570397
+  "TAO-USD": {
+   "qty": 6.619787229462146,
+   "entry": 187.89,
+   "t": 1798315638.4631975,
+   "cost": 1250.0107816563607
   }
  },
  "cooldown": {
   "LIGHTER-USD": 1798328952.2622075,
   "AERO-USD": 1798369640.1495554,
-  "NOICE-USD": 1798382400.0
+  "NOICE-USD": 1798382400.0,
+  "USELESS-USD": 1798402038.4631975
  },
  "bench": {
   "btc": {
@@ -30,8 +31,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 147,
+  "trades": 148,
   "wins": 52,
-  "fees": 2449.36161133908
+  "fees": 2461.7226973578036
  }
 }
