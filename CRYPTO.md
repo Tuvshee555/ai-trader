@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-26 17:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-26 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,663.85 | **-23.36%** |
-| Just hold Bitcoin | $7,369.03 | **-26.31%** |
-| Pump chaser, any coin | $6,259.76 | **-37.40%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,664.13 | **-23.36%** |
+| Just hold Bitcoin | $7,397.82 | **-26.02%** |
+| Pump chaser, any coin | $6,269.37 | **-37.31%** |
 
 Closed trades: 147, winners: 52 (35%). Fees and spread paid: $2,449.36.
 
@@ -18,7 +18,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-12-25 19:07 | 0.12612 | 0.12434 | -2.4% | 0.119943 | 2026-12-26 19:07 |
+| USELESS-USD | 2026-12-25 19:07 | 0.12612 | 0.12531 | -1.6% | 0.119943 | 2026-12-26 19:07 |
 
 Last trades:
 
@@ -43,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $8,902.28 | **-10.98%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,135.14 | **-18.65%** |
-| Just hold Bitcoin | $7,651.01 | **-23.49%** |
+| Pump chaser, alive coins only | $8,915.70 | **-10.84%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,136.17 | **-18.64%** |
+| Just hold Bitcoin | $7,680.90 | **-23.19%** |
 
 Closed trades: 89, winners: 37 (42%). Fees and spread paid: $1,756.03.
 
@@ -53,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| USELESS-USD | 2026-12-25 19:07 | 0.12612 | 0.12434 | -2.4% | 0.119943 | 2026-12-26 19:07 |
+| USELESS-USD | 2026-12-25 19:07 | 0.12612 | 0.12531 | -1.6% | 0.119943 | 2026-12-26 19:07 |
 
 Last trades:
 
@@ -78,9 +78,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,074.07 | **+0.74%** |
-| Just hold half Bitcoin, half Ethereum | $8,265.65 | **-17.34%** |
-| Just hold Bitcoin | $7,769.51 | **-22.30%** |
+| Trend: Bitcoin + Ethereum | $10,084.57 | **+0.85%** |
+| Just hold half Bitcoin, half Ethereum | $8,299.44 | **-17.01%** |
+| Just hold Bitcoin | $7,799.87 | **-22.00%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -88,8 +88,8 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,285.86 | +2.3% |
-| ETH-USD | 13% | 12.5% | $1,289.19 | +2.6% |
+| BTC-USD | 13% | 12.5% | $1,290.88 | +2.7% |
+| ETH-USD | 13% | 12.5% | $1,294.67 | +3.1% |
 | cash | 74% | | $7,499.02 | |
 
 Last trades:
