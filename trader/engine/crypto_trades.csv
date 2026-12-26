@@ -293,3 +293,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-25 23:49,sell,LIGHTER-USD,2.64,533.3271117,1400.94,24 hours up,64.18,4.80
 2026-12-26 11:07,sell,AERO-USD,0.41476,3055.124134,1260.81,24 hours up,-44.76,-3.43
 2026-12-26 14:07,buy,NOICE-USD,1.75e-05,72650883.28,1277.75,pump +81.7%,,
+2026-12-26 14:40,sell,NOICE-USD,1.6074e-05,72650883.28,1161.95,trailing stop,-115.80,-9.06
