@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-27 16:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-27 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,631.13 | **-23.69%** |
-| Just hold Bitcoin | $7,457.19 | **-25.43%** |
-| Pump chaser, any coin | $6,102.16 | **-38.98%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,698.24 | **-23.02%** |
+| Just hold Bitcoin | $7,480.66 | **-25.19%** |
+| Pump chaser, any coin | $6,150.26 | **-38.50%** |
 
 Closed trades: 149, winners: 52 (35%). Fees and spread paid: $2,479.69.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TAO-USD | 2026-12-26 20:07 | 187.89 | 184.76 | -2.6% | 170.451 | 2026-12-27 20:07 |
-| PUMP-USD | 2026-12-27 16:07 | 0.003327 | 0.003327 | -1.0% | 0.0029943 | 2026-12-28 16:07 |
+| TAO-USD | 2026-12-26 20:07 | 187.89 | 184.63 | -2.7% | 170.451 | 2026-12-27 20:07 |
+| PUMP-USD | 2026-12-27 16:07 | 0.003327 | 0.003461 | +3.0% | 0.0031473 | 2026-12-28 16:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $8,841.60 | **-11.58%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,110.82 | **-18.89%** |
-| Just hold Bitcoin | $7,742.55 | **-22.57%** |
+| Pump chaser, alive coins only | $8,911.31 | **-10.89%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,170.91 | **-18.29%** |
+| Just hold Bitcoin | $7,766.91 | **-22.33%** |
 
 Closed trades: 90, winners: 37 (41%). Fees and spread paid: $1,782.26.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TAO-USD | 2026-12-26 20:07 | 187.89 | 184.76 | -2.6% | 170.451 | 2026-12-27 20:07 |
-| PUMP-USD | 2026-12-27 16:07 | 0.003327 | 0.003327 | -1.0% | 0.0029943 | 2026-12-28 16:07 |
+| TAO-USD | 2026-12-26 20:07 | 187.89 | 184.63 | -2.7% | 170.451 | 2026-12-27 20:07 |
+| PUMP-USD | 2026-12-27 16:07 | 0.003327 | 0.003461 | +3.0% | 0.0031473 | 2026-12-28 16:07 |
 
 Last trades:
 
@@ -80,9 +80,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,106.66 | **+1.07%** |
-| Just hold half Bitcoin, half Ethereum | $8,370.59 | **-16.29%** |
-| Just hold Bitcoin | $7,862.47 | **-21.38%** |
+| Trend: Bitcoin + Ethereum | $10,117.08 | **+1.17%** |
+| Just hold half Bitcoin, half Ethereum | $8,404.46 | **-15.96%** |
+| Just hold Bitcoin | $7,887.21 | **-21.13%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -90,8 +90,8 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,301.24 | +3.5% |
-| ETH-USD | 13% | 12.5% | $1,306.40 | +4.0% |
+| BTC-USD | 13% | 12.5% | $1,305.34 | +3.8% |
+| ETH-USD | 13% | 12.5% | $1,312.72 | +4.5% |
 | cash | 74% | | $7,499.02 | |
 
 Last trades:
