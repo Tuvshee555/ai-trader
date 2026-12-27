@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-27 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-27 01:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,23 +8,23 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,626.42 | **-23.74%** |
-| Just hold Bitcoin | $7,356.62 | **-26.43%** |
-| Pump chaser, any coin | $6,225.26 | **-37.75%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,580.63 | **-24.19%** |
+| Just hold Bitcoin | $7,341.36 | **-26.59%** |
+| Pump chaser, any coin | $6,100.82 | **-38.99%** |
 
-Closed trades: 148, winners: 52 (35%). Fees and spread paid: $2,467.92.
+Closed trades: 149, winners: 52 (35%). Fees and spread paid: $2,473.61.
 
 Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TAO-USD | 2026-12-26 20:07 | 187.89 | 186.02 | -2.0% | 169.209 | 2026-12-27 20:07 |
-| AERGO-USD | 2026-12-27 00:07 | 0.0077 | 0.0077 | -1.0% | 0.00693 | 2026-12-28 00:07 |
+| TAO-USD | 2026-12-26 20:07 | 187.89 | 183.64 | -3.2% | 169.209 | 2026-12-27 20:07 |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 00:15 | sell | AERGO-USD | 0.0070605 | 1131.41 | trailing stop | $-114.88 (-9.22%) |
 | 2026-12-27 00:07 | buy | AERGO-USD | 0.0077 | 1246.29 | pump +205.1% |  |
 | 2026-12-26 20:07 | buy | TAO-USD | 187.89 | 1250.01 | pump +11.0% |  |
 | 2026-12-26 20:07 | sell | USELESS-USD | 0.12398 | 1222.28 | 24 hours up | $-33.59 (-2.67%) |
@@ -36,7 +36,6 @@ Last trades:
 | 2026-12-25 16:07 | sell | ZEC-USD | 793.89 | 1288.55 | 24 hours up | $13.61 (1.07%) |
 | 2026-12-25 14:55 | sell | MON-USD | 0.0085716 | 1187.85 | trailing stop | $-145.25 (-10.90%) |
 | 2026-12-25 13:05 | sell | UP-USD | 0.052569 | 1220.80 | trailing stop | $-113.62 (-8.51%) |
-| 2026-12-25 11:07 | buy | AERO-USD | 0.42521 | 1305.56 | pump +8.4% |  |
 
 ## Pump chaser, alive coins only
 
@@ -44,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $8,862.27 | **-11.38%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,108.51 | **-18.91%** |
-| Just hold Bitcoin | $7,638.13 | **-23.62%** |
+| Pump chaser, alive coins only | $8,839.86 | **-11.60%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,054.19 | **-19.46%** |
+| Just hold Bitcoin | $7,622.28 | **-23.78%** |
 
 Closed trades: 90, winners: 37 (41%). Fees and spread paid: $1,773.46.
 
@@ -54,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| TAO-USD | 2026-12-26 20:07 | 187.89 | 186.02 | -2.0% | 169.209 | 2026-12-27 20:07 |
+| TAO-USD | 2026-12-26 20:07 | 187.89 | 183.64 | -3.2% | 169.209 | 2026-12-27 20:07 |
 
 Last trades:
 
@@ -79,9 +78,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,072.27 | **+0.72%** |
-| Just hold half Bitcoin, half Ethereum | $8,260.33 | **-17.40%** |
-| Just hold Bitcoin | $7,756.43 | **-22.44%** |
+| Trend: Bitcoin + Ethereum | $10,068.10 | **+0.68%** |
+| Just hold half Bitcoin, half Ethereum | $8,247.17 | **-17.53%** |
+| Just hold Bitcoin | $7,740.34 | **-22.60%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -89,8 +88,8 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,283.70 | +2.1% |
-| ETH-USD | 13% | 12.5% | $1,289.55 | +2.6% |
+| BTC-USD | 13% | 12.5% | $1,281.03 | +1.9% |
+| ETH-USD | 13% | 12.5% | $1,288.05 | +2.5% |
 | cash | 74% | | $7,499.02 | |
 
 Last trades:
