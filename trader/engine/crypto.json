@@ -3,17 +3,11 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 4893.18664190489,
- "positions": {
-  "PUMP-USD": {
-   "qty": 365365.0662334084,
-   "entry": 0.003327,
-   "t": 1798387650.3848236,
-   "cost": 1221.6474232353423
-  }
- },
+ "cash": 6037.677731913326,
+ "positions": {},
  "cooldown": {
-  "TAO-USD": 1798488439.249746
+  "TAO-USD": 1798488439.249746,
+  "PUMP-USD": 1798523700.0
  },
  "bench": {
   "btc": {
@@ -28,8 +22,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 150,
+  "trades": 151,
   "wins": 52,
-  "fees": 2485.865733224432
+  "fees": 2491.616944732012
  }
 }
