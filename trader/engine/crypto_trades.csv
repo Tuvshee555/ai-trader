@@ -305,3 +305,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-28 16:07,buy,ICNT-USD,0.2984,4087.257495,1225.74,pump +42.1%,,
 2026-12-28 17:55,sell,HOME-USD,0.01494531,102829.1618,1529.13,trailing stop,321.59,26.63
 2026-12-28 18:35,sell,ICNT-USD,0.27801,4087.257495,1130.62,trailing stop,-95.12,-7.76
+2026-12-28 20:07,buy,VVV-USD,36.8331,33.84449322,1252.83,pump +12.2%,,

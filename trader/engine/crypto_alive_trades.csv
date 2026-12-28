@@ -185,3 +185,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-28 05:55,sell,PUMP-USD,0.0031482,529388.1519,1658.29,trailing stop,-111.79,-6.32
 2026-12-28 12:07,buy,HOME-USD,0.0116847,148989.1809,1749.60,pump +52.5%,,
 2026-12-28 17:55,sell,HOME-USD,0.01494531,148989.1809,2215.56,trailing stop,465.96,26.63
+2026-12-28 20:07,buy,VVV-USD,36.8331,49.7819022,1842.79,pump +12.2%,,
