@@ -303,3 +303,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-28 05:55,sell,PUMP-USD,0.0031482,365365.0662,1144.49,trailing stop,-77.16,-6.32
 2026-12-28 12:07,buy,HOME-USD,0.0116847,102829.1618,1207.54,pump +52.5%,,
 2026-12-28 16:07,buy,ICNT-USD,0.2984,4087.257495,1225.74,pump +42.1%,,
+2026-12-28 17:55,sell,HOME-USD,0.01494531,102829.1618,1529.13,trailing stop,321.59,26.63
