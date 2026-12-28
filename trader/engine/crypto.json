@@ -3,19 +3,13 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5133.535992401592,
- "positions": {
-  "ICNT-USD": {
-   "qty": 4087.257495110436,
-   "entry": 0.2984,
-   "t": 1798474040.9508128,
-   "cost": 1225.7358247236589
-  }
- },
+ "cash": 6264.152956336166,
+ "positions": {},
  "cooldown": {
   "TAO-USD": 1798488439.249746,
   "PUMP-USD": 1798523700.0,
-  "HOME-USD": 1798566900.0
+  "HOME-USD": 1798566900.0,
+  "ICNT-USD": 1798569300.0
  },
  "bench": {
   "btc": {
@@ -30,8 +24,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 152,
+  "trades": 153,
   "wins": 53,
-  "fees": 2511.406840949434
+  "fees": 2517.088333230512
  }
 }

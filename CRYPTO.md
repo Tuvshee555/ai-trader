@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-28 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-28 18:49 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,22 +8,21 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,360.25 | **-26.40%** |
-| Just hold Bitcoin | $7,234.75 | **-27.65%** |
-| Pump chaser, any coin | $6,333.15 | **-36.67%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,384.46 | **-26.16%** |
+| Just hold Bitcoin | $7,237.40 | **-27.63%** |
+| Pump chaser, any coin | $6,264.15 | **-37.36%** |
 
-Closed trades: 152, winners: 53 (35%). Fees and spread paid: $2,511.41.
+Closed trades: 153, winners: 53 (35%). Fees and spread paid: $2,517.09.
 
 Holding now:
 
-| Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
-| --- | --- | --- | --- | --- | --- | --- |
-| ICNT-USD | 2026-12-28 16:07 | 0.2984 | 0.2935 | -2.6% | 0.27801 | 2026-12-29 16:07 |
+Nothing. Cash, waiting for a coin that pumps.
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 18:35 | sell | ICNT-USD | 0.27801 | 1130.62 | trailing stop | $-95.12 (-7.76%) |
 | 2026-12-28 17:55 | sell | HOME-USD | 0.01494531 | 1529.13 | trailing stop | $321.59 (26.63%) |
 | 2026-12-28 16:07 | buy | ICNT-USD | 0.2984 | 1225.74 | pump +42.1% |  |
 | 2026-12-28 12:07 | buy | HOME-USD | 0.0116847 | 1207.54 | pump +52.5% |  |
@@ -35,7 +34,6 @@ Last trades:
 | 2026-12-26 20:07 | buy | TAO-USD | 187.89 | 1250.01 | pump +11.0% |  |
 | 2026-12-26 20:07 | sell | USELESS-USD | 0.12398 | 1222.28 | 24 hours up | $-33.59 (-2.67%) |
 | 2026-12-26 14:40 | sell | NOICE-USD | 1.6074e-05 | 1161.95 | trailing stop | $-115.80 (-9.06%) |
-| 2026-12-26 14:07 | buy | NOICE-USD | 1.75e-05 | 1277.75 | pump +81.7% |  |
 
 ## Pump chaser, alive coins only
 
@@ -44,8 +42,8 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, alive coins only | $9,213.95 | **-7.86%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,801.45 | **-21.99%** |
-| Just hold Bitcoin | $7,511.59 | **-24.88%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,828.81 | **-21.71%** |
+| Just hold Bitcoin | $7,514.35 | **-24.86%** |
 
 Closed trades: 93, winners: 38 (41%). Fees and spread paid: $1,819.22.
 
@@ -76,9 +74,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,020.53 | **+0.21%** |
-| Just hold half Bitcoin, half Ethereum | $8,092.54 | **-19.07%** |
-| Just hold Bitcoin | $7,627.93 | **-23.72%** |
+| Trend: Bitcoin + Ethereum | $10,021.69 | **+0.22%** |
+| Just hold half Bitcoin, half Ethereum | $8,096.30 | **-19.04%** |
+| Just hold Bitcoin | $7,630.73 | **-23.69%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -86,8 +84,8 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,262.43 | +0.4% |
-| ETH-USD | 13% | 12.5% | $1,259.08 | +0.2% |
+| BTC-USD | 13% | 12.5% | $1,262.89 | +0.4% |
+| ETH-USD | 13% | 12.5% | $1,259.78 | +0.3% |
 | cash | 75% | | $7,499.02 | |
 
 Last trades:
