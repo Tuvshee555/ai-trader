@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 2469.0102467539145,
+ "cash": 3695.7262747517607,
  "positions": {
-  "VVV-USD": {
-   "qty": 33.8444932207981,
-   "entry": 36.8331,
-   "t": 1798488439.27058,
-   "cost": 1252.8305912672333
-  },
   "ALGO-USD": {
    "qty": 11241.777536548834,
    "entry": 0.11092,
@@ -25,7 +19,8 @@
   }
  },
  "cooldown": {
-  "TRUST-USD": 1798607100.0
+  "TRUST-USD": 1798607100.0,
+  "VVV-USD": 1798664840.282499
  },
  "bench": {
   "btc": {
@@ -40,8 +35,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 154,
+  "trades": 155,
   "wins": 53,
-  "fees": 2547.9963956725796
+  "fees": 2554.1607978233224
  }
 }

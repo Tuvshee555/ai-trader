@@ -310,3 +310,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-29 04:07,buy,TRUST-USD,0.10806,11553.57613,1254.72,pump +33.2%,,
 2026-12-29 05:05,sell,TRUST-USD,0.104616,11553.57613,1202.65,trailing stop,-52.08,-4.15
 2026-12-29 17:07,buy,ZEC-USD,868.17,1.41781974,1237.06,pump +9.6%,,
+2026-12-29 21:07,sell,VVV-USD,36.4278,33.84449322,1226.72,24 hours up,-26.11,-2.08
