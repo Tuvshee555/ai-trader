@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-28 20:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2026-12-29 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,418.77 | **-25.81%** |
-| Just hold Bitcoin | $7,263.62 | **-27.36%** |
-| Pump chaser, any coin | $6,257.92 | **-37.42%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,598.46 | **-24.02%** |
+| Just hold Bitcoin | $7,311.17 | **-26.89%** |
+| Pump chaser, any coin | $6,255.47 | **-37.45%** |
 
 Closed trades: 153, winners: 53 (35%). Fees and spread paid: $2,523.32.
 
@@ -18,7 +18,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| VVV-USD | 2026-12-28 20:07 | 36.8331 | 36.8331 | -1.0% | 33.1498 | 2026-12-29 20:07 |
+| VVV-USD | 2026-12-28 20:07 | 36.8331 | 36.7607 | -1.2% | 33.7767 | 2026-12-29 20:07 |
 
 Last trades:
 
@@ -43,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,204.78 | **-7.95%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,858.32 | **-21.42%** |
-| Just hold Bitcoin | $7,541.57 | **-24.58%** |
+| Pump chaser, alive coins only | $9,201.18 | **-7.99%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $8,040.17 | **-19.60%** |
+| Just hold Bitcoin | $7,590.94 | **-24.09%** |
 
 Closed trades: 93, winners: 38 (41%). Fees and spread paid: $1,828.39.
 
@@ -53,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| VVV-USD | 2026-12-28 20:07 | 36.8331 | 36.8331 | -1.0% | 33.1498 | 2026-12-29 20:07 |
+| VVV-USD | 2026-12-28 20:07 | 36.8331 | 36.7607 | -1.2% | 33.7767 | 2026-12-29 20:07 |
 
 Last trades:
 
@@ -78,9 +78,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,035.36 | **+0.35%** |
-| Just hold half Bitcoin, half Ethereum | $8,141.04 | **-18.59%** |
-| Just hold Bitcoin | $7,658.37 | **-23.42%** |
+| Trend: Bitcoin + Ethereum | $10,059.85 | **+0.60%** |
+| Just hold half Bitcoin, half Ethereum | $8,221.12 | **-17.79%** |
+| Just hold Bitcoin | $7,708.51 | **-22.91%** |
 
 Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
 
@@ -88,8 +88,8 @@ Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,267.47 | +0.8% |
-| ETH-USD | 13% | 12.5% | $1,268.87 | +1.0% |
+| BTC-USD | 13% | 12.5% | $1,275.76 | +1.5% |
+| ETH-USD | 13% | 12.5% | $1,285.06 | +2.3% |
 | cash | 75% | | $7,499.02 | |
 
 Last trades:
