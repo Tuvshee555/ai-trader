@@ -307,3 +307,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-28 18:35,sell,ICNT-USD,0.27801,4087.257495,1130.62,trailing stop,-95.12,-7.76
 2026-12-28 20:07,buy,VVV-USD,36.8331,33.84449322,1252.83,pump +12.2%,,
 2026-12-29 03:07,buy,ALGO-USD,0.11092,11241.77754,1253.17,pump +8.4%,,
+2026-12-29 04:07,buy,TRUST-USD,0.10806,11553.57613,1254.72,pump +33.2%,,
