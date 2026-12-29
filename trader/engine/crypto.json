@@ -3,7 +3,7 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 2503.4278768732593,
+ "cash": 3706.07335290682,
  "positions": {
   "VVV-USD": {
    "qty": 33.8444932207981,
@@ -16,18 +16,12 @@
    "entry": 0.11092,
    "t": 1798513639.5419385,
    "cost": 1253.1726541757666
-  },
-  "TRUST-USD": {
-   "qty": 11553.57613210928,
-   "entry": 0.10806,
-   "t": 1798517241.2969303,
-   "cost": 1254.7218340199074
   }
  },
  "cooldown": {
-  "PUMP-USD": 1798523700.0,
   "HOME-USD": 1798566900.0,
-  "ICNT-USD": 1798569300.0
+  "ICNT-USD": 1798569300.0,
+  "TRUST-USD": 1798607100.0
  },
  "bench": {
   "btc": {
@@ -42,8 +36,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 153,
+  "trades": 154,
   "wins": 53,
-  "fees": 2535.798408252715
+  "fees": 2541.8418528558987
  }
 }
