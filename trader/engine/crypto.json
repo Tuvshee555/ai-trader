@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1329.105766027717,
  "positions": {
-  "ZEC-USD": {
-   "qty": 1.417819739608861,
-   "entry": 868.17,
-   "t": 1798564038.754539,
-   "cost": 1237.063106152906
-  },
   "WIF-USD": {
    "qty": 10590.651630691951,
    "entry": 0.11636,
@@ -39,7 +33,8 @@
  "cooldown": {
   "VVV-USD": 1798664840.282499,
   "ALGO-USD": 1798690039.5665162,
-  "HOME-USD": 1798692600.0
+  "HOME-USD": 1798692600.0,
+  "ZEC-USD": 1798736840.1164672
  },
  "bench": {
   "btc": {
@@ -54,8 +49,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 157,
-  "wins": 54,
-  "fees": 2597.4904277878068
+  "trades": 158,
+  "wins": 55,
+  "fees": 2604.169351235182
  }
 }
