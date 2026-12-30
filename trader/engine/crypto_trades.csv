@@ -315,3 +315,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-30 02:07,buy,HOME-USD,0.0162815,75737.73035,1239.29,pump +19.8%,,
 2026-12-30 02:07,buy,STRK-USD,0.0612,19802.08327,1217.95,pump +13.1%,,
 2026-12-30 04:07,sell,ALGO-USD,0.11415,11241.77754,1276.83,24 hours up,23.66,1.89
+2026-12-30 04:50,sell,HOME-USD,0.01615464,75737.73035,1217.40,trailing stop,-21.89,-1.77
