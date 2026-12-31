@@ -3,14 +3,8 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 0.0,
+ "cash": 1541.3713896791471,
  "positions": {
-  "STRK-USD": {
-   "qty": 19802.083274343688,
-   "entry": 0.0612,
-   "t": 1798596438.7383342,
-   "cost": 1217.9469338717827
-  },
   "PENGU-USD": {
    "qty": 349173.8621614248,
    "entry": 0.003655,
@@ -40,7 +34,8 @@
   "ALGO-USD": 1798690039.5665162,
   "HOME-USD": 1798692600.0,
   "ZEC-USD": 1798736840.1164672,
-  "WIF-USD": 1798754850.1382625
+  "WIF-USD": 1798754850.1382625,
+  "STRK-USD": 1798770107.1265378
  },
  "bench": {
   "btc": {
@@ -55,8 +50,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 159,
-  "wins": 55,
-  "fees": 2622.9594864138553
+  "trades": 160,
+  "wins": 56,
+  "fees": 2630.705071286615
  }
 }
