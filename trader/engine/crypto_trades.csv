@@ -325,3 +325,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-31 02:21,sell,STRK-USD,0.07823,19802.08327,1541.37,24 hours up,323.42,26.55
 2026-12-31 09:07,sell,PENGU-USD,0.00361,349173.8622,1254.22,24 hours up,-28.40,-2.21
 2026-12-31 09:07,sell,DASH-USD,35.91,37.2786418,1331.98,24 hours up,120.36,9.93
+2026-12-31 17:50,sell,LIGHTER-USD,2.34,521.0895624,1213.25,trailing stop,-78.70,-6.09
