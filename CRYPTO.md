@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2026-12-31 23:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2027-01-01 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold Bitcoin | $7,369.48 | **-26.31%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,253.49 | **-27.47%** |
-| Pump chaser, any coin | $6,533.16 | **-34.67%** |
+| Just hold Bitcoin | $7,365.86 | **-26.34%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,276.05 | **-27.24%** |
+| Pump chaser, any coin | $6,524.15 | **-34.76%** |
 
 Closed trades: 163, winners: 57 (35%). Fees and spread paid: $2,649.80.
 
@@ -18,7 +18,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| ZRO-USD | 2026-12-31 01:07 | 0.5965 | 0.5696 | -5.5% | 0.55989 | 2027-01-01 01:07 |
+| ZRO-USD | 2026-12-31 01:07 | 0.5965 | 0.5653 | -6.2% | 0.55989 | 2027-01-01 01:07 |
 
 Last trades:
 
@@ -43,9 +43,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $9,213.41 | **-7.87%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,882.55 | **-21.17%** |
-| Just hold Bitcoin | $7,651.48 | **-23.49%** |
+| Pump chaser, alive coins only | $9,208.77 | **-7.91%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,900.54 | **-20.99%** |
+| Just hold Bitcoin | $7,647.72 | **-23.52%** |
 
 Closed trades: 101, winners: 41 (41%). Fees and spread paid: $1,978.19.
 
@@ -53,7 +53,7 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| UNI-USD | 2026-12-31 01:07 | 5.0233 | 4.8143 | -5.1% | 4.54833 | 2027-01-01 01:07 |
+| UNI-USD | 2026-12-31 01:07 | 5.0233 | 4.7999 | -5.4% | 4.54833 | 2027-01-01 01:07 |
 
 Last trades:
 
@@ -78,24 +78,25 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $10,094.49 | **+0.94%** |
-| Just hold half Bitcoin, half Ethereum | $8,334.99 | **-16.65%** |
-| Just hold Bitcoin | $7,769.99 | **-22.30%** |
+| Trend: Bitcoin + Ethereum | $10,086.38 | **+0.86%** |
+| Just hold half Bitcoin, half Ethereum | $8,328.22 | **-16.72%** |
+| Just hold Bitcoin | $7,766.17 | **-22.34%** |
 
-Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $12.44.
+Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $18.49.
 
 Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 13% | 12.5% | $1,285.94 | +2.3% |
-| ETH-USD | 13% | 12.5% | $1,309.53 | +4.2% |
-| cash | 74% | | $7,499.02 | |
+| BTC-USD | 13% | 12.5% | $1,285.31 | +2.2% |
+| ETH-USD | 25% | 25.0% | $2,517.06 | +1.6% |
+| cash | 62% | | $6,284.01 | |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 00:07 | buy | ETH-USD | 1600.48 | 1215.01 | trend: 2 of 4 averages |  |
 | 2026-12-23 00:07 | buy | BTC-USD | 47791.66 | 1250.98 | trend: 1 of 4 averages |  |
 | 2026-12-19 00:07 | buy | ETH-USD | 1521.79 | 1250.00 | trend: 1 of 4 averages |  |
 
