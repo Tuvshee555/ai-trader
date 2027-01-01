@@ -327,3 +327,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-31 09:07,sell,DASH-USD,35.91,37.2786418,1331.98,24 hours up,120.36,9.93
 2026-12-31 17:50,sell,LIGHTER-USD,2.34,521.0895624,1213.25,trailing stop,-78.70,-6.09
 2027-01-01 01:07,sell,ZRO-USD,0.572,2093.283123,1191.37,24 hours up,-63.52,-5.06
+2027-01-01 11:07,buy,BICO-USD,0.011473,113304.1855,1306.44,pump +67.8%,,
