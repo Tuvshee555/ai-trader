@@ -331,3 +331,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2027-01-01 12:05,sell,BICO-USD,0.0105102,113304.1855,1184.90,trailing stop,-121.54,-9.30
 2027-01-01 14:07,buy,FARTCOIN-USD,0.07264,17562.65441,1282.13,pump +14.4%,,
 2027-01-01 17:07,buy,VVV-USD,38.9139,32.73156636,1280.08,pump +12.8%,,
+2027-01-01 18:07,buy,LIGHTER-USD,2.577,491.9064313,1273.98,pump +9.8%,,
