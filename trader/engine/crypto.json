@@ -3,18 +3,12 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5225.754460379738,
- "positions": {
-  "BICO-USD": {
-   "qty": 113304.18552187504,
-   "entry": 0.011473,
-   "t": 1798801635.6229866,
-   "cost": 1306.4386150949347
-  }
- },
+ "cash": 6410.649862798389,
+ "positions": {},
  "cooldown": {
   "LIGHTER-USD": 1798825800.0,
-  "ZRO-USD": 1798852038.6717098
+  "ZRO-USD": 1798852038.6717098,
+  "BICO-USD": 1798891500.0
  },
  "bench": {
   "btc": {
@@ -29,8 +23,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 164,
+  "trades": 165,
   "wins": 57,
-  "fees": 2662.2842718478487
+  "fees": 2668.238520101209
  }
 }
