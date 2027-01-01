@@ -3,20 +3,14 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 5340.821918801606,
- "positions": {
-  "ZRO-USD": {
-   "qty": 2093.283123085825,
-   "entry": 0.5965,
-   "t": 1798679238.0588183,
-   "cost": 1254.886599835298
-  }
- },
+ "cash": 6532.193075474673,
+ "positions": {},
  "cooldown": {
   "STRK-USD": 1798770107.1265378,
   "PENGU-USD": 1798794439.9744182,
   "DASH-USD": 1798794439.9744182,
-  "LIGHTER-USD": 1798825800.0
+  "LIGHTER-USD": 1798825800.0,
+  "ZRO-USD": 1798852038.6717098
  },
  "bench": {
   "btc": {
@@ -31,8 +25,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 163,
+  "trades": 164,
   "wins": 57,
-  "fees": 2649.7977875133606
+  "fees": 2655.784577245386
  }
 }
