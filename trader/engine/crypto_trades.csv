@@ -335,3 +335,5 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2027-01-01 19:07,buy,QNT-USD,123.98,10.1028658,1258.82,pump +9.1%,,
 2027-01-01 22:40,sell,FARTCOIN-USD,0.066753,17562.65441,1166.50,trailing stop,-115.63,-9.02
 2027-01-01 22:40,sell,QNT-USD,119.313,10.1028658,1199.38,trailing stop,-59.44,-4.72
+2027-01-02 00:40,sell,VVV-USD,35.65503,32.73156636,1161.21,trailing stop,-118.87,-9.29
+2027-01-02 00:15,sell,LIGHTER-USD,2.3193,491.9064313,1135.17,trailing stop,-138.81,-10.90

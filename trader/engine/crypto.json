@@ -3,26 +3,15 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 3681.515551155425,
- "positions": {
-  "VVV-USD": {
-   "qty": 32.73156635672177,
-   "entry": 38.9139,
-   "t": 1798823255.6208322,
-   "cost": 1280.081464549079
-  },
-  "LIGHTER-USD": {
-   "qty": 491.9064313005429,
-   "entry": 2.577,
-   "t": 1798826835.0899973,
-   "cost": 1273.9810878288065
-  }
- },
+ "cash": 5977.899499834124,
+ "positions": {},
  "cooldown": {
   "ZRO-USD": 1798852038.6717098,
   "BICO-USD": 1798891500.0,
   "FARTCOIN-USD": 1798929600.0,
-  "QNT-USD": 1798929600.0
+  "QNT-USD": 1798929600.0,
+  "VVV-USD": 1798936800.0,
+  "LIGHTER-USD": 1798935300.0
  },
  "bench": {
   "btc": {
@@ -37,8 +26,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 167,
+  "trades": 169,
   "wins": 57,
-  "fees": 2705.4756370414207
+  "fees": 2717.015254873977
  }
 }
