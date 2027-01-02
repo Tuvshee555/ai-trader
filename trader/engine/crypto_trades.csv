@@ -338,3 +338,4 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2027-01-02 00:40,sell,VVV-USD,35.65503,32.73156636,1161.21,trailing stop,-118.87,-9.29
 2027-01-02 00:15,sell,LIGHTER-USD,2.3193,491.9064313,1135.17,trailing stop,-138.81,-10.90
 2027-01-02 05:07,buy,AVNT-USD,0.04826,24650.47122,1195.58,pump +15.8%,,
+2027-01-02 07:45,sell,AVNT-USD,0.053829,24650.47122,1320.28,trailing stop,124.70,10.43

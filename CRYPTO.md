@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2027-01-02 06:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2027-01-02 08:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,22 +8,21 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,009.16 | **-29.91%** |
-| Just hold Bitcoin | $6,995.10 | **-30.05%** |
-| Pump chaser, any coin | $5,969.98 | **-40.30%** |
+| Just hold Bitcoin | $7,002.53 | **-29.97%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,949.79 | **-30.50%** |
+| Pump chaser, any coin | $6,102.60 | **-38.97%** |
 
-Closed trades: 169, winners: 57 (34%). Fees and spread paid: $2,722.96.
+Closed trades: 170, winners: 58 (34%). Fees and spread paid: $2,729.60.
 
 Holding now:
 
-| Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
-| --- | --- | --- | --- | --- | --- | --- |
-| AVNT-USD | 2027-01-02 05:07 | 0.04826 | 0.04818 | -1.2% | 0.044568 | 2027-01-03 05:07 |
+Nothing. Cash, waiting for a coin that pumps.
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 07:45 | sell | AVNT-USD | 0.053829 | 1320.28 | trailing stop | $124.70 (10.43%) |
 | 2027-01-02 05:07 | buy | AVNT-USD | 0.04826 | 1195.58 | pump +15.8% |  |
 | 2027-01-02 00:15 | sell | LIGHTER-USD | 2.3193 | 1135.17 | trailing stop | $-138.81 (-10.90%) |
 | 2027-01-02 00:40 | sell | VVV-USD | 35.65503 | 1161.21 | trailing stop | $-118.87 (-9.29%) |
@@ -35,7 +34,6 @@ Last trades:
 | 2027-01-01 14:07 | buy | FARTCOIN-USD | 0.07264 | 1282.13 | pump +14.4% |  |
 | 2027-01-01 12:05 | sell | BICO-USD | 0.0105102 | 1184.90 | trailing stop | $-121.54 (-9.30%) |
 | 2027-01-01 11:07 | buy | BICO-USD | 0.011473 | 1306.44 | pump +67.8% |  |
-| 2027-01-01 01:07 | sell | ZRO-USD | 0.572 | 1191.37 | 24 hours up | $-63.52 (-5.06%) |
 
 ## Pump chaser, alive coins only
 
@@ -44,8 +42,8 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, alive coins only | $8,745.56 | **-12.54%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,603.67 | **-23.96%** |
-| Just hold Bitcoin | $7,262.77 | **-27.37%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,524.13 | **-24.76%** |
+| Just hold Bitcoin | $7,270.48 | **-27.30%** |
 
 Closed trades: 105, winners: 41 (39%). Fees and spread paid: $2,038.56.
 
@@ -76,9 +74,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $9,914.92 | **-0.85%** |
-| Just hold half Bitcoin, half Ethereum | $7,929.21 | **-20.71%** |
-| Just hold Bitcoin | $7,375.26 | **-26.25%** |
+| Trend: Bitcoin + Ethereum | $9,911.99 | **-0.88%** |
+| Just hold half Bitcoin, half Ethereum | $7,923.02 | **-20.77%** |
+| Just hold Bitcoin | $7,383.09 | **-26.17%** |
 
 Closed trades: 2, winners: 0 (0%). Fees and spread paid: $30.55.
 
@@ -87,7 +85,7 @@ Holding now:
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
 | BTC-USD | 0% | 0.0% | $0.00 |  |
-| ETH-USD | 12% | 12.5% | $1,229.91 | -3.1% |
+| ETH-USD | 12% | 12.5% | $1,226.98 | -3.3% |
 | cash | 88% | | $8,685.02 | |
 
 Last trades:

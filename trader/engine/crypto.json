@@ -3,21 +3,15 @@
   "t": 1794640856.2246451,
   "cash": 10000.0
  },
- "cash": 4782.319599867299,
- "positions": {
-  "AVNT-USD": {
-   "qty": 24650.471223798642,
-   "entry": 0.04826,
-   "t": 1798866435.4898431,
-   "cost": 1195.5798999668248
-  }
- },
+ "cash": 6102.595264295627,
+ "positions": {},
  "cooldown": {
   "BICO-USD": 1798891500.0,
   "FARTCOIN-USD": 1798929600.0,
   "QNT-USD": 1798929600.0,
   "VVV-USD": 1798936800.0,
-  "LIGHTER-USD": 1798935300.0
+  "LIGHTER-USD": 1798935300.0,
+  "AVNT-USD": 1798962300.0
  },
  "bench": {
   "btc": {
@@ -32,8 +26,8 @@
   "memes_rule": "meme coins with >= $1M/day average in the 7 days before the start; rebuilt 2026-11-18 at start prices"
  },
  "stats": {
-  "trades": 169,
-  "wins": 57,
-  "fees": 2722.9634135802794
+  "trades": 170,
+  "wins": 58,
+  "fees": 2729.5979646578085
  }
 }
