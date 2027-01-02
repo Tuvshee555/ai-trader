@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2027-01-01 23:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2027-01-02 00:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,9 +8,9 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,105.51 | **-28.94%** |
-| Just hold Bitcoin | $7,068.51 | **-29.31%** |
-| Pump chaser, any coin | $6,053.93 | **-39.46%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $7,129.09 | **-28.71%** |
+| Just hold Bitcoin | $7,044.54 | **-29.55%** |
+| Pump chaser, any coin | $6,025.70 | **-39.74%** |
 
 Closed trades: 167, winners: 57 (34%). Fees and spread paid: $2,705.48.
 
@@ -18,8 +18,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| VVV-USD | 2027-01-01 17:07 | 38.9139 | 36.8034 | -6.4% | 35.655 | 2027-01-02 17:07 |
-| LIGHTER-USD | 2027-01-01 18:07 | 2.577 | 2.374 | -8.8% | 2.3193 | 2027-01-02 18:07 |
+| VVV-USD | 2027-01-01 17:07 | 38.9139 | 36.2414 | -7.8% | 35.655 | 2027-01-02 17:07 |
+| LIGHTER-USD | 2027-01-01 18:07 | 2.577 | 2.354 | -9.6% | 2.3193 | 2027-01-02 18:07 |
 
 Last trades:
 
@@ -44,9 +44,9 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Pump chaser, alive coins only | $8,854.91 | **-11.45%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,706.99 | **-22.93%** |
-| Just hold Bitcoin | $7,339.00 | **-26.61%** |
+| Pump chaser, alive coins only | $8,814.31 | **-11.86%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,721.54 | **-22.78%** |
+| Just hold Bitcoin | $7,314.10 | **-26.86%** |
 
 Closed trades: 103, winners: 41 (40%). Fees and spread paid: $2,021.97.
 
@@ -54,8 +54,8 @@ Holding now:
 
 | Coin | Bought (UTC) | Entry | Now | P&L | Sells below | Sells by |
 | --- | --- | --- | --- | --- | --- | --- |
-| VVV-USD | 2027-01-01 17:07 | 38.9139 | 36.8034 | -6.4% | 35.655 | 2027-01-02 17:07 |
-| LIGHTER-USD | 2027-01-01 18:07 | 2.577 | 2.374 | -8.8% | 2.3193 | 2027-01-02 18:07 |
+| VVV-USD | 2027-01-01 17:07 | 38.9139 | 36.2414 | -7.8% | 35.655 | 2027-01-02 17:07 |
+| LIGHTER-USD | 2027-01-01 18:07 | 2.577 | 2.354 | -9.6% | 2.3193 | 2027-01-02 18:07 |
 
 Last trades:
 
@@ -80,24 +80,26 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $9,960.36 | **-0.40%** |
-| Just hold half Bitcoin, half Ethereum | $8,040.54 | **-19.59%** |
-| Just hold Bitcoin | $7,452.67 | **-25.47%** |
+| Trend: Bitcoin + Ethereum | $9,927.46 | **-0.73%** |
+| Just hold half Bitcoin, half Ethereum | $7,998.49 | **-20.02%** |
+| Just hold Bitcoin | $7,427.39 | **-25.73%** |
 
-Closed trades: 0, winners: 0 (n/a). Fees and spread paid: $18.49.
+Closed trades: 2, winners: 0 (0%). Fees and spread paid: $30.55.
 
 Holding now:
 
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
-| BTC-USD | 12% | 12.5% | $1,233.42 | -1.9% |
-| ETH-USD | 25% | 25.0% | $2,442.93 | -1.4% |
-| cash | 63% | | $6,284.01 | |
+| BTC-USD | 0% | 0.0% | $0.00 |  |
+| ETH-USD | 13% | 12.5% | $1,242.44 | -2.1% |
+| cash | 87% | | $8,685.02 | |
 
 Last trades:
 
 | Time (UTC) | Side | Coin | Price | $ | Why | P&L |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 00:07 | sell | ETH-USD | 1542.75 | 1177.91 | trend: 1 of 4 averages | $-24.82 (-2.06%) |
+| 2027-01-02 00:07 | sell | BTC-USD | 47196 | 1223.09 | trend: 0 of 4 averages | $-27.88 (-2.23%) |
 | 2027-01-01 00:07 | buy | ETH-USD | 1600.48 | 1215.01 | trend: 2 of 4 averages |  |
 | 2026-12-23 00:07 | buy | BTC-USD | 47791.66 | 1250.98 | trend: 1 of 4 averages |  |
 | 2026-12-19 00:07 | buy | ETH-USD | 1521.79 | 1250.00 | trend: 1 of 4 averages |  |

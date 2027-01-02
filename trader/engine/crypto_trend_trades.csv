@@ -2,3 +2,5 @@ time_utc,side,coin,price,qty,usd,reason,pnl_usd,pnl_pct
 2026-12-19 00:07,buy,ETH-USD,1521.79,0.8173145405,1250.00,trend: 1 of 4 averages,,
 2026-12-23 00:07,buy,BTC-USD,47791.66,0.02604540275,1250.98,trend: 1 of 4 averages,,
 2027-01-01 00:07,buy,ETH-USD,1600.48,0.7553772866,1215.01,trend: 2 of 4 averages,,
+2027-01-02 00:07,sell,BTC-USD,47196,0.02604540275,1223.09,trend: 0 of 4 averages,-27.88,-2.23
+2027-01-02 00:07,sell,ETH-USD,1542.75,0.7673506121,1177.91,trend: 1 of 4 averages,-24.82,-2.06
