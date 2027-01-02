@@ -1,6 +1,6 @@
 # Crypto traders
 
-Paper money, $10,000 per trader. Updated 2027-01-02 18:06 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
+Paper money, $10,000 per trader. Updated 2027-01-02 18:07 UTC. Prices: Coinbase, live. Each trader is compared with just holding coins over its own dates.
 
 ## Pump chaser, any coin
 
@@ -8,8 +8,8 @@ Started 2026-11-14 07:20 UTC with $10,000. Buys any coin that pumps, even one th
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Just hold Bitcoin | $7,062.19 | **-29.38%** |
-| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,946.07 | **-30.54%** |
+| Just hold Bitcoin | $7,067.39 | **-29.33%** |
+| Just hold 4 alive meme coins (DOGE, PEPE, TRUMP, FARTCOIN) | $6,954.31 | **-30.46%** |
 | Pump chaser, any coin | $6,096.52 | **-39.03%** |
 
 Closed trades: 170, winners: 58 (34%). Fees and spread paid: $2,735.67.
@@ -44,8 +44,8 @@ Started 2026-11-18 10:07 UTC with $10,000. Buys a pump only if the coin traded a
 | Player | Value | Return |
 | --- | --- | --- |
 | Pump chaser, alive coins only | $8,745.56 | **-12.54%** |
-| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,542.80 | **-24.57%** |
-| Just hold Bitcoin | $7,332.43 | **-26.68%** |
+| Just hold 5 alive meme coins (DOGE, PEPE, TRUMP, PENGU, FARTCOIN) | $7,556.02 | **-24.44%** |
+| Just hold Bitcoin | $7,337.83 | **-26.62%** |
 
 Closed trades: 105, winners: 41 (39%). Fees and spread paid: $2,038.56.
 
@@ -76,9 +76,9 @@ Started 2026-11-19 07:44 UTC with $10,000. Holds Bitcoin and Ethereum, at most h
 
 | Player | Value | Return |
 | --- | --- | --- |
-| Trend: Bitcoin + Ethereum | $9,901.79 | **-0.98%** |
-| Just hold half Bitcoin, half Ethereum | $7,919.28 | **-20.81%** |
-| Just hold Bitcoin | $7,446.00 | **-25.54%** |
+| Trend: Bitcoin + Ethereum | $9,903.09 | **-0.97%** |
+| Just hold half Bitcoin, half Ethereum | $7,926.50 | **-20.74%** |
+| Just hold Bitcoin | $7,451.48 | **-25.49%** |
 
 Closed trades: 2, winners: 0 (0%). Fees and spread paid: $30.55.
 
@@ -87,7 +87,7 @@ Holding now:
 | Coin | Share of book | Target | Value | P&L |
 | --- | --- | --- | --- | --- |
 | BTC-USD | 0% | 0.0% | $0.00 |  |
-| ETH-USD | 12% | 12.5% | $1,216.77 | -4.1% |
+| ETH-USD | 12% | 12.5% | $1,218.07 | -4.0% |
 | cash | 88% | | $8,685.02 | |
 
 Last trades:
